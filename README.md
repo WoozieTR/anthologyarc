@@ -26,7 +26,7 @@
   </p>
 </div>
 
-> **ARC fork notu:** Bu geliştirme dalı, falsisdev/anthology v1.8.44 temelinde hazırlanmıştır. ARC Nuvio manifestinde önceki altı sağlayıcı ve test amacıyla TrDiziİzle etkin durumdadır; birleşik TV ve Anthology+ varsayılan olarak kapalıdır. Aşağıdaki orijinal proje belgeleri, bağlantıları ve 33 eklentiye ilişkin açıklamalar upstream referansı olarak korunmuştur; ARC'ın etkin sağlayıcı sayısını veya test durumunu göstermez. ARC v1.8.44 temelinin CI ve mevcut sağlayıcı cihaz kontrolleri başarılıdır; TrDiziİzle için gerçek cihaz testi henüz yapılmamıştır.
+> **ARC fork notu:** Bu dal falsisdev/anthology v1.8.44 kaynak kodu ve derlenmiş sağlayıcılarıyla birebir aynıdır. ARC'ın mevcut yedi etkin sağlayıcı tercihi, markalaması ve derleme hata kontrolü korunur. Özel çalışma zamanı optimizasyonları geçici olarak kaldırılmıştır; önceki sürüm `backup/arc-1.8.44-before-upstream-reset` dalında saklanır. Gerçek cihaz uyumluluğu yeniden doğrulanmalıdır. Aşağıdaki orijinal proje belgeleri upstream referansıdır.
 
 ---
 
