@@ -1,6 +1,8 @@
+> Anthology ARC: upstream v1.8.45; 6 enabled providers. Runtime files are upstream originals.
+
 <div align="center">
   <img src="assets/logo_1_transparent.png" alt="Anthology Logo" width="130" />
-  <h1>Anthology ARC</h1>
+  <h1>Anthology</h1>
   <p><strong>Nuvio ve Stremio için Doğrulanmış Türkçe Film, Dizi, Anime, Canlı TV ve Zengin Katalog Deposu</strong></p>
 
   <p>
@@ -11,7 +13,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Sürüm-1.8.44-blue?style=for-the-badge" alt="Sürüm 1.8.44" />
-    <img src="https://img.shields.io/badge/Eklenti-7_Aktif-3b82f6?style=for-the-badge" alt="7 Aktif Eklenti" />
+    <img src="https://img.shields.io/badge/Eklenti-33_Aktif-3b82f6?style=for-the-badge" alt="33 Aktif Eklenti" />
     <img src="https://img.shields.io/badge/Lisans-MIT-green?style=for-the-badge" alt="MIT Lisansı" />
     <img src="https://img.shields.io/badge/Katalog-7_Canlı_Katalog-8b5cf6?style=for-the-badge" alt="7 Canlı TV Kataloğu" />
     <img src="https://img.shields.io/badge/Kanal-388_Canlı_Kanal-00e676?style=for-the-badge" alt="388 Canlı Kanal" />
@@ -25,8 +27,6 @@
     <a href="#-sıkça-sorulan-sorular-sss">❓ <strong>SSS</strong></a>
   </p>
 </div>
-
-> **ARC fork notu:** Bu dal falsisdev/anthology v1.8.44 kaynak kodu ve derlenmiş sağlayıcılarıyla birebir aynıdır. ARC'ın mevcut yedi etkin sağlayıcı tercihi, markalaması ve derleme hata kontrolü korunur. Özel çalışma zamanı optimizasyonları geçici olarak kaldırılmıştır; önceki sürüm `backup/arc-1.8.44-before-upstream-reset` dalında saklanır. Gerçek cihaz uyumluluğu yeniden doğrulanmalıdır. Aşağıdaki orijinal proje belgeleri upstream referansıdır.
 
 ---
 
