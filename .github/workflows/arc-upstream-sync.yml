@@ -1,0 +1,100 @@
+name: ARC upstream sync
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/arc-upstream-sync.yml'
+      - 'scripts/arc-upstream-sync.py'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: arc-upstream-sync
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.repository == 'WoozieTR/anthologyarc'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    outputs:
+      update: ${{ steps.prepare.outputs.update }}
+      base: ${{ steps.prepare.outputs.base }}
+      upstream: ${{ steps.prepare.outputs.upstream }}
+      tree: ${{ steps.prepare.outputs.tree }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: control
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: arc
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Prepare exact upstream runtime
+        id: prepare
+        run: python3 control/scripts/arc-upstream-sync.py candidate
+      - uses: actions/setup-node@v4
+        if: steps.prepare.outputs.update == 'true'
+        with:
+          node-version: 20
+      - name: Validate candidate without write permissions
+        if: steps.prepare.outputs.update == 'true'
+        working-directory: candidate
+        run: |
+          set -euo pipefail
+          npm ci
+          npm run build:providers
+          git diff --exit-code -- providers/
+          test -z "$(git ls-files --others --exclude-standard providers/)"
+          node --test scripts/test_build_exit_code.js
+          npm run test:addon
+          git diff --exit-code
+  publish:
+    needs: validate
+    if: needs.validate.outputs.update == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: control
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: arc
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Reconstruct validated tree without executing upstream code
+        env:
+          EXPECTED_BASE: ${{ needs.validate.outputs.base }}
+          EXPECTED_UPSTREAM: ${{ needs.validate.outputs.upstream }}
+          EXPECTED_TREE: ${{ needs.validate.outputs.tree }}
+        run: python3 control/scripts/arc-upstream-sync.py candidate
+      - name: Publish validated fast-forward only
+        working-directory: candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_BASE: ${{ needs.validate.outputs.base }}
+          EXPECTED_TREE: ${{ needs.validate.outputs.tree }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = "$EXPECTED_BASE"
+          test "$(git rev-parse HEAD^{tree})" = "$EXPECTED_TREE"
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          remote="$(git -c http.extraheader="AUTHORIZATION: basic $auth" ls-remote origin refs/heads/arc | cut -f1)"
+          test "$remote" = "$EXPECTED_BASE"
+          git -c http.extraheader="AUTHORIZATION: basic $auth" push origin HEAD:refs/heads/arc
