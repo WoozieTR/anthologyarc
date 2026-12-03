@@ -6,6 +6,8 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.request
 
 root = Path(sys.argv[1]).resolve()
@@ -38,6 +40,53 @@ def require_sha(s):
         raise RuntimeError("Invalid SHA")
     return s
 
+def latest_release(token):
+    url = "https://api.github.com/repos/falsisdev/anthology/releases/latest"
+    for attempt in range(3):
+        request = urllib.request.Request(url, headers={
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "ARC-release-sync",
+        })
+        if token:
+            # Do not forward credentials if the API redirects.
+            request.add_unredirected_header("Authorization", "Bearer " + token)
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as exc:
+            body = exc.read(4096).lower()
+            retry_after = exc.headers.get("Retry-After")
+            exhausted = exc.headers.get("X-RateLimit-Remaining") == "0"
+            retryable = exc.code in (429, 500, 502, 503, 504) or (
+                exc.code == 403 and (exhausted or retry_after is not None or b"rate limit" in body)
+            )
+            reset = exc.headers.get("X-RateLimit-Reset")
+            exc.close()
+            if not retryable or attempt == 2:
+                raise
+            delay = 5 * (2 ** attempt)
+            if retry_after is not None:
+                try:
+                    delay = max(delay, int(retry_after))
+                except ValueError:
+                    raise
+            elif exhausted and reset:
+                delay = max(delay, int(reset) - int(time.time()) + 1)
+            elif exc.code in (403, 429):
+                # GitHub recommends at least one minute for secondary limits.
+                delay = max(delay, 60)
+            if delay > 60:
+                raise
+            print(f"Release API HTTP {exc.code}; retrying in {delay}s", flush=True)
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 2:
+                raise
+            delay = 5 * (2 ** attempt)
+            print(f"Release API temporarily unavailable; retrying in {delay}s", flush=True)
+        time.sleep(delay)
+
+
+release_token = os.environ.pop("ARC_RELEASE_TOKEN", "")
 base = require_sha(git("rev-parse", "HEAD"))
 if git("status", "--porcelain"):
     raise RuntimeError("Candidate checkout not clean")
@@ -54,9 +103,7 @@ if expected_upstream:
     new = json.loads(read("manifest.json"))
     tag = "v" + new["version"]
 else:
-    request = urllib.request.Request("https://api.github.com/repos/falsisdev/anthology/releases/latest", headers={"Accept": "application/vnd.github+json", "User-Agent": "ARC-release-sync"})
-    with urllib.request.urlopen(request, timeout=30) as response:
-        release = json.load(response)
+    release = latest_release(release_token)
     tag = release["tag_name"]
     if release.get("draft") or release.get("prerelease") or not re.fullmatch(r"v[0-9]+\.[0-9]+\.[0-9]+", tag):
         raise RuntimeError("Not a supported stable release")

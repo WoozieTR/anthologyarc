@@ -41,6 +41,8 @@ jobs:
           persist-credentials: false
       - name: Prepare exact upstream runtime
         id: prepare
+        env:
+          ARC_RELEASE_TOKEN: ${{ github.token }}
         run: python3 control/scripts/arc-upstream-sync.py candidate
       - uses: actions/setup-node@v4
         if: steps.prepare.outputs.update == 'true'
