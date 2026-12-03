@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Olay Türk [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/plQrb_NmWWBCrGx_JidLFWy2jd3KjVUFu8Bdoth55LicZ9egdd3GFRIVtaxc-mJnNr6sNMTX3NL_JQfWU4bumF0rkpcYPd7DGI3Vz8wQCCWSPq-p6mTXcqFIvjICUgJLNGbaxslPtFZWmm-qF-Jod485PmRhZxqD5-hE7ubuMWRplnVNJEG1Mm8oABlrXefvNpMDf2gOOupn1NZiogpQbLZApry8jXjzeM3h_5aXqEaMcQqQKvr47JMzsptnbIlh/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,6 +1,50 @@
 {
   "metas": [
     {
+      "id": "tv:beINSportsMax1.tr",
+      "type": "tv",
+      "name": "BeIN Sports Max 1 HD",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "description": "Spor • BeIN Sports Max 1 HD Canlı [Türkçe]",
+      "genres": [
+        "Spor"
+      ]
+    },
+    {
+      "id": "tv:beINSportsMax2.tr",
+      "type": "tv",
+      "name": "BeIN Sports Max 2 HD",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/beinsports.png",
+      "description": "Spor • BeIN Sports Max 2 HD Canlı [Türkçe]",
+      "genres": [
+        "Spor"
+      ]
+    },
+    {
+      "id": "tv:digimax.tr",
+      "type": "tv",
+      "name": "Digi Max",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/digimax.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/digimax.png",
+      "description": "Sinema • Digi Max Canlı [Türkçe]",
+      "genres": [
+        "Sinema"
+      ]
+    },
+    {
+      "id": "tv:dizismartmax.tr",
+      "type": "tv",
+      "name": "Dizismart Max",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dizismartmax.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/dizismartmax.png",
+      "description": "Sinema • Dizismart Max Canlı [Türkçe]",
+      "genres": [
+        "Sinema"
+      ]
+    },
+    {
       "id": "tv:max.tr",
       "type": "tv",
       "name": "Max",
@@ -9,6 +53,105 @@
       "description": "Sinema • Max Canlı [Türkçe]",
       "genres": [
         "Sinema"
+      ]
+    },
+    {
+      "id": "tv:max007.tr",
+      "type": "tv",
+      "name": "Max 007",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/max007.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/max007.png",
+      "description": "Sinema • Max 007 Canlı [Türkçe]",
+      "genres": [
+        "Sinema"
+      ]
+    },
+    {
+      "id": "tv:maxanimasyon1.tr",
+      "type": "tv",
+      "name": "Max Animasyon 1",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxanimasyon1.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxanimasyon1.png",
+      "description": "Sinema • Max Animasyon 1 Canlı [Türkçe]",
+      "genres": [
+        "Sinema"
+      ]
+    },
+    {
+      "id": "tv:maxorjinal.tr",
+      "type": "tv",
+      "name": "Max Orijinal",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxorjinal.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxorjinal.png",
+      "description": "Sinema • Max Orijinal Canlı [Türkçe]",
+      "genres": [
+        "Sinema"
+      ]
+    },
+    {
+      "id": "tv:maxpremier.tr",
+      "type": "tv",
+      "name": "Max Premier",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxpremier.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxpremier.png",
+      "description": "Sinema • Max Premier Canlı [Türkçe]",
+      "genres": [
+        "Sinema"
+      ]
+    },
+    {
+      "id": "tv:maxstarwars.tr",
+      "type": "tv",
+      "name": "Max Star Wars",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxstarwars.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxstarwars.png",
+      "description": "Sinema • Max Star Wars Canlı [Türkçe]",
+      "genres": [
+        "Sinema"
+      ]
+    },
+    {
+      "id": "tv:maxturk.tr",
+      "type": "tv",
+      "name": "Max Türk",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxturk.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxturk.png",
+      "description": "Sinema • Max Türk Canlı [Türkçe]",
+      "genres": [
+        "Sinema"
+      ]
+    },
+    {
+      "id": "tv:maxvizyon.tr",
+      "type": "tv",
+      "name": "Max Vizyon",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxvizyon.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxvizyon.png",
+      "description": "Sinema • Max Vizyon Canlı [Türkçe]",
+      "genres": [
+        "Sinema"
+      ]
+    },
+    {
+      "id": "tv:maxvizyon4.tr",
+      "type": "tv",
+      "name": "Max Vizyon 4",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxvizyon4.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/maxvizyon4.png",
+      "description": "Sinema • Max Vizyon 4 Canlı [Türkçe]",
+      "genres": [
+        "Sinema"
+      ]
+    },
+    {
+      "id": "tv:ShowMax.tr",
+      "type": "tv",
+      "name": "Show Max",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/showmax.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/showmax.png",
+      "description": "Müzik & Eğlence • Show Max Canlı [Türkçe]",
+      "genres": [
+        "Müzik & Eğlence"
       ]
     }
   ]

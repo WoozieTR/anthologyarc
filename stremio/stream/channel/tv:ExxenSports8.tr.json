@@ -3,7 +3,7 @@
     {
       "name": "⌜ MahsunSports ⌟",
       "title": "Exxen Sports 8 HD [1080p HD]",
-      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn8.m3u8",
+      "url": "https://andro.evrenesoglu257.click/checklist/androstreamliveexn8.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
@@ -12,11 +12,12 @@
       }
     },
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Exxen Sports 8 HD [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/qafnzRPwrLpCsO9rUx1s_bo99JpHO5ZbbI3qktNR66z0F1Nc2dkFVa-DcnAOwwgWx8KSmYwxOJqZQXz5gxAWoVoHLlgJMyxGpesZ1ZBI62H4TNYxH5Ho5uPowCmIz8bFCDHhIUeQrJPfT5hVztHWsMyOu6bJ72jyGsJyKzZgnjo-sEoHMD1e-lIVnfhrmJYPyKEZNfbcy90ZU3DciAJfZfs8593D-vyjY-j0Kkde31uy6wo4pnwvZNVzBfM5_8JM/hls/index.m3u8",
+      "name": "⌜ Anthology Spor ⌟",
+      "title": "Exxen Sports 8 HD [Canlı]",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveexn8.m3u8",
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
       },
       "behaviorHints": {
         "isLive": true

@@ -3,7 +3,7 @@
     {
       "name": "⌜ MahsunSports ⌟",
       "title": "BeIN Sports Max 2 HD [1080p HD]",
-      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebsm2.m3u8",
+      "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivebsm2.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
@@ -12,22 +12,9 @@
       }
     },
     {
-      "name": "⌜ AlemdarSport ⌟",
-      "title": "BeIN Sports Max 2 HD [1080p FHD]",
-      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/beinmax2/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://alemdarsport.cfd",
-        "Origin": "https://alemdarsport.cfd"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "BeIN Sports Max 2 HD [1080p FHD]",
-      "url": "https://css.d6e3ess6e065r5.help//bm2/tracks-v1a1/mono.m3u8",
+      "url": "https://css.d6e3ess4e065k2.help//bm2/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
@@ -39,10 +26,22 @@
     },
     {
       "name": "⌜ Kool S1 ⌟",
-      "title": "BeIN Sports Max 2 HD [Kool.ws · Sunucu 1 · 1080p FHD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/EcmS_gds-ghf-R_gCa0vYj3PGQDkgStv9U48iG6tGlPtmV_-e23KV5rGGNukHh-ApnewMhzahwp9OSmT4TjfnaV56vtYikudS_ZTkMNcd0OdyzGbs8D_bzZE_7iOUp0BxIiiSfGjzCRoBg5UaNueFOQ-fNEneeAj8EsUTLx-LuFga7g2ZGJaYdz6X1Q9Panx1jG3jdayzGvw-n6M8GfsX_A3Wtokk35POpezQP_-74scWEaFmd6MJnq9S7_X-bji/hls/index.m3u8",
+      "title": "BeIN Sports Max 2 HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/VdF0mNKXaH-wHNlYCsgQNEOa6eI8LahNFdSItBzuqMsLer2taApdXXeWt2D6vjcYAcDMi-GTI-Up4BKubXGshWS9zZg50sWUjjyeLiflVFzJ_CR-T3sr2vwC6jNCA6X6dHt-UmqaV5qCALoD2Gg44fEW3PFpTq5_UAHxwjjis_5c5szYVT1o2jlI5R-eyR_BSsKPLIN4-jLNNczvCYhf9r1emZ-smZzIhzzPDFHIpcadNDU3ZrYsNqTft4-nSbf3/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Anthology Spor ⌟",
+      "title": "BeIN Sports Max 2 HD [Canlı]",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebsm2.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
       },
       "behaviorHints": {
         "isLive": true

@@ -3,7 +3,7 @@
     {
       "name": "⌜ MahsunSports ⌟",
       "title": "Tabii Spor HD [1080p HD]",
-      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb.m3u8",
+      "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivetb.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
@@ -14,7 +14,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Tabii Spor HD [Kool.ws · Sunucu 1 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/gD3_7NO65E__8dUCl1uZw0LibJ0fJJhVaP071S-h9EODQk-E1Rs7f0a--TfM92EsY8rPw_HGCftVJrerSOSt1M0S6HtIxDl--mL4cSq52nLoKPHhT6lXCemqi6j9lbymtF2B6-ImhVzgl5-mjsP9MVYyV0ZHsVUiRPZIB-iFQLAtO2p_rKff6NRQ284eIS1FsCTvyP1xAmVom0m_JzajQlMevyxblgJl6TrroQ-EM_4Fj_xHWSrLAVhKsGoiq0WT/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/2kMfeTnA9uaNyuC0YDTNZteCUpH-3LuT6zBl0fUSLXVESrLQnxKBYFyx7ceZwCP45rDIbpP6ap2YM9rfoVT4iH4lSNFEddLAETNQBl2VeZDOOK7QjN0PF2qnib_49-fePhkByIh2XAsyJ0clhWcEMlIbtoxYEf4vRyoPODs1F7Xd_L7ze5ro4nrzCamdLpLgm5YEm_BzT5I8uWn5kE5RhjI_tJ4ZrdFUpzVH9vbmxuIx0X1G50eJT4trKbdUwdAW/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -25,9 +25,21 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Tabii Spor HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/b2ie7xgPynYmd7HB1wAeN9ZaB19I-LPV09B1XuAqGbWSzTysaTVVg4iJ_KhUkr2_vD8H9Tv0WdQLVgHhgeQJclFejEVWXAcyid6k0WWk1aB0zyvg1M82LMg_IrN6Y6Gqss_2ZlFeOb7gDwnfwEhrrcly4JnaGJvzP0exllw7I33buZNXTpymHAkvMeZ5Q3pCgsUcozvlHTZCohyeEowjxkVtEBCBxglXrY6jxOQhFQ_ltGr0vEtrVUUMbEsjgQvZ/hls/index.m3u8",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/PxjcQdGdEPwvhRnF_70ffgW8T6r29v8TiSGe1v6Jbwi5I2CI15nanxcURCvWSM4LfR1PIpH6Rtp2iEJ9J6TVSEyrIcBb3oqTrY0sbR8n7pCLJeacUiUW2IzZclWPvt4DbyBN1HBU0XHp8NwojtXRi_J0okQLqD6hBce_JNsZwoXI7ULb_ZpHD0vpGow691-QEQlmCgAT8X6sLwUG0NV7rpYtGd08-54U1FAWHStFU3mp5RnqBhjNY3rD8u8FThm-/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Anthology Spor ⌟",
+      "title": "Tabii Spor HD [Canlı]",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
       },
       "behaviorHints": {
         "isLive": true

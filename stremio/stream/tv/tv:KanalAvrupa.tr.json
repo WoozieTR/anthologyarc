@@ -11,6 +11,28 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Kanal Avrupa [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/Tc2A_UBs4tLucutw7aSBB5-zGtXMWBKuaOogs3VJvx2OeUuHeWOZYgoJM9-YmvBed5wVkD9559GXXHeygNEqi-iZIYauHN9uR9d389t1dgDWYQPjsULEFscksakuSQx3dYqDh7yBSlw535R7vpb8nob1GMIDm8TFXV0Ju2JXq4KMdToEFCCB2ev_Uvo6E5JlFPQp5D4GMNGWAVJozp8Jl3wwJbQcAZh88Nr2iGcDXBt54JHSOV640eDbufrfYJJc/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Kanal Avrupa [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/8hbwIeOLEP8mvr74ujrYT3MUd7fkZewJpipP7xFG7U_HYfuSywWjJ2vOVge61n4ZXYfSSHRcBLVhaTx-myxGTEE2ks4o2EPaWEGf6Qjr3T3H8Sgf7rPEnG0bf7LUSEcy94R81pfQPV8ugvOvG7LYGuRfjkctSDjmcR6Ri4CYQVGOtmBwteagGUWltjSrhSIPAiwtSNnbYnPP5pJm6X74nO36eXu-xY3C_MFVjt_m5oLLbGDY2u58B9ZpM1bDs2S1/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

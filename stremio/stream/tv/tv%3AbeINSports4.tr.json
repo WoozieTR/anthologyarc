@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "BeIN Sports 4 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Lr0Shw5psUFJo2DE9_z9KyGaIMIXz7-85XHhOXdGs5okxi0deBInmdwzJjD-ZsnmBHtPJ7UQR6Jz2oIt5FAY731EpB83hsp2zMmRvqwY3uG57gikE1IbJQooPb8G-5HA3IU2li59pSbb8AGT8h0Wubi48p9Myoz23868cM-sasL8mzGRlLwk2q_8Pj6i39975qH3dj1Ep1C2ns-kCHgiNlYNNq-xMKE2kcqqXD0126eu3lr7aLIFnk53eovl-lhU/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/nRwRG5sUKp75CKl7RihZuTzGyrqr74WAZYKGtX6Jy0JOmnygGhDDJN3IseTye3vgZrkYwXGiklEmAyhtFzPznnlEBSVHCM0wzCtvR4gwIN97aQdDQknMzMaQN5T_OfcSVVVfEdNAw1aW93cBNxqGATbuSoARHEJXEHci1BDxU6V4jtm2XfMatYR9BIiFQ0XRmfNL4a-ybZAaCH4ERo-r3cgCp55ck4L_cHSly1dIQB4tQfJfMD0YGC49ZOtVMZ-N/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,7 +14,7 @@
     {
       "name": "⌜ MahsunSports ⌟",
       "title": "BeIN Sports 4 HD [1080p HD]",
-      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebs4.m3u8",
+      "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivebs4.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
@@ -23,22 +23,9 @@
       }
     },
     {
-      "name": "⌜ AlemdarSport ⌟",
-      "title": "BeIN Sports 4 HD [1080p FHD]",
-      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/bein4/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://alemdarsport.cfd",
-        "Origin": "https://alemdarsport.cfd"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "BeIN Sports 4 HD [1080p FHD]",
-      "url": "https://css.d6e3ess6e065r5.help//b4/tracks-v1a1/mono.m3u8",
+      "url": "https://css.d6e3ess4e065k2.help//b4/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
@@ -49,11 +36,12 @@
       }
     },
     {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "BeIN Sports 4 HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ey1ZvzyMYM-S9Dcc2VNCCeNPpf9HuOch-2Dzkl6zevqm06mnBKdiWpjKqm8zH4_Y6hCKAWCGcE7CKTdTG3i7APl4xEQXOCBCbvIAI8JZRGe7h5oFMA6FY5zSBlJN-yqZQVyPXwaabISKZjteQFF0K3VyLoVkKqkzoh4dEkoPVre3alh5Ax_wvmf04cFXo-TsPFrGb4J__YdIupu1YEdUAdqCU-UFbKb7oTs0V2wbdmZhycRRY6MFdUS-NnSrtq5G/hls/index.m3u8",
+      "name": "⌜ Anthology Spor ⌟",
+      "title": "BeIN Sports 4 HD [Canlı]",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebs4.m3u8",
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
       },
       "behaviorHints": {
         "isLive": true

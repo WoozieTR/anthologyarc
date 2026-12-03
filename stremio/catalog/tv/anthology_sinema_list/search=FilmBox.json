@@ -10,28 +10,6 @@
       "genres": [
         "Sinema"
       ]
-    },
-    {
-      "id": "tv:filmboxaksiyon.tr",
-      "type": "tv",
-      "name": "FilmBox Aksiyon",
-      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/filmboxaksiyon.png",
-      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/filmboxaksiyon.png",
-      "description": "Sinema • FilmBox Aksiyon Canlı [Türkçe]",
-      "genres": [
-        "Sinema"
-      ]
-    },
-    {
-      "id": "tv:filmboxkadirinanir.tr",
-      "type": "tv",
-      "name": "FilmBox Kadir İnanır",
-      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/filmboxkadirinanir.png",
-      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/filmboxkadirinanir.png",
-      "description": "Sinema • FilmBox Kadir İnanır Canlı [Türkçe]",
-      "genres": [
-        "Sinema"
-      ]
     }
   ]
 }

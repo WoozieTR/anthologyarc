@@ -1,0 +1,15 @@
+{
+  "metas": [
+    {
+      "id": "tv:KralPopTV.tr",
+      "type": "tv",
+      "name": "Kral Pop TV HD",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kralpop.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/kralpop.png",
+      "description": "Müzik & Eğlence • Kral Pop TV HD Canlı [Türkçe]",
+      "genres": [
+        "Müzik & Eğlence"
+      ]
+    }
+  ]
+}

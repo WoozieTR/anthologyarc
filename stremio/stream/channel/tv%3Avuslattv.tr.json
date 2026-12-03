@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Vuslat TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/d277QImbB07EpAFnUZ9myEMEtB6k1h1pggpIeznnV6DS1D5mAYVb5MEraV5ABzVJ_J0lM5yIcuhLNjfoCqo-Sv5LQwrCYfRttwV3hlMK0yDRwseUyC71nbz02O74UC1QD_WvTo4Ceu4yHU0Gw3Y0NoqkK1NEugv2ypZ7-QdBCw9BxMgPH3UMVynITj2eLBKY6nHcO-7-aLaNyoBUTn3LFbQhzLc4FCGW3BPlc8FbArsd978z2FbfJgSKGAjZ7-5D/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Vuslat TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/kJZEidQ3nNVu59np40bhrj08UEjkiGdkxqjv1bGAf0G-2-jTJRXOiJfVJJN2KwnwkU_smzGJ0vlzlCHhrDJHjlNdit7X9GDl61ammvI2KPi1OGENl8Unna_hkkjUa6KvzcJl9ki4MifaNbyfhfwa46B72BO0cZ5WtR2tvoWz4O7GxE8lrUhUkAu8MCGh7JaNdWpfe8TBsB_0ZQc3J-3Lne94hM-Xb2TNzI79po5kkgWGYMuBLAuGnKdxfwk-_Zx9/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Euro Sport 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/NYZnb2mHpesWoeCwlSxcJPEuPd-WRZ87XSCWcXiQ2R4WhI21jmm-uRVqoTGOa-dpAgnkz_Nb6q86kLO6_7ZI32awtjosfwUcZixS94FLtjrsTMhYp5Fw3lRg1OHyecI5H0NkIyHtrH4HvCE9y8IcjZMjoK1FTwscxrx1PfTTWUmAdURd2vZwfTZfggF6oO515rw6j5A4QrDoRQpBoSdBSjKcr_Y_-AEO8Ct02xhkF4CT-JskdAWQQXlsW1IW1hQw/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/7AJd-V-gYyzp8jG-JFVRHq79n6HIRLBgulAK-rrpZZgTwu0LED_7HNRtKdIvC_vjIRBzdga1fkBMMdWiNaFxjfMuWErM5XwtvltYUU84vhZBCb5yDGGmQ3YMKaTOh3MnCY8AeHQHzHDMSWBrUAF-tqCLb_RWIyBbfUgyQCy0j_mNqV37WeSM5nOzfbZB27-FHVhLdX76Fqm-92KlwumlqpT_Mk88dEAB49N8IABdIpGSiR3QO9wBewMCavmVRFoM/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,7 +14,7 @@
     {
       "name": "⌜ MahsunSports ⌟",
       "title": "Euro Sport 1 HD [1080p HD]",
-      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivees1.m3u8",
+      "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivees1.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
@@ -23,11 +23,12 @@
       }
     },
     {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Euro Sport 1 HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/qJV2ZMdj80CWwEVkl_x8riIByhWviA-VpaGoJhonS3j-puMny_iq82sZXCAzzH2rtQfVVGKP14QGm04QJa63f7BDYo6ErJdEKnrzP9_FTQyN5DL-ULiVZ3wCsLgMmp9rcbG97Iw6nAgv6YjkEeoKxOxa7Iae0GVpFPl_zdmGxqF7V2iX8kJflVosLtIv0kyMc1P0cTR76qrJnlayyxtdchR6Ol2PgAKfipNF77Kj4cxEGDtEAKiPrQeK2_-gLPR5/hls/index.m3u8",
+      "name": "⌜ Anthology Spor ⌟",
+      "title": "Euro Sport 1 HD [Canlı]",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivees1.m3u8",
       "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
       },
       "behaviorHints": {
         "isLive": true

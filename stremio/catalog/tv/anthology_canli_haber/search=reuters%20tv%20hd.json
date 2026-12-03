@@ -1,0 +1,15 @@
+{
+  "metas": [
+    {
+      "id": "tv:ReutersTV.tr",
+      "type": "tv",
+      "name": "Reuters TV HD",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/reuterstv.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/reuterstv.png",
+      "description": "Haber • Reuters TV HD Canlı [İngilizce]",
+      "genres": [
+        "Haber"
+      ]
+    }
+  ]
+}

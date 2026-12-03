@@ -1,0 +1,15 @@
+{
+  "metas": [
+    {
+      "id": "tv:FinansTurk.tr",
+      "type": "tv",
+      "name": "Finans Türk",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/finansturk.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/finansturk.png",
+      "description": "Haber • Finans Türk Canlı [Türkçe]",
+      "genres": [
+        "Haber"
+      ]
+    }
+  ]
+}

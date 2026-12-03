@@ -1,0 +1,15 @@
+{
+  "metas": [
+    {
+      "id": "tv:DiyanetTV.tr",
+      "type": "tv",
+      "name": "Diyanet TV HD",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/diyanettv.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/diyanettv.png",
+      "description": "Ulusal • Diyanet TV HD Canlı [Türkçe]",
+      "genres": [
+        "Ulusal"
+      ]
+    }
+  ]
+}

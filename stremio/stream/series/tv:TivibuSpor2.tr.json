@@ -3,7 +3,7 @@
     {
       "name": "⌜ MahsunSports ⌟",
       "title": "Tivibu Spor 2 HD [1080p HD]",
-      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets2.m3u8",
+      "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivets2.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
       },
@@ -12,22 +12,9 @@
       }
     },
     {
-      "name": "⌜ AlemdarSport ⌟",
-      "title": "Tivibu Spor 2 HD [1080p FHD]",
-      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/tivibu2/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://alemdarsport.cfd",
-        "Origin": "https://alemdarsport.cfd"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S1 ⌟",
       "title": "Tivibu Spor 2 HD [Kool.ws · Sunucu 1 · 1080p FHD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LXTQklBR38TitEkQBpqcH0xMgqoJ2ZKyQOKP0ZP7SIPFcF77DCacfJsdcpSCTdahmkCObLFJpF-Nu7ZKcnx5tuz5nofsj2FO3AjIk8JUPki7VX_OTQwJBMdItxg3sYcXtBH7mKl9ETCkM8oZ6Tb6LX4kKaCLUFlF0UsMIfOgTG20PTexBjXH0qi7oZp28vuy5iODNQ8STvmXXtDdjjc1sv9pctfnJRWlSNz6ohSjkOFNNLxn4AyHzuEkdRgVjGiJ/hls/index.m3u8",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/CTKZ8Aon16laM9ofbaK-ivG8ey73OmAQ-WQeqK8B7sF8Gae09bTUSzgqniz57HeTuraDHQHi9HaxVM9ukNO1MYo7GkeUJY2UhvF5YBjwkwezQc2FZsjpXrF_PVUvW0LppKQZA6Mu5kOa8fU5uIbIQkmgy3Ac4CQRiyuoPylCxjgsukTgmwpzGq3_sR2scyIgbhEc6tEKnpKhYYgK_-PXdCF8zSwjknC4E0LGKcu_1_1vlD_WFEsxZ6VK88Zf-_u7/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -38,9 +25,32 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Tivibu Spor 2 HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0fLxUGEiqxapETW5yIm1qyf6gFTNKgtmZ74XolH2SiYlXHtc7vdursJdiibEns8vCkfUT5jBOmHaln9hJxaUp7Dh8xneUr27z4EalAGcUYgjMVnBQ2TKirB7u1NOektGJJbBZtKavBL7_J2Pug8feEHbcRuSMiCaP1E7s75FVpWZkFfbOcOcFQmaMsL8IsoxErOOdRgm3KcQZGTdy2gHIoTcrD51gYVEza-Pbp-9wY5bpRkxYDz_DdSjdpEWYoRe/hls/index.m3u8",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RRvAZ5YPMMraV03a9MCbQEqg4JssJw6f9JTuayL26-vgiN6Van7pNW4ThiDEU7jTAtraQ4-kF4A7ADigf8Tar7a-2qYM69flHpmuxHNS_GPnpkI4tNvS7W0vGfOYC1jvlokGljWTfIHGrtIQQUIqu6q-5dhF-9WkxlS_AQLyLqPpDoAcM5gGiA6QH0dLQWRMRqp1byyXR_G1FB6sYuR6wVmp4fGQ_-yIM2BpzJfRMRD0qqlyHwQCubBBCM00EQ5X/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Tivibu Spor 2 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/uYdqwdbP4jeqhmf-3A_8wNMq8I1rJxcaKUXvlSY9quXXm7sBDcRj8NFOoz3cKqjJvS7zRj_PcXgih0t-dAdiMW_khdGRTq1zc8Ts6Ow1O0Nkp0YYbyCuk62QBUwwCknWwWcMOpwPXlrctJZXXqN02nDuBV1xwFaVbDRn1x5pbh2B_Up0GtjtXF7ym3udz8MQ6__99dvRqBxnz4wF3oUroOpywIPEnaukPtj5OjcGiPBeFcVA9qrYKk6meTKoBSsV/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Anthology Spor ⌟",
+      "title": "Tivibu Spor 2 HD [Canlı]",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets2.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
       },
       "behaviorHints": {
         "isLive": true

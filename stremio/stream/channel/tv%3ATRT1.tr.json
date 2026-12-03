@@ -27,7 +27,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TRT 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/qMzmqizQWpaOpt1CZLqGBNMaYVt_DXR8_SdE6rkrz5YXShwGsgxM0zCtuZegfUF-AJLzmhGFtZjY536yBganyXi0daivop8F86B9FUnTIIDgufnbjuDq277xztVp2tly8sDsjrXQhU08OMriUHAbbfbt6d80iI92VXl2dDAHNyrN3dDrIoLwnrG6J5AvdE209_rryBMlVQ2eeHvDMveIRhtvNH0raP0nBjXy_NS_TKTOLPupHq6sKOv1hsh4J_FG/hls/index.m3u8",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RC1LOcjqw1o6x49qNOBj31KfQsvDKyWMwL8CZyLMz_dmaKEIEFzizxAJb5FjOvOv0cIkQ2dNFwDsHBESBvdk__o7kVdRZfr3gxk4cmdwwVLIRm1FOpjhHeJnrLXxLuFKZ5cIzgeYGVw5uinQrZexitkFZYLgQtLNPXQAHAgACASZdH4YiiV-pzV8aHfLldNnApU00nfvxKzdj_gV0YuPfWlZjpwJWsER3JqKcLHxm7CXUfxGHtyQ4S9yH267ABYw/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -38,7 +38,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "TRT 1 HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/N5k92Fmmk-suGIZo_kCel0Mt8EpqplmgqLhu5xkOSzC5RkAyD1jqdtckyyJIeIdhzMtup3GgJfmHdTR-RtnL6_aodMi9InGweyySxktQvo_Ih8jGpoNLoHX9jUQga7NtJczWYUgVdAtJrDmbytyvaNbaf-k4PbHDI5fwNuldNTlu8YyVHWXY427ev3lYrN_1d4UHgLMrr_669-wHWo1QbZDJeR-_nmtBJh3qfWo3-pgNGejKDXnwyd8YLOS_lYZ6/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/75slcAT9Ur8hYtwlSemj5-xSCavzDkIuP4H-_bWqr8KNzEQ-yMZuNhP4De8oac8eUJs57InRT2wDo6NYTK0Gk9_2kYWrOy5WptwDiASdcS4BOwjTK-L73nLyOSPpNM20y7V1XSpnEzRuPAsX57jvKiJjz5640XjRWJ3WPHPFlB1qgbCOgK0XrM_oqLMI72p-n4zX7nRSe_DBCYs70O3u7-fHaO-4sz3-lZUgv859Ovh_EGOm_uX8hIxg2N6JxcaJ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TRT 1 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/VxOevxKAU3vfdaLau3v1PtzKX03hoINUo5js_v-YIhXXsHz9SfTaRAzEgdVUX7WauhQ-hm0mrcRERYNZI6Y5v0WcWVxhZWf3tSadC3dLV3lsF3DgskyfYNYjJYicKJ3cdxy8nP7jY3zvvcXYRMtygS8KLmRZx57k-LJEs9xknn9CHHEafEKONnNqd-4Nw9rwoSUID_aiqbQ3F_SpjLFciqZ1Nsd-m80gQehzsNY_DnL0egT8qEe1XyLBI5t9xToY/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

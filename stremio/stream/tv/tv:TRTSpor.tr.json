@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TRT Spor HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/f3zjANfF4iJMX1GmpaGuCpWHNi_1FnE43Dw11LZF-pzmhHL0uK7I_3L-20pIaG5TKWACiCWrQGZQb-Y-CsCSWPAr6NlxrfHMiepKjQeX4_xgUsgxxl4JwHbXoi-VW24uZWmfj8VG4Miy-AOWibEVPr70JwDlM5uIgvDaDZWZzsTUtkEg948HOReSFwkkGYT5s952a7XuTPd6QwPopbMYkpdWkm-2TpxIY7aD3XXONQrIN0T6RMQ8lisOpesteHtc/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/HqWqReACj373DGQzisrHVVUeGcFB3yauxpojceq31JdaoxADnxbswnH-efWbX7W6WoQx1gWlRlZNmkDlaMyr-WT6lvmCBrEtHyOVBVqkIV5rl0rmouDmZO2WZ5lLjA6DfKr3njLOF8tLZ2G-12u0Hw6EgeCvlwWCR4YAxN-DSUV9u_cwNREtkGyQGyA6FvgT7RKUoeNseb62ITEDiMYgfYK2Xa-YtzEGAsvQuj8l3flcppB9ZrLEDFT4K9wbP2Qz/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -12,22 +12,9 @@
       }
     },
     {
-      "name": "⌜ AlemdarSport ⌟",
-      "title": "TRT Spor HD [1080p FHD]",
-      "url": "https://alemdar.e56334ad5bbbc0ca4c80f717246c2500.cfd/mdalemdar/trtspor/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Referer": "https://alemdarsport.cfd",
-        "Origin": "https://alemdarsport.cfd"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "TRT Spor HD [1080p FHD]",
-      "url": "https://css.d6e3ess6e065r5.help//trtspor/tracks-v1a1/mono.m3u8",
+      "url": "https://css.d6e3ess4e065k2.help//trtspor/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
@@ -38,9 +25,20 @@
       }
     },
     {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "TRT Spor HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Gg04OGCMQPD_GHgtzYo4Ue81gpGFi-0EvZps42CLmWEIWyVV7jlHRw5jQkSXlcSYJy5f903EwOC6I0S7Ma4WnOWewFZFdTMq11Sy9NGDPnNriJvwsk45FDnFUgfI3HCjWjkPhbLU_Wx5HjcWdwQGTSOcUlUOjmDZVODZQ4N-YnMfki3_7HH5zK0KpA5kFUKW9HjBlHlI7RrQ6ST7YCpXbZAC0_PuLuglrvOq-OOkhsa9lA9UEIfQTp5I5mTqbYDc/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S7 ⌟",
       "title": "TRT Spor HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/03I5EftYNvSsZNCRCPIy1teNhPV_fHiJesDGDA0b8lMs_d22evVk8gMxv-VyEF9B1fRWRuIPJ5aVUu6p-D7fGYtg0KDBUXH4xVeX-0bQrS_E7FbYECQ-GQPbWv_NrN9DpXVrWEIowT7pbS5qpV3VTLp5rMV8EXjRI4cW9ZudUTrjlNlR1clrhQRZfgKDqEgSXzKMDiC1xGlY0aiG-CH9Dboi_MjebxO6XLephWr3im3lsrwH0DRQwjrYWZSjkoko/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/oWi-05Q8-D8BmR3rLct4m0EGnf_2vCqNQ3tWR_eXOpFykPsbUSxd-AGbw_dmbNs-rOIqcQ0pYDB4MFHPzgkv1YW4sl6LQRuIzKqfbycnFqccbvrOLHOk7zAMmfOmmwZ2B_v9qq3nqx6Z5yg74S8hnNlKrKd83aWx7BzGKAXgKA89eAVJfmptvMeUcJCgOcJhOLWnx2jIjpHIIV4F1SfmnfS-1ShMvPukuaa6I5mOwbi6yskaeAZ_6PYM942qzmcX/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

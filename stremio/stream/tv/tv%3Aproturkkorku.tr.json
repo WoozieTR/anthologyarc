@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Proturk Korku [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/KxxIGD_4lwr1-z0YwxhfDnhGcS3xN2yh9pqTZMHX89_bj6iRcTr4Dj2TIf_XC8s27dpjKHbDUkCKGhtMbpJ7qUh5dS2w3unebhDMFeHh0-EW_pm7V8bnik0M_xtERwCRpfsJCN-sgHxJNfQd2BBusVxMa65g_PDNkFwJxiCcet2qxSUXZmOJNq3Edt7zt7SC9YBqcq0ZpiL9spXsAeriNTZIV2f7ez32dZkiup2-2Bca9SqjB9f8A0XS3PWOCeYR/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "metas": [
+    {
+      "id": "tv:TYTTurk.tr",
+      "type": "tv",
+      "name": "TYT Türk HD",
+      "poster": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tytturk.png",
+      "background": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/canli/tytturk.png",
+      "description": "Ulusal • TYT Türk HD Canlı [Türkçe]",
+      "genres": [
+        "Ulusal"
+      ]
+    }
+  ]
+}

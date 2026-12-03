@@ -3,9 +3,32 @@
     {
       "name": "⌜ MahsunSports ⌟",
       "title": "iDMAN Tv HD [1080p HD]",
-      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveidm.m3u8",
+      "url": "https://andro.evrenesoglu257.click/checklist/androstreamliveidm.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "iDMAN Tv HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/I5Xx4Gu_xMwpk09C9r3-0t2gIRrwvU7IsyEflhc9UWPhgMIAqhe5tx0jGVaIK5jYrHn2e-1L1pSM5k66vr_nNX1HEp2PYrpbwWubX-48YV035lJKRQnmkU5Sx5TmFteqyqw49yLJjCjKB2tjtHU_Ey3PBHyqXNJktReMZ77-mArRRJISs2v9pCMMHyNLPhlaLPSPcMKhCUq61IpZ3eJPs9EFAz6zqfQ84AHel0ajDVVQJ4araY_mmoxktEpkwZEf/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Anthology Spor ⌟",
+      "title": "iDMAN Tv HD [Canlı]",
+      "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveidm.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept": "*/*"
       },
       "behaviorHints": {
         "isLive": true
