@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Aksaray Kanal 68 [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/SOgDP5V_rncxUNdcpQCGSRwQ8KvqAYgvUEA9h6sqckUm6sBlNWcaF85IYsoS4ZHi0r9GO3wkC810yGAZ5S-tVLXfR6jwKzhLOujc0ApBaC8NkfRPcCe68kerHcB3EZI1nBI_5loqMENsfpVTyfrAAglEjZDYwVj24Yrhq53MrTCoXfXziXodnIyCMopGLu56cV8nJjP8o8_HhOb_u6zHVolrPdOehbIGFABlTjgJXF15LvEXogoax47agat0V8wr/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

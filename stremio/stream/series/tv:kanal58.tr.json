@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Kanal 58 [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/9MsykAflQdLhd9logWc4_t-pTHIMqY-ESs7mqEc-FvHXU8MtG68blIR4pbyEijZI1AVppnugklrdn6_oUDQmKtZvFf6he5stc2wS4VG1jpbGZ6_S66sdtxnjNoxdZeCa3dfWyHSrexKFenOh8pX8iZQsU-fw3O37Z1kLm2wMyLkznGnoyntvb4vyazVOU5PelWVbpv0hCrHAakerO2Arhg2CVkj-GmvGMt0dI3Cx8QRD9O6fdXhHHvg2IAEp3Ov0/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Kanal 58 [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xE4chot7YVqqfhmO6sPNy5CuXpasE6z-estlrDRX6kroWybbJy4PShBwTXNNgvks9QwWVCmzhr0ZZ3-tLCBk4yNOzrfdiszFT7DC6QAbQ5hn4ShMwtGuvv7fpRhlp02MCpZ8orB0iC8lBdUqjPue_aq4ORRbvGB4Xmahb1Vm0bVvg6ek_AL0fsWQAzV7h13EVO2Jnxvb9DDgulpihync44YAom1pNfHxWyM4kthPSEPiKr0nAJGcLBOzAqiGtMFh/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

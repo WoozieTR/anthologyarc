@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Euro Sport 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/7AJd-V-gYyzp8jG-JFVRHq79n6HIRLBgulAK-rrpZZgTwu0LED_7HNRtKdIvC_vjIRBzdga1fkBMMdWiNaFxjfMuWErM5XwtvltYUU84vhZBCb5yDGGmQ3YMKaTOh3MnCY8AeHQHzHDMSWBrUAF-tqCLb_RWIyBbfUgyQCy0j_mNqV37WeSM5nOzfbZB27-FHVhLdX76Fqm-92KlwumlqpT_Mk88dEAB49N8IABdIpGSiR3QO9wBewMCavmVRFoM/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/ztBiq9M-30HXDWujUqbvMRK6hpraDW15sfOjMa5y63AUv1CQHcxlp6D6AjMkODi-l3nVHYpCn2fXuwBo96ncmcTJAVmk7-dUau0_NCWToSkMMI-UBV7hWJwTLZZiZ7pRe7FT-popBE_xa4a8axNbBsQ9xzJRumuCXRkALzLABkwgHJJKExKOJzPID7ylW4msTcR4B31CjN2e-wDI4hmhYjq9fmbxLTZhHUPztBvs0Q4CQ1MtUXyli7TTwNBunuFR/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -17,6 +17,17 @@
       "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivees1.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Euro Sport 1 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/MVJ1ZA4sOpTjiB-g1usnCGMHcCE8DuNJhbNsroK6J8KSSrtPARkQsGSAlhV5ej4pxoRWbjccPvPEMc6PtuBMf9Te-6glnDB95ozR6iPSVoFZAn3CjevlQUh_zi-59iaNmRxJkVXBUm9M1D6JoM7Y1Nbsrmnej9MctxNOannYISy4Ho1pyrMk6XisRZJ5PpJn9bNqSjjMuoqTi2-5UiA2GDoWUjKhItTXE2Xkd4XOGFWC_xYVBSCgq4ulbRHd8L33/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

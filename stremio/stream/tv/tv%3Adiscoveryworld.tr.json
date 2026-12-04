@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Discovery World [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/0LcpmyDjpG45Fm_3H7Tlh6p6tW9iOw0qJ-pX5VOALUW2MLqFTzR8qWmnFEQyooNx0ZKkVujI6Bjf0LaRl8kbjbLIPGxQl7BJWTSr327xYnOqRe6B9vvrimRE2MJJQHBoHnldoShLMrDdlHXtn1sZugLrG36N4Qbateam1Q9UmcLbBLiNP68b6J9izv5jEB0K5NuPanLWg0DZygGHIFFAS1hU8NV5e4jcP6N8c33iQFM8rVdf-yobchCyBerpm43W/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

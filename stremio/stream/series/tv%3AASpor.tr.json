@@ -1,6 +1,17 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "A Spor HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/K9VbwFGdf0Euke54NRFWUBnizzue0BG9NL4Sgb9zgz7iMsonbohbgxJs2EpnS-tu_O822RtRe8Hp7j2NhA5qeEu5TTDXyropxNA7_AioFCMZl6vCfBg4092neI3gVYk_Bkp8yx9aluNBsAXnp6A1RDzqJOKB8OT_xupBhoxupbHJ7GbV0d-sMx6HORNL0-u8mRnlRP5G5PUNHNwvUFLOK2cbjOuwHMI0M2sFUwJZ039Qgt2OjXPlqyvsAvRYB_Hj/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "A Spor HD [1080p FHD]",
       "url": "https://css.d6e3ess4e065k2.help//aspor/tracks-v1a1/mono.m3u8",
@@ -14,20 +25,9 @@
       }
     },
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "A Spor HD [Kool.ws · Sunucu 1 · 1080p FHD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/48vdknLCV4nspZVKtl0fOxk6TSfGCMh39G7xoFH1l-hkRsdA2wRO-KFmFNxm6VP24gb_Y6eBmZtKNyC4Ur5c7Wa9iKQIRQElHA9WjdATgsNf4fhyE1jP7F1bYfglHM-ijAOKQKSNqBDlDAGSLinQk8JxfrI88kDnFKm7Kx_Sh_S1xvrKR052LOARIrt55YTsOCiiB9dqge8Ek0JjPqb1mz5vjulfUi6aftvjE0CtaPdtEiiZC3-d5kLGjmOvZtNX/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S6 ⌟",
       "title": "A Spor HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/idXJGbScVuBXT_Sg-en0WXipIW1t39JFSwCKOMCwyUVRR6tB9KSgwbRwaKibc-YuHFEf_Ufedf-M89M6Fada6_8ldk-fXZvef1btYcyJ33eFlLVWDydkzwJkafE9CiVPG4gGl4JFqfbPYgLI7vfNxYIkfwv2-T0QUXQFIyYaicBVaYpCtQaQms0Ns1su74zAht0Kk9exm1ivSQzY8BMotPbvMjwz0WF63Y4Wbvy5woiFjf5iG0ZAcJJ744TWIWEG/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/xlqO4JyCOIKpzORgb4bxa2eYCxV6HdxMuMLum2Maz1bgLXjv86kJwlLDuxukPBbd8dHtdGRxUeQyzRb2mCCTxfsItv5JDhuWIwCSc0gHYjd0ck--cjTKXWXBCk_JaXKJBUMmbRPkD2fqCoyIyfdSEHjDMHSo02mMX_2eXf5agcK8NW7jkrGZTJ1DZ2l93p7i4tf3TDYtCVl-71aIL78iM0hJt-cmtR5GDEiMeuAEMIkyzmWrVNUs0sKqEGwb_Sg-/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -38,7 +38,7 @@
     {
       "name": "⌜ Kool S7 ⌟",
       "title": "A Spor HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/kKWBRjEd0YLfcfjSYBZsmOvFYG2gtnadNYweN46P7ojkjfx4wh1JOUSZ11gwVup9uwqp-5jfbY5FqfnPqPlTzEP9MSeE-uNLjdq93JHT0AtBTUqbh5_F83E4O_eY1iJpvd6N0e15-pALv7fjdAeom3myY8OUpO64YvR_VNG9970gNRDT2mwr-f-okHWGxLJoAX3gFZEeYHHZwUUqGTSBdcI3yRyEUvDgQPGdMUsPliE5ZS1HfBvrZONJqZbQ2Xtc/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/W5oxJ10_gA1SSD8U-Yz6oiUUI9in-l6ccNEK2cbUcfsV02EvPsgxpjdadw0xIFi3Z_LJlLsM277LghwO4BqCthnthTQ7D9W8AJCIRnJY_SHUGhGnIZ9z-SaK7lfdI8bHK1DimDk95wk7GU6PFB_3BF3dHx6MDOPWOfClYXGGigFWUFu6CZffXPsXjPGmb-XyR1EETvhVYOchZMCrDUC6l2JNciPlZAZ27KX0rksHMdenghVb9NMmPi8hUCyMfYRa/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

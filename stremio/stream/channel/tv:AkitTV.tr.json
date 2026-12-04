@@ -11,7 +11,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Akit TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/e7uAGVSkXF2XcYaZ3eyt78xiVYT-z7HuBswS4QMoCO5gbAZXnQ6MvRMMzI5uFHLwEzZlnOVsEE8jUmExmlwqqWZqh8gfFYRneVwoeECypjYT5lbfpdrLAbbFZXtDnTSuArPID4GyPMmygqYY3QjNcZdL8rKJFVNPA5pAopM8q5j7MDzLNN2p0Hto31XxRIwWyXEWhmA1wmYI5NlgOZbgPL_dFMdKzNqYKHE_snX7qX-tNzux20IB-Z5RPvaKlh9A/hls/index.m3u8",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/eBuyZXIeXTIcwttFgH2iFjvXkFaqd4vBSJGI5JqzUt22JvpPrXdmXFZl7VkmW_xyExwkvtSm5cfnU6VXc8CJnXDVkQorAnAuhmTDu0h_eUh0nCXRcs97uAMpvZyI0y2l1hmMkXw5jZkKWw_v0rjWgazE5qLsz6ftNFm9BwlBtpGWHRkXvxJJ9peW1JTN1R3eVd-FHBPePjNFLBjo4vjW9QsBFUtAHKHPvzi48t0UryiCOTrrnOqhCrVeHuhH_ul2/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Akit TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/nrru9plpHmunkwbZiqet-PTKTHGy3xO-NQ3PMIJN0OdsoCingvcpFtVWXgbIolk-Q86c7d6S-cSC5zqXEPkO4x6EioDLWxHVuTrPRoTfAfqhUieaY8SeMRhHaDaCfyo4N0P7Q_khnLkIeINeALv3t_zmQH-q2KUZ3HH2fBSyT_5LQ1OohwEolQScIx-A-riTB_PmqetzA0Yq_kwfpQOThCKuekZ_CGtwgfgfCbmaY7dCY0QDdDT2YppT_cBr-1Di/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

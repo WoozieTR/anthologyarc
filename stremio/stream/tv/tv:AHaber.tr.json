@@ -14,8 +14,8 @@
     },
     {
       "name": "⌜ Kool S1 ⌟",
-      "title": "A Haber HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LxBTAUK7xZgKM1UUOCJLpQJ5VcD6Fisk_f-l3PYDYSwBaeYkjzINstuj4kNduOg4jNP8msmHLq4frWiq10e86W4dQEnNrRLPxaQ4HFQwTqctq0B-QBg8cZhVQvIZ2Mncisv4odDpnwCRobLJTGdgoQIbrspjygZIVKGR3sY7G81-sIhGe99iUu3ZmRsJVx87PyTu3ff-BZGBw7CjM5si7Z6dDqmVQqQrNS7c6eqf19hS7hH6JcUVjlUtRy4vrcAC/hls/index.m3u8",
+      "title": "A Haber HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JkrczqpMojZ0vnGKRKB43Kz2w1T0Prtc9NehcfsiqwY0s5P4q1f6s5wtfJ-Ezub__kj1zL_UsG_oLR_vvw-zbj4yaLnxIwhXL3XlEYIwgUD5ViOt9wOFkAOnq1xnK_tGa7y7lsZsJ2YnuTWkvDDQFMF2qHKZrX5IX98NVxLxX6484ZstamSa0ff2K8NLFYS2NmquabDnAzZ-oWYyGZl9ITseTc1QesQum2csRcYclDtk-KjY3u6PhXbN5wFDwkdC/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -26,7 +26,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "A Haber HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/h62rmaUEdmffj9vpaFlEBjRw5w6VhyRDj6SpGUOcR9AiBBQlGZ2yMlF07js0nPJzIft-q1-FIDXh8Z3B6snUR2qcArTPivgv8BMgEhtX9J4ilHFmNzd4S3L8ZXx01INdSSvVQIwU8t869DhKf39CxsUSwXEEO_4aRTHfvh-0nqwt-DzMUnJslW1vwLq2lQfUAwu43lSMOFvi1keA7FMVQWpqnAkWXLV5ZDGxV8jXheZ-S9oytnZuDREhgvsD4rRz/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/bN4_a3736idBveRihyu_MSUjD51i2198AScKrHImoOdxBrPKn_zEidIEHJ8jwgmshBST4bxxaZ4ZA2_A2q3PboM6XYqhF6HPHb_g0dqDK_q1N7E_Xb0l648wi3X4IgRJ1GKsIjYg-WJcgBzxmpVNJxDP5dhs2H8-4RXskbvoDq7w5RqdYe1ZQ4X-wa65x87y2Uf2G2IE2qhXVK8jwtivO61b-s5CEhpLDn0ohqbl7fzb2Jg89Re6PbplarSkHlTq/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "A Haber HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0FSewKvt0IuKQpv3zZGUFBAGdj6n5QC-kTrkK_fAMBYMXkEFfl7ENoMkfSl_DGxx9qbnShBlvS5Kzm54EM9K4luaMPmu7ZpRwQYhngEegqPXMHC1TyFSTEyMcuDpI2sdPwnQRbsJd7L7EJvAYn81QohuYZx27MfJ2gFDkp9m-oLk67_3nBT2s49cFzAKMBF5GJK51KDth76_OoGDCMdor2Kbx_DjkhdzUmKnxGlfRK0Ot03vQLSalR_73wvKSzqD/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

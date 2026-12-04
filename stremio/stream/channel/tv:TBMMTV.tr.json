@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "TBMM TV [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/oNSTnp00kJQk4puHun1R74tl5qpELFwf083iaIIxXpWpTwWXdAGPk22dOMidGdIJPICfv52lUNjyfxY9RHU4cZCyPcXibYuR7b4mYuqES0W9P1ET_Kj23vo3ffhE_kI96eRW-_DyEFdnEwhIHpFf-eAreBHvkA16TEZdsxOjAHlZimKx7MJlEYAMTM4arOCCUAhhjF_2ju9_dydtHh9RIuy0oqwlQCEtJZOnNTEZxmqFdYwxmCM_FMp-Ed-Dsjo6/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

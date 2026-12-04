@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "BBC Earth Premiere [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/PnNFXbj-XptbFszwk3taJ48LEs2R4YGGdSQJ7ydK5hu2CiZGTpdIl1MGVv_eCZo99NvWVQno6ODwSFVjGH5KeBV4GrKl39Bh4oKOTmqH5d5X31FDJCcWVHV4Al-lrljsQM5iJ7WhHjovfQQ5DlGXgWpZOQXzmWSEsnrXnxtZPnME9ACbQG-ghYVs2OD-gKGV-LRjaQ2-IcLqT41vCE0VkZfrV_IORpEktAdxRDfMh_gxeEPIqbZRGO3mWqCAork9/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
