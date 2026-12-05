@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Proturk Vizyon [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.156.74.195:8008/sunshine/J_Ghz78J_bGLx_44MIjrFsaBqAJPQuNR2y_tx2v2535cq5jc2gXhXHVK8PArcG-bZSdknMTIBHmwORrA08FWqoATDfBBnSow8ruwT8zRmKlLptNzC5TdnGEAsVcwY4_joRJjjTDcVOlE1_01ni7ybqw1ZEe4QPRDHP-_jiDn4qqnB_PIjJCQ06b8AgJ5Axei-UM24BZAK9fZ3aUOyDSwPrYCdsCdpjNr89800I7eLL8fwrvgG_XXqIIkF16_OFYa/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Sinema Aksiyon 2 [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://185.156.74.195:8008/sunshine/byxQkIBlUKw-yojl2c6cx_3rotEZwFTNdkvx46Wbyye6aLvRszLTtTIq5pQ7gV5bUOIBbTEbmZd-pzl01rRJVjTqoyXDBv4YLXW7OkWeuCCzLGOj0-cNTJqrJejf2MYB5NtZBq9ZR1VMf-u79hxXKDRWR8vOho1_-yfPugZWpJ0_BegArA1PZkKuOSP89r-W7cv5ekHXXcklaZ0kAJ8PkTwz_9F4Oya87OPFUhUcSNb6ivo1_eysJNc-CQJQTOgX/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -12,6 +12,17 @@
       }
     },
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "iDMAN Tv HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.165:8008/sunshine/Q4xsrFa8u1MRO5yoytUDaRAvrgR-8chxut-YzyjvBNElgsjeOprvSK_akaAeTawgHCQqmxvEm75sFAH7yXC4I8x6g9iBck1GWyQoQN8q5w3ZOka9NrckEAj9zt-9x1cuTQqt-_b4bu4hUqHdWf8ahN60Y5Sfq-BXtAnzLwmt6yXHuqwmt1HhLiEdxZ2bxHqWYh6AkKi_9LPsbL5AAiNWtocO18xFXu6yZULxfTDKFuxne7KvRc_hS6UQyrWt3gy1/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "iDMAN Tv HD [Canlı]",
       "url": "https://andro.evrenesoglu235.click/checklist/androstreamliveidm.m3u8",

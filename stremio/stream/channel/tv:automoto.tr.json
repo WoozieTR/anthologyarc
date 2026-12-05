@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Automoto (fr) [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.168:8008/sunshine/EaQGdjL4iA4S3gHg1go81o2QhZbz3xNXuj_JesMDWfjrO0UOTnkZRKUOSgmV3yDYdjG-pKar3KoUNsiQGXbyw5K8B27-k4OKJlP8lcc7WGTaP1Z6AMRFJ3H-Dlc1e8y-kcneeijEE8fq04C62Alm38v0EAb6zM4za6UGLCLUgMUPxSCVLqlWcRXRuSr7C-AbyRnQXviGyKfGFsmv7RU1dzwxE7ghWysIY_qDG86i7_jLmBNXA1CcqtpzBbM2GFMx/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

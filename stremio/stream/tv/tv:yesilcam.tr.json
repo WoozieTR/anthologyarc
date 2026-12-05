@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Yeşilçam [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.165:8008/sunshine/ZoNgqy6z3lxuQdctOP1f9BG-FbjkunNjbdg5TwvXVuwXsoDu4vcomBVop2ZK3hjlJdCq92GOApP44KCVGMDXyZxU_Qffw2B9PLmEakjk-lp-6fou0606ND2r3LHglZlesaaBaR0mXyqiWfRQW58BpyPxWxLqK3J2g1zWjcMgYgAnZ1GXFWl72Lj9OTe7nl2rMqS5EsVcVhj7_qXhkUQ44W2jMEmBBWnvqGb84MTLyQrar0wLt6RqqeEjwTuuWcx3/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

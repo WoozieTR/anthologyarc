@@ -15,18 +15,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Number 1 TV HD [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/UqV2lspb9HhAPQIijTpTf-Esb3sYOLMKs0KRPqYZWRgKY8dZx9VYVAvgFDoVBNUA73bsDIIlOn7HmpfzBXVHMPK7BnLRVBcIma2K4rT6s4luem_kr0c2NMBYVR-MKCCngfMdz7H76IInpJgaAl3ZJH3PGVPan0pmyr3M8OEaGeLw5_VG_9koc2ND-HYMLyf8c5PwIv37UZbpZ-IcGUFBYviNqx2iwp5pYIEqIS-T-LJP3pdCf_Xua_KonXAiHoog/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Number 1 TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/XubBzmj6UJBILG5iF_vpOzTcughuCNF4OTx2NzHLDYIhhg6kqkWqYJlERwXGWPYld2HPOFlnqwR8HWaKHuaoaMXcgrqz69aiAOFuHIBhlQfqHvjPHMco-KhMB6WMLLkl05slDwmdUYXHaawfcDtNRKJTY6N7_8l3QKOfUl-lBVFtYbcIWUpDBaLSxQcsNyQHdzxWsiRmgDHQKUlyosbh8ob5El3cvBWXiPbizEm7b8BVdKtepqBcXjJPfzXzGVx9/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/wHWKESl0GFVEZSq6IIIOICAL6cZ0mli6TBSjKgar2wuVy0GEwv4CCkXcT4r-C8IZDpeo6uyQNotEtVjlg729ZW9-D9wLczfaZ2bxq_mn-tvRKCLjj-cDcSpI-YmcS6iy6mJM0H7ZKio15zF5EyC2vk_SoNpKtXkhKLiUOuhGdtbirBiZVKTJteabOqk3nGD9zlCaW01PW31eADXkivNKBBTp65woBDZKIZ1_xeAzgo5cJskxJ73LDLA0cYFjGUyb/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

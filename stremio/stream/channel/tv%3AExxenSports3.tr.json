@@ -14,7 +14,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Exxen Sports 3 HD [Kool.ws · Sunucu 1 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/AiE_5nYqtkr5GOLl9GCBMCSKEBlCwnxBzoOT7n-z0cCVsoGbZE97SyzHCECFNCqmQe7KHqlfP1GOQXQR90K1VYOr22wTDJb2E00flR3Ja1CzdQzeMcQk016wFuZ73XT2LXSvKb2LPKD0TptkJ8M9xK-TtGhIh6nej0JyN-G2GTLfgUquCrxkmLqGYiOZHxOMEYns041HZ4V5gnO14hD8TfI21pZ4NAlDIh3JAuetpK81EksYzCMAFkr_S4t6GAuj/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/wPRtQ2_uHhsedYaQ9mppterbwVVCyOYQRoTN21ZwkYvwsbEOuG-e7OJlT-jW0342ybotdl-6zv_RNGl4j7ZRUTMZARXL2zzaGuFiBLkMNJ_WXAARFTnqEBZ24p3ir_zxKBif85ZlVIUl5LpO9APcLy1B-jSffPt4nOBiDAqHHvVNnCaF5a-HTDZab8jWiEoPnUyp7r4yfHeB8v_RslTacbUHEfENm39NLmUWkeOZXEyhvMZcrnZ-KzCkPo8L5DXc/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Exxen Sports 3 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/arI4WKYfOZZ0OnlReeMCKEDpO6I6b9tqfTyIgy2uQrtU6TmVU9hpe86ViyXtN3tZk6c231UCa3NPHBBC3YcqqocAAmyvJrL4m9vN3C5JYaF1dOh5ljiHZXesyT9EzFoQt-GaaAMUpTmuzJOy6AVLkI6jJOpNf2yCrmW7wsP8kG9cYJdERGBkylPUw9-Qy-hec4iGntCJIfer_rjfw_V3znuvGL1bcUOraQsvAZoWghXCgFs7X09h-3RB1ZhACvwM/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

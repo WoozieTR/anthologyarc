@@ -1,9 +1,20 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "KRT TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.165:8008/sunshine/uyJzTm6EmBR32P8XIBPtiIXxEatGVA17ZGpaxi7wlQjdDQcbON3stdKHy_mIpayNlrHK3gjrS2HmB3RYX4h1dWdfDC76Fb0O0ETDy5J5K3UYk62yZ0TnGdeok84HbJt2pyBwURoaMv7KddnT2RfBdE7yxyWXQPoLwgKRh9Ua3-LJFqCfu_XnABgMCjYjgc9m4QeyN2HI0JvYrrDJALH7fwQFgC1qwIN60_R2pmk_-97vL4_nmza1Dlc8uhXV8qTQ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S6 ⌟",
       "title": "KRT TV [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/aT5YBVSC8Ydz8dDNUFQZNEoKn1Df0onSkEmIihotSdE4_pGI4tXSMnACz9OrF1SBmFPEgI_p-jHwmtxiryzfjuGPHL5o5l6re958G8qnv2zdwCjZd8WssP9fBP3Z7VhCmFpXYB_oqZny7KGLEWz3CZrenILLM2uVVd1wfowNVbtrFAH68M5lUbxs5og_rPOUGuLGU1BJoXHKyy1rkHag_XbkyQpZ5X6UOKVAAA4n35A2m5J1j61Wwye9AjRWCsGA/hls/index.m3u8",
+      "url": "http://31.43.191.202:8008/sunshine/ioMjyX1ydGgpOUcgv5Gvyt5J1zPpp6GEHoLWSWHkogSV8Y0Ubl3-zREZidpYnJjnvUhrZHF6GYS1tEU7WPUEYeSCDq8aHR47bF77G870MXtQ5FpAvAPWXBgWk7g4eO7UTuhe8dLzeK88mE3WTEFt1Ea70tibM8VgkvKg6zHV2B_dRBuIesDuEXF_ES3W7cAhoYhlOWkeJR0qemyFoA7d1kHnOOR4fCy3t42wJDKUh_skp3yMlmonsFCSmH41PFxt/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

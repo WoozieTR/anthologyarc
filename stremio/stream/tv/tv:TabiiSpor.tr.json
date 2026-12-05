@@ -12,6 +12,28 @@
       }
     },
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Tabii Spor HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.68:8008/sunshine/61lmQCZYI29de4q9DJjvuqPLOE9Uxmnh7uSYb1p33Z22fqrII_AxH6IhxQne5K1Dbtt4UM3Y9H4KztEmj4ViIoTAnDKydXroJ6tH3a_NOYJaQ3nuhS93yE6PaWATiL9IRx5ruiJK1iM9JE_JqDQ8-a9ZcoJlbdPWSkvaY4tqWD8Lod5uPDA80UXTinGbqs1GsTNGa656lNPdbQKSn2zZP6f9wp3LUCxVwfyr_tExqugcYDPrQ0z4uQTfs5KvoiFr/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Tabii Spor HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WV51Ou0GV7YuvuinhgN2Pkvrg_QVRaKHWf6ROaugVkA89AVQ_nCYMHMNh5cIKc7X3A1oQMd06EO6CQrx_qy2iB-EKyPSQKzzGvxEypURL9HtybMjnoG7E3dNv5as8jE6gRxuRWcpoDkqbu8Mp_x7fknnJCBJNFIYhuVxp9MSqGDkree_jJNOB-lVoh9fmM8dbB9Rwv8PmGgPiy1l6q7ErI0bojb70thzcg3UZ8-o_rzdFX5-e4BrO7kfhOFG4CD6/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "Tabii Spor HD [Canlı]",
       "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb.m3u8",

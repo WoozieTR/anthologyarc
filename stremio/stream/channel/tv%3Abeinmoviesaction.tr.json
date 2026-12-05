@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "beIN Movies Action [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ZPoQUpJ6XOjRZKWLog44RVBPdV3Oz46HVOi7tjILLqNmZ0jX7ZpkgWyNaYZ7RQgM-Q_kY5jC1UkAdHe62uU5fGwH8Bh3kdQT1p1qM_9H4Da-8k3Ov_jZB4zG3gFcNyR8G6d1fmy4RpAGrQ1004bBl2mE5Zp4r5eyyVizpdjCN3rPJTwPNq-bex9XRcYqd54aRCJp9xm_5BHQ716L0MPJKpmYZrMMuOIKofiJNHwDwKWT_Q4gC9ZmHny7BrAEA0fG/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Movies Action [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/50MQ1L8DE0oG1bAhQZp_eUfr3FvtiqnFvtEV0H6yFoohDBRcZ2h5wCrLYj6UTo_rPXi7_AUZle-tKmlTtCvFRpFB6GHKWGfSmsSCU083f-Tjtc59TbwiPSPNZeTS4ixWZKRz0KH1-bI48_YggNSVjNCSP933mfoX7QPRLAd2sASc6IqAa2LEzK2JpIBQp2mcB6EMfHbrrUe06ETzZ8ZtfUakfOMXNHYmO7dUgSLizCRbyRjZA6iVmZ44xodVQQvf/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

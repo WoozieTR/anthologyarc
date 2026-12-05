@@ -1,9 +1,20 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "BBC Earth [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.156.74.195:8008/sunshine/5fVUZKaK3CntbpmTTsh4TDD1UrOgUIsQ0KMUwJ7O1XpHi5QyC3-5WMkO3Fdp8749Vwpsd4YquXGKBia5wVBss0AUJ5DYjatzw3D1YZ3tEt8gsVqsPDs3x5c_NV9xYDSdlZOjMqmPKcrsZcUQmTuy3C7EpMxeyHYUyWs7RcAlsmCARg7gTF6WvCU3qorD8DKUHPHqXwZ4VwXQKWs-UwlB6EUiYq_7pdXWuIeaTNW-RQ8dEoBm2ZCYeqY4_oicqEpu/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S6 ⌟",
       "title": "BBC Earth [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/hvBD2b8dheusEzcMicNMPCXUY6285JvNIZ6KVRkc2JJWUotd2BggZDIvbEmmEIGXgh88eiD-wS9C7YSoKKHg1pY5V7GHLS0-XVvK6R5S9I1CJYAFZa64T3is-OWefduBN3OlRMQIkFBQTUO8aY_1K1TKodo-kdOXrBlI2ZMnnjV7BsLueeTnPM3T140dbmadja65vmizNqhF7q0E8pwFCn70-7YSyurnzH7ETSsGfpQrvTZ5EkiQKukATgkeKSQ6/hls/index.m3u8",
+      "url": "http://185.156.74.195:8008/sunshine/TYOh_4NNtHaMUFDhK2bQ4LgTsVCBvK6AuEsBvGgvdy8S9Cbijk_L8YWYDjjIz--ExMIAQeq31tmWlvHki2bZLAywgPo9K6oprFMl4LSyjlfTMMHuhwnU7-snA7xOeX4MzSl6IM8NN5zey_BLYHcg82l6dx_7Y2g2gLYj2Uxg_N5O7v80EE90LF4ex-lcQCf7MvQQIZRZIhQht5_JQ5kdi-9I6104efKZuViJlYkl3nXCjeXYzmKHvf1Ybwm6nXRj/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

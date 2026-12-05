@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Diyanet TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/qJkAh5WebqUgQN0MHkJF7po6Fu40evm6nUJbIeMsZ9zfDcZzrFN9Qi9_DntDuCBaO09kcoE31dJAndx_Wh8NWhxRCoyDUcHw5F0HTaZr5ckG_2hwcIS8mlLCuyv_OIGdI9ItsHH6otZzhQuaBVhms3DZi3CvzihecwC6WWH7cOGZ-u1QsS9ZuE0StCImxQbMZBEWymRpJGTWF3O3zOfM9KO10CJvV-p2ocDUUddlegE8psJt29_jpiYUb_-zYqF7/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

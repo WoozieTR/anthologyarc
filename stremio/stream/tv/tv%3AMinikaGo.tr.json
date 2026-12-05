@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Minika GO HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://185.244.37.56:8008/sunshine/ttECe8l8EKN383frGZgEebXSblLnHyXDAtlKc4VsP4iIyhOLUTRG5d7mT3F8y_-bbEafWd78WTACnw3gvwcYZXfbm_yUdTnnNk8YG10O5s-5YgChxOAim6LVGqg96F7AvPbH03kwSQgr15lhHz9Z3grcks7ZASMbna2EpMeJIuvrKFXiIhBvUHrR7hU-yf-UYfX9GM2FfeKGbqyaIw3VUsOYRssZLrx48Pi1i261GGWBFVNss9tpUZ8sdQS-bRfV/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }
