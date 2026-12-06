@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Nick Junior [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.156.74.195:8008/sunshine/rr0-QfzIpq9sMCeaPOQceWZ7h-_LFWVPUzc6cTcpuSoNZ9aumQorp4UBkTnJHP3M3qxVXtNIANf6qLf4jAwU_ZaWBSKXWKjkp8RHRwJyXbm_3BEpIHUUVoW5SYdj8cmCAbuEApbJasEPZxlM8uv97obmgiW7fzazSZM8ZZ2Vo7N_oqHfmFfP9Ob9aWg4Jo6lLWqlg011YZC6PvEkINGxyJPnycJl1rFoVc9LwT-s1gW60NG3r47GUdOe4zP6K3PY/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Nick Junior [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.165:8008/sunshine/8ifZd7AvPYyOvJD7MZSPl_CWjItUOP51OMzgF87sev599KGC769IKhJwQdFlDnj1WB5T932tyVVNJlqNUvv4_RsrNXs269F6QEbA0E59ix3zSgzzQiLIwC_bElGAnEN-qwUK7LiwTOWHYzwHQl1IJ8WXxBgN4P86NvDTE4rMO9ykaf-cI1TtTLXYbrh73anuSlzWs3px0Fp57k3zZdHBWFz5D_09ezJ0wHh1rPJ98vrKD2rtFhj7O6Cy2Z2REj8y/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

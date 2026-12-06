@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Number 1 Dance HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.156.74.190:8008/sunshine/GsrW_BHIO7wRBEqd0nk4UyVVgbKFkZSgce0SqmOZCGP0KkKx_FCjqH0hLFOinE-Kg45DUeZadZ77epVrQYqBxI2KCtyGtsqVcgMsQGpQnaha8myWhCMYMtkU11B9cijNHZzwZwXN2zeQaazEgzXibIpyXRCljQdGWlvAB0YeSNy3MfgUe4OUplnloaIBPIVXrBi8m7GBKl85_Ev2cpY8Ibo2CfShXAc2iZ21mM8Xl-U6JkQ74Xja3-yRwpafxlMy/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

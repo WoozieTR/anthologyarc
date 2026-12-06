@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "TRT EBA Lise HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/PeFujvAXpEDfAaDG7OhcId6PiOqJZZehUxs3hvD3tf-WxFaZrqkdVGVM6Pe65paj15RZpTJnd9-AxEA4ls9n-A0jTI6d4D3qRjJDeRZ6AB5lcU5wiY59FWOsYZuWviB8sv1mJiSWg3HLM8CFzytm1wUyQLfpebrnvXmh6dgoWjxc9a1HFobp27qKYYipVYw1mMleUc0vbiK-O2SBh4CNgIpXc2HgEctHbdWZZc-o4dC093FKJWcvmBIAVt3zs_td/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

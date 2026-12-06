@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "TRT EBA Ortaokul HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.165:8008/sunshine/57sZRQW6GnavmRY9LclClqWGMDN1GDJ2fVrBliYOp40eD2yZMESqeQi88I2cc_FAdTh62e10YOslsYguYRGAmKYNpULArMMNgSokTqAEfm7kvnRuKlKG2TiwrrMn7K1WUyX3FSjvAp5zyNX2ldNUUqDMS7d2wowOmwps7vkvMY0dV1QBbaOLWkAP1qiymKfYp4DvSwYvEnwPhzR10Kdt7r_pAipESQ4rOd2AxhNJfN6vyOV7G6RmRubMLwKy10th/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

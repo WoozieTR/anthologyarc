@@ -12,6 +12,39 @@
       }
     },
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Tivibu Spor HD [Kool.ws · Sunucu 1 · 1080p FHD]",
+      "url": "http://109.205.187.150:8008/sunshine/hXm2nQhTHNPENcLx_FH_THtbdP3jKmZd5MoRPDzWcGptJk2wDg42uSjXi4RytsYoq5YpoNqE40Rat63Yey77Wa9cZ6HkUBZBSPaRnNoFF7Ip_eAu0y48A3V19d1ztowPCb5H0NE2uGrkCeID3BmmXKm4zgocU8lSusWFPPruBFgy5utho-YTHTSz4RJ-rLrGBpC3cZfJ67vds6qUYOUlnSgVebsNFsKaPnq3mxI2ENJgp7Xw_zqXQUSWs7LOe037/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Tivibu Spor HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.68:8008/sunshine/SZR4wuqdstVffyJ2Q3LdWYFQ6mLUpP5PDcv1NUAOpXC379283TE5cdRXhPqmjWKG-hwqxeOdRtARQ8AyBVLG39hsq1jpj-Pe0A2OWRp09DLvSj3LgenaZrCbD7CfLLYlVPLNTXi7LBYcM-OCpEa5Q2wvoK817fWtcQVcO0e4RmGsr1EZqwu18Ty4-yhhav-e-p21qxRUPvbwD8IZy64MEfa7jWXluNzoJ5-8CKT0M9tvzLkB-hxRAHWXPnmkz3xS/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Tivibu Spor HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/a3ZMgQJ8I8x0d15ej_u-feW64UkdiCn7tBOl5Ea-N4VxaIc0jOtDBCx25_TKVQuN_E3uiqr5WKwyNk1-a-ywTuzj5VSHItpl1RgC4xmrWPy0uG0hjZUjR5gbuueY-dN0uEahLwaYBVQbBGhjhqhEdzERA1veFo8kRibcD5v8LEZKcHNAonyFTcrFhDlLgXcHOFUh60X0T-swX81GxPY2bSdJbaD8u60APcmone_mjZ3lNuUJ73XTH8iP7vU6sVO_/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "Tivibu Spor HD [Canlı]",
       "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets.m3u8",

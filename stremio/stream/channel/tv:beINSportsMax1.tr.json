@@ -14,7 +14,7 @@
     {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "BeIN Sports Max 1 HD [1080p FHD]",
-      "url": "https://css.d6e3ess4e065k2.help//bm1/tracks-v1a1/mono.m3u8",
+      "url": "https://css.d6e1ess9e06542.help//bm1/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
@@ -27,7 +27,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "BeIN Sports Max 1 HD [Kool.ws · Sunucu 1 · 1080p FHD]",
-      "url": "http://185.244.37.56:8008/sunshine/wxpZ94hzcsIzvd04qe5KlPGZDnov4oksad4BahS1rbehh92wDgHjcjIKfGwCFYRAUpVL8bkhsSfqQU5gH13Pf_uAwFXlJu3c4BQrjYTxoRaO1MnoAF1Zi6YWFLJZv_9qyASnAOGGbjj8RoyxgxS8lRuK5t26b4Zq_51Pz8800snAqRbaMi1sec7gnNwA9Qq52sHQj8WrmiHZF7FmNezWgqRPwJDWf8xXebaYDB7yZJLSlx2ooSOio-qSL9Xhj5iy/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/t7vVoXzOipgF4StpU_FgJHARd7T9ynup-SpwgDaCZp_YkrP-r8zSVcIDjfhRe1ka7ArSzbEYgIdnYuTKbRJHmsuJ0dbIul_MlWV0FBhIbNFCxl21rvgwHNAnFAmbAwhiC3CvI4kZtuS6eEUaPTmiibf5Le52zt0F908gdWacufGRevn9eAR8wCpIwJBkBT_9SzIzLyjsnizzqJIflRyuJU49dItQ9pYbGycFPR8Omks6JV3Ep3W9gvZ4NhpliIaT/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "BeIN Sports Max 1 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.165:8008/sunshine/ZCTv7iZqNhKBalL0hi89B7fPySFC7epfHeeNuuEKRYIPpt0QmJBWC7hkXNR8a8K68lgqHk66TjkigfiQZA9z8fVNI3KRA-8f0GSaBUqg3N-Y0PoJry9UeHvoyyjzMkKa-A4UMLu0xklEDSgec5kpaqxbFrghCbzZFfzcYAZNc506jcYAWHwyK7VkfZIuvUkoUK6Brk8yNRt1zjEA_yGJ-_VkfBCeUySsuYrfCjQ1tS5_aSyqQoR9munV6qIBb-Hk/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

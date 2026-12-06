@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "A Spor HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://138.226.249.33:8008/sunshine/yzYGUaW2Ce7OL-LQg3svUm2qgEJ8OMVTYmkhgPwontzTpZTP1RPAc58PUREhngHdaZXdMygie-T6HcUbvM_8Wn2Kb8aeSGHynuN1B08FDKx1AS8vQNkiIrx38oS_IKTXHItjGK8YUEYKCfsAp2DdwGiTxGgevHXvk-RCmfsvCaY7ukAI5wd3dpPNI43U-vY7HbhnFrMoAkxfPDkxudCaKL-rdNTLKm8zz-SYZ8q3xrzfFL0tkDKYTNuT6jKq7qHX/hls/index.m3u8",
+      "url": "http://138.226.249.33:8008/sunshine/kKQNl0HwpXTeAIds9yvAbZruBPnCYOtr3VDau25sSwH6JmnBJgjc4bQn20KYHJ7ipdgn2nXd29Q2lv08xmIGi1ruwKhU9R3zTEKLDbszyuM42pyfTSWtOqdDYGHkSeCqJhEDmyoHZd7erqhsgEHc9gc8Y8vAI1bV5K0RNRVdn5lFPk_C8pK2zpCRHVyK4kjxIzAsff5fgmIP_ISwZpz1T1O0wY-54Q88nQtAUwgvy7m3su6Iss-R56sCuZRkZl5L/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,7 +14,7 @@
     {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "A Spor HD [1080p FHD]",
-      "url": "https://css.d6e3ess4e065k2.help//aspor/tracks-v1a1/mono.m3u8",
+      "url": "https://css.d6e1ess9e06542.help//aspor/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
@@ -27,7 +27,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "A Spor HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.156.74.190:8008/sunshine/jm7PM-X5qhH1RatIBmVrn5kChx02lwGaIxvBVQ5igTEbc2GfN7l3xsmGm_guqwUoUaAKZ8hi8HdTNkC2dNDO_j3HZRkiYHajAP5UqwsOL3Mr8LNVWtylNU4EviXXvdZxq4AXkznCEP8_705GFw-LD4oC4wiZW23ojj4pBfeAp_QPZwr_Mp_0mkpKYWtCDJdebjfaDpZRAu3TRnAO1wwqqc6jqR2qoN0xOhb2qrgCyiWHDrqBo5JG9CMfaThv7EE7/hls/index.m3u8",
+      "url": "http://185.156.74.190:8008/sunshine/GiopjzudsZAnmUqdfFk_OcdJXoiC9PZou8On_PhuFU_Dol4qfMZjwxI3Fe6Iev5tYfG_O7lVBE9vy3-azo_r6clGqilak3AMPDz47FsZD_zcwa_-GTSuOteUBsCea7BGAS4ey5DDWsagkOWMueOi9RKXtZ4vNk5ex6XRzk2Bf4fnEcSFd00DkeWU6_E275gIMa87JYxjNLxxcPV7qnRcM58QxCNlGCOAoYnn9yq3-hv9U46JRAT65FK7fSBm1Lyh/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "A Spor HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.165:8008/sunshine/YHcEKJxtH3dCKMDwjED3t0092iV0HwseiYrFj41_Em1PddqHSKMbKWGhIxIhiUkMLDaWu4Fahyim5RtS2_-ABQs-aHdGs-EPD3GJIj_876yRwN7Be4a3yoOcvPlC1d_W9TpTUOUcLhbc7_sIh5So0i6dLaRLL6Gjct7vchK-yyENJ29_KnuUJYkqhy0NLgtWoBTNDCvM1jmMwmmN2RCCFXSoIA291Ozx_G7WilyFSpDzv1vNEm5zqiOXvlh6F6qk/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

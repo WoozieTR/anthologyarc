@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Meltem TV [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/sIypPXgwqSnCkGbu7mzdIcNY_1PHkvtTgVzRW72RRsMdo04fPcGNPP900Qf_e95aaBvJIJfO4OqoFa0prIqWVkbTcNj-1diNrs-bGbLFjkmmzEXbDNDmqKGSRgFc5ohsMJ1LkBZhh6zYzchHSSJZbEmiNoxEw9AiuxymHlKBPKua2Wmah7MSt19AF1r7pE1rhrd8sFc6vdWVzcstt8waUunJ2N910T4LMNJCHlyMmApipeNITGqmXilNsdiiCfP9/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/GvGrATEXYvcqXn5HbIJFdxuefpYOm2uO26qEhkbbUSWy98xMptMlEbMs6LqiV3DsRPiIL10kS75vNQ0oc1u_dVN8PnheTldZdF6x4aF5nq9XgsmauL6sxcQVhPnzDuB030839dda_2R0whn1BPwbd4wPa_YkX9SJSwXiLMjqDJJkBm5jJ5fKVyl3b1gNhFlVPZ416PDngGv8ZUwmkNPnY9q2mo9qJIj5-1ROCWVaOj9N25O5K1bZrecLdlwuG-Yl/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,7 +14,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Meltem TV [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WEyYoYdJY_ddmmH9yq8G-NgtATKR2sdZQ9cLphoVzYp0eKsOT_Jmw6uokDldNseXIBbEbNGDkanXgjiH5UyCCOZejyA8fMfEMn5OsqC3AjZT0crAGkQfIU6Ezy2DvzjRUUL_EPFwSAKL-S1gVNKYE1OAlRRQyxKEunX3Q9PcMyQq26hFpqnusLlhD54Y1A_itZiGyXbYm50RIvhKTUbgRDHGHPO3jyYKIxYwlTy2tE5mRYQmAWLOBuNRo94wr8_d/hls/index.m3u8",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/erLVZMabM0R2mbyPPTFcEhSS4Ia1-u5DhF8Zu_m07zg57OFe5VudLoiONVSzxtjrT6nK3uCl7Tdkn2Pz0-f2nm_KjRbIM5XHtMSrdQ6EdjF0PFPzlqFR2t4Y-rKgEVpq0QyMVhRlbdktBJPzH8Eyfs-m6Niv4J76JR--UGmRcRSoQ4Nf9QYtUdvorVSoTEjEqZWJHH7wDcOlRFH--vT23x3R9-gGdzJzzSRGcoJOWsiibixSjIQd1Sv51QGlmx3L/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Meltem TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/M-j4rrqWbwqSPlIVGSsk2GUH4PWWMPY74ewIqS71QgLky_Xb32N2-iBOfrHNyhupnK-ac5qRJkbosq5hiC632bB6s-3hL1lY1iujCKjNRgYaMJgZ6NykZwuIn6QMGtEZY0RojEEJsZdwhfUCxCo8JDv0hZEL7XsQ5YPc6tAkgwG7o2IuxPRLaTwRwkcmPIKXuEb7Bkvxz63qT3S9BJMZml5oQj66XDGSyczPfvB00cYNk5VbQ6u2KJ4G1a_Czi2n/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

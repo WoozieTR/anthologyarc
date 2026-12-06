@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TRT Kurdî HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/YuHY7WZuImHxRW2CzMmGyvMCJyYsZW__WzsoqO8O-L4Kn1I98aIUKzlLV5WMjQEirvt2xKlulgFiDtmT_u_YhzW0o7hwlHEzBz9c2xrkE_hFxwN6sedFA_8twD7zZCafQWQGP56KpFFb8ZRon5602xwSaAN9mGccT-v2zZe0leaIZkDoufzt072hP219s0Bg5JeVuZhB6iWoplWVU4kb0toaZThEU9hKx_I3-lPlFcWLZNzRHumYfzSOA0i_iejI/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

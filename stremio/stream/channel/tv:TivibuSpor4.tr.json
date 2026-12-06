@@ -12,6 +12,17 @@
       }
     },
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Tivibu Spor 4 HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/5cSELYK5boUwdEQ4T0IJvSDJijriM51EeNQzZYaKc06Qno1KnMvyvxJ2eEUy2FT3_TGHhIp0qDgr19lMvzG8dxz-rVM__kU-dCUIYVnG7xS0gvn8QXps_gd1Kf4AHR4cu7l_IjNQfXOoulHJEllKB3-TSYGiFSybnNAXJwMk5cwpBlrOJXFTFfrDAjU4VLUfCxEq5ozQoLz5kOaYKb4u8xfzQSchE8Y8m5I7YK0JYORI2DIdc87zGNAjHy9R4OBH/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "Tivibu Spor 4 HD [Canlı]",
       "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets4.m3u8",

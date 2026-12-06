@@ -7,6 +7,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Tele 1 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.156.74.190:8008/sunshine/Pe55f-0xH9z_lENdbxvZajscIUg0qVrojUMSqL3rkXFNdaStFGgpSWb2v7N1VzIq8tSjNQGD-5oekEfpsdDbXLrPB5gQYY14a2pVTGjmhfThUBPCKjwA3uy8U4HkHP4MeJCFJDottTmv6kFcAmw0gOUKRrakBJKp7C_wBeAB0bUphsdBX8qyS7IrpdpRS4QQWr1Sr3tAk0Rp-tx6MLByorD-UOBXuDRKZbCCN6srDjjQZE8IV4rohLlOx8_Por2d/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

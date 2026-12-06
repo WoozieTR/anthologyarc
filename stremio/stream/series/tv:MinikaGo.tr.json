@@ -15,7 +15,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Minika GO HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/ttECe8l8EKN383frGZgEebXSblLnHyXDAtlKc4VsP4iIyhOLUTRG5d7mT3F8y_-bbEafWd78WTACnw3gvwcYZXfbm_yUdTnnNk8YG10O5s-5YgChxOAim6LVGqg96F7AvPbH03kwSQgr15lhHz9Z3grcks7ZASMbna2EpMeJIuvrKFXiIhBvUHrR7hU-yf-UYfX9GM2FfeKGbqyaIw3VUsOYRssZLrx48Pi1i261GGWBFVNss9tpUZ8sdQS-bRfV/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/z7Vn3a3c_N8kdXwCp14UKjum51zSnS_lqzu87GfHrahIgj77j_-YuA5ah41RAQIqNwF7LNzEoASVRHopoCuyPE838jnJeo55B6q-DSj71fL9-7QLkIPhgc-mfyW5MoXO5U7sOdNQeSXZBwKJg8Vfv2DMLJr7E0UuepAAkBJWx93Qe0IhD5-blGuME6thdibLZixebCFoSmQWUFcPpMIJ2n6rG8WyUpOAiUvbeZQqsRmm2Um-WzAkxvFcC4AAvmVk/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Minika GO HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.156.74.195:8008/sunshine/jEdx5tTY2KdyHWsh6-Kl0sHmUXf3GMgZ45Mk08rZJ-3BolVYXE8-B3873iw89CVFb07eQVZzo3GMA8fwMBtWVLzCLX1hw9l5VVWJV3KbX6g7C7ADBha_csbnUTHim3WhEG6j45X9NTimjVgvrHcWlSLTgweQyG5taZ2U2x2Qb6pndupmSZhoICAqB75T_HuEDTbDZdHXdwpskr-66YT3mDZnoBb01FIKHLNx4Z30lyTWoCGHuWoUK2k9xifqOrRl/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

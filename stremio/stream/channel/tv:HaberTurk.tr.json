@@ -15,7 +15,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Habertürk TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/C72uNVktEe3M9TSbh5mtCgFbzFSZJjhskHCwy0lAiYEZHyn3XM5WOK0BIgD2OKRHfMCdiqYvTBTl-dFCpicyrwyLK2lB7_TXGMUYOgx1jzKa-PLuy0j1jmSAe167jwkuR2XmJQ7jgZoS8nUItJdX8lMM0oLcsN3OIin9NmGMbFwmWUm2LhO0NdSA8bcEWN_OlU267P_qRKBxWS35-bqTfp8CUVGeLXmrzJnRpd2F3j47NGpsXRtb-oWwLvVKolzA/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/NIgbFCmvqYhNCqQRp4uOIwEnlb2xvZBLPQaoEjzuhsXPyDS4C8QEo4jPYegGebzBjHoL4eFk38JbnNmmCyrWDd88ZpFiW2l8Z1YMzomb1PDnwaHsPYEJner7YgI-wjhrzm5CBJ7wOzbzWdu4Zt9i02xK5ZCj_D4ttotkTbWfDLdskwJUcEFZXdLzMPFJThL29VDfnxvPnrF4xq1o4NaarkSStEKMFMkMGVA9r6V_6_SSF854PAUeTs-Y9ZflCAv1/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -26,7 +26,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Habertürk TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/OazikAx-SoyN81UX4qkjra59yIn-yHbP3fxjc2FJpRg7XkpnKYYtnb5c8xyjhSITXywU0yI5aBog3JkzQ_uoTO4jXIJliVfR3Sg3mDZ4Hws7cnyfbAbFl2urDlSAYEjVAfVyG7kp3IHPWCHW-QN-DMbanz80zFmTrWEfcehrug3rDJJZuvsVnc-svD0Ozd9MzGHEu0zE8LysWgQamwoMQy5aq78FDi4YgbI8OGvGuDtVj6uaDKv51-NDA9gAzP1m/hls/index.m3u8",
+      "url": "http://31.43.191.140:8008/sunshine/2rydb9Xg7RI5CIQf4ePJX2z9A2gG4zQDXvm0Ady-2NvqHNOkc4vHeOwYGXTnNGCtldlUE0HKfGmvrebVhKD-YrWP-RgSWcMocR_ATDcw3WoMsAGDeWzFMNUAJXmOb1-ZGOE8vibAjwAHDQnioxsMZfODit4_8Q3T8GPysyAJvrd-MtAx77sAh3Sn1vFYEr93thKamI5s-vACLwpufR-bt3b-GnxW7DuzSaBo0whOqdsoZn0CO91WX3k-OwKk4gX8/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Habertürk TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/42Ed6hWtcz1Xqc18WSyx5n72twdx7lzdQczUpr5qpsLqTsi2KzBOhrCgPEgNoBZsvzvbNirGTb4c7W8Wpu0c3_8Im3oDUpYQCHPxdOvq0d1Ebf9R4ob3Y9LsUq4DqhZIOzD3tTohzcJ0L1r_rRaZyCDLnICJnxCOQYFO1kiRDhQVsHjdSWlrWsNl1G2Gk2IPPhzl_GzzU8MsQf5PQAY6iy0IH6zRqcaWgbRSJyOQDVJYEyW1BermwGSDuvDksWcJ/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
