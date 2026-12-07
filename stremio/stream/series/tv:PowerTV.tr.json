@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Power TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/oW5X-XnRcX0Td0pfA4wJL0IiEhP02lIbP-eO2wbW7voZApYcUZJSkhY7xkSdsCHdryy5LR8hGovHq86MWPCox1l9tXTbJHvoVoX09iZ-rZzrzFfx5g0kV7kfv1sWYPqDysTB-4h5G3DG0kQ3UDWro2QYl7v71clzj7Dy82bHEs1AI7Cdt2PXs8cU2N3fiHXJG-NtsDnbG1wESVJm8ugXHdXX_yRe2iKYL-sIwZvvL0-FTNaz8KXBEPGMQ5itXN2B/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

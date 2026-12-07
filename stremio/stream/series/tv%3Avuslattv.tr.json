@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Vuslat TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/HGFVAF_oIgtJdeygh8K7bCMAgOcffFPQO0AO5lKTSzEV1EHpZJji5gaQfvOhmcgq_RcKr4cL-GcQuzWecQa2_43HOHT3lxO2xHIBx-35HaezpO7vBEjQ1fRQl5JklJp3RY79NTwxLwqQecoS7fr9uGwMl99c0G03MSOOWo1yzO30_FaIxiOoDNe6R5k_D9MfeUc_dDsrTb-Sx3Gby8rS36WZQtoThHSHn2Pov4R1FEhAhogmwr0ecAqzWQNOrWpe/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

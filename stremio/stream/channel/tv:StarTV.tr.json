@@ -15,7 +15,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Star TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/oTjWuYc7kOA6sxp2KHlshN2VeOxqAP0juZ2pF424QHJcDY2hi7_OX3BlfKFUsjhVqMOFg4Mo8NXMNh2sA1WbJ0lt5-xqIJpYlBcqRaE7EybDxZul4_Acs0MQ7YxYyqz6IvHH7oxKNs5FxvUGR2Ks8FaH0uVjzmJNphkJ3DPCzRfn7BmgnJLu9SbMVxx_m5KPoscrJicf56G3OF65vA1SyYLP8PybK6gTMyYILgvk7MqdmPXcDq29XrbxMjo4rhld/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/hhO0qrb-Bttlq3ed833QV8ktqmxYSAqLbNM2Ek72_sCLX1bW_iMvwDIJQbx_wcEQQAHk3sSnE3tGnNktO3gykLIpWH3jGTqPtZfJbxUGwdmwKEumGHWlyLD9u2vvM9ExRj9az0Gmt3jYSmx7Er1z5pqGPkmQUt3YTcM19uM6dnBhiwofCyl2L6FXkwtJIbMn1mXI15WmRIFJ-lN8AF-LZQKjG_OLcNyht3AcOavGN_X2ZiYvwvOgucRlKMiJEwHV/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -26,7 +26,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Star TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/ZeMxjUwjxT9ApzPtcw6msQSnxldhBVwq9FcihWQkQTeFaVtWAmuS8w7qlvBMlov6ymXtsEEL5KWoVxsx6FBV5VnmIJyzgGDc0LC0XCUdxYaNcGvl7D31f4CSV2Coip3FLuKlF0f9yTEZXi_8vXVstHLrmkuwWyTpnCWxIFby8yDTaM5RTeIP8fJYMTdbtYzEiAcJbBoE6MHf_XN-x-_Vc1ewUyhlZ3wezNMpGRqOe83ncsZNO-1uuylHbFUMcdzg/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/tSjLBl0syV3dK4PkZjq_fmetRCZa0NkgGymhVhG7jErVQvXfPCv1w-7_7wHgpJbFvj9qFfV8nr3MqiFZCbzcroDH_VrNx-zv9D4iOu0mvGoM8lDs6_iuD5fOBDCBAU862c8C8RLLQRb4FN_-elfxGu0VeJEyfuuY4xV0MvfZlinZnu8jZMF2C_KGGbJOEY-rWDPL7s4iUkab6DflsiWhfD8uyrO4-omME_HMBRFETsMBKgMKrUkZRMSQ21uqS1B8/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Star TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/obTutxHZ2xNejRzWN_j2X1WnkJ3sqDvoXC04-P4WmMObAL3kSWi_ZRv69dxYOtkEIOzk0wOa5VkV0dxn5RwY7yTUVI0EfvUcNwGcpufW85KYxA18qp3sCLr-VpOr-M-bzoGONRPTn4ruw44OIvmO6PqxBXoF0hqeKXxH_TbGvwxecuP7MdGMmqw520pwj1ytPlI4h5h169lVuloVadRq8V9Q-VO8nLUo9ZNC4qNFIYGUoNgWlTOrCMYycCOgiOs6/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

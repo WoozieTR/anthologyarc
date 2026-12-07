@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "As TV Bursa [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/d1tgzlmdyfGW8XucWBzCmaHs8Wv2VOH14WlAQn9WDp_UaWuweFqmcdSp2uuFbxsoFvLi0ligxyK5yyalPRlyNHcb7jjzF3WlOjK44JmFiD70lFly0T7IfvvapL14KgnyfP-dlIYIJqY6R7fO-IciCV4eTggbVl3dJiFRGYyJkFPjtNsc7p9ulCBsWcM1MB298Co8A1_SQWRS6dhx5dB4XOpCbT-nsdz4Mo90aPirWpQHd-SN7y95UPeJMRgzqoho/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

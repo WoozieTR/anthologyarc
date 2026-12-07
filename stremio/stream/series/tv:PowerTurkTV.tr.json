@@ -23,17 +23,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "PowerTürk TV HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://185.156.74.195:8008/sunshine/y_KINuTSF5a6NMN5pE1yARXfYlLx2pxagY-59rEhhneRFvFS1Sc6X2PGmNkqjnWLwu93K1wZBFQkoufLrPMScU8WCnpK_UgWGRKs1V4SbucJra-7hoOyJqX9krLQ420Rh6u8XylKUM7DhOqV0D5ufBJmVl4gaEeH5yyK2PZ-nfQvNVZAo2R9uqlIxjcO978MVivETKfYYVH7O_urLMWGAHUbc9i2Jcr7BNb5mbI5s7SOKgxlP5zBO685BYtJv7A8/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

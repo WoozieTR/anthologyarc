@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Eno Aksiyon 1 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/wfpOeeAhcvrwlgTiN1azw1KKlUkOrhfsEl6rURq4neMpku6hBUttha9rlZ1NpEQro4wEWdn6F_B7e4yMW-kVU6pgzBpCqSXYTqqXCNz1RxeBuGkP7AkSQObtwvHJ3ET3Eid-zn0v_tFtCfJ9s5acssPlDPS0XPAmZfDTRKTZedpE9VaawnZKXoyXPBxEiu2aRyvIMN-hUnKlezoz-y4Lq2vy9cwlAaDdCSYtkD9m0XdJ4ciDO6cz492Fo2VpgZUr/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

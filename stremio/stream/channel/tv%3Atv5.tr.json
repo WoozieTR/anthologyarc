@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "TV 5 [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/S8QK_ElPe4rOC4l6Sz6BB71dOEwwITgxd2NfaBoEZILSJN23XMaUa8MCb43NGGedNuUQe9B6PJ-9oILvM2JLzt_Hj8a0VNv14xQ2BtOZtf8NfK9aiSvMG0nbkd-YCrWKYKKRH8EZSrUngZ6hO7nU5RL3qyRXpvUyCsvQ0GTPh6NXTjPMdxnxHrtnvonhxmYx7KogxeAmtXYT2xC_5AMB7aMyQinvBWKy5pQOh3WAJc-dnciVKnkGPOI1fH1XfVDy/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TV 5 [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zxoXBpUAKQ9FeNb6LHq7r0d1V5R3czsaRJhW9AzCMZuKMKglfUqA3zEvXU8UUQ8PDwczYzGrIvrAPGJeFza3bZkWskGiFqNzzhzyj5W0CnfsT4Pjm_BvX85v0YlRuCRvOpbC1wh4m2CPZyTt3TQrQPCsP4e_KGBdlND9itsaflU4Z__ojlIEcNWyNrMu1ItIA1pAlktfDgcHjMf1hg43QvqrjboW0xSZhMrkfWvtJ99TIgNmJ9HTy3GHoporZkj5/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

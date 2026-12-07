@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "beIN İz TV [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.165:8008/sunshine/9f767lUEnx6pHPtrxlzoT1Zzi2vEgW837hivhtPUez2EKZKSusqNRvzjr5-2VwDBCSy8M2kSuxFcLm4fgAiqS-Zd1Q4S4_SHWG5gnDf5IXCNaJDPfjgb3q8udAtcnp7IkuwK6jJyMSKazsbQ0sVG_mVGXhXalqzW8t4oQ2u0sjd7wBpX1LEyZ5YzEGU1O8m1jTOREsiajT7uPWLTlfbbvagnnvXxRf0XKFR0ybTh3vpf0U0voqwgFwhQRFbblRXx/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "beIN İz TV [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.47:8008/sunshine/Y5f2APWh3jgxHcqnsIjpjX8fPhYSV6icihSTGuE39cbAGdTUovcXc1weEjATc4EIdoA4EoNjisVtNUGxxMF71KYFEwJbHhI1_sw4cuYXFy20V58poTaj5ZM25ctDXd1WDPwKnFGxk-sM3ANh6tWhFYQpkyTD_Tg3XIx3Knf8j0nl69xps_LHnIHPB2hhxFkd3hdCeQrgnbCL15vCL1Ml04ELEOsKNZTkmBmkL423jArHDI3wKYvGb11RqZgjhyjG/hls/index.m3u8",
+      "url": "http://31.43.191.140:8008/sunshine/QGKIbfttyrNLDYAH4tiwQV-VriBYgyR8dqswfGSjk6z6aGBgUNT2o4zYBrx9Mhz02cBd6invxdOKLRoZAqJvOQ5XTN7ZojObD4T-qjEH8M2I6EQqaoYI2HzY09xhYyqPb1eZHQuco2Rg7SCztF32EcK8Hj6-B-vhMqlzCvuVFR69L3cCse2bxWcvXfLpvBjxfSFaIkfszXJGOFjpTcvvyPkeFCwEQudBmijA4pguWImTu4kV-lF2fPFI3fltDrHz/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Arena Box Action [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/MDzPcR6azGfcL8bkEgs40JfUkYeTC_oa4k-jQ6IdyKH05PlOufBeJlUh64gGAzEHFoVvrLsXpCrEKsCbc2Dn5qqu9aq6jr4F73oEx8Cl1D9OJRfuGPkCKTBSOgqJMqGHsXmOCa7wHbKA7ECjYL6Q2fVHN8fpPlDvQSXVO7zAFo83bwkDK7-kQrl69IRsW_O7MiGt8mWGyOgrYDWhcRHD_HLi_0FTQuD3hjQOH6tq0tTqoDbMqM7NaXm2rS1fz3DG/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

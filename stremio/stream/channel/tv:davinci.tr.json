@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Da Vinci [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/lIicY8eS41l5Fvf6rnsWAa9i_BPkfWy7IFhMIuLpWdgYxctep745MbrQdXaXbf0iPOMi0rfjUddXt6z4FdT_KaMhhDn3FXkrLITPAQbl_JaI0tFyAYVoSeTyzEJ6mHJlMnMNnEi3_g1eoolAVcf_yvTPv24JAtygQGHjKYF5l9Xk1q7ru-HWZOJVSD7qhuSnjtm1RzIdcRAP57NbaYKya9biG_F5jTBcnP-NUHqzqLZbFz0d6orRabYV8Iat4fvH/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

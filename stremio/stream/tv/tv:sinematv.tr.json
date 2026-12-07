@@ -3,18 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Sinema TV [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/VqKOtRF9cPFK-5vC8DuL6I-D8LRCt2riY0U4PZ2iYpXd5iY5nssxzIjTIanjU_On06W4FmzxXR4mRT__PpZYVSqfLQekamA9ptgZOx9IL6Vp0T6JgJF990M71OSj61FMP7bi5dfLNZg4giQcIeCMG4zI4dG-QTW0f5ij3DE8wGureM7ljR5vwvVre0ltNWWxucdWOohs-Kahz-4gmtn-kUgrhUAnqK8eEXFr4nhbvaN1DKDnOrn7dsMNDpthiMQV/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Sinema TV [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/Hp0svikMFP7XWR7EyjGUAjtUfdZBZCz5VC3EXDLGA-55crI8HBmVuXGfGioAVtanYadcDxXCuWrMqmUuvrxoqvtPLKaDzzL08iqdpm6lvQLFSIwKwwOLFfDGZc7wbFhMcpfQQwksF9MrXKk7CFGzUmV4Bu9hUsV_COe3M5BHisqoYzOV1mN_7bv1UvmTG6SYwI_Gyw-PSjTIFeGwkNZxGv5FqiY1L5X66G6g5I10bBcu_7dwKoLhk2juL8a86N2G/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/JI6dUVq-Fl54JKsUf99fbo5sk0KJGjmLBYyQdACjq2aOyXtcUrPZcKrriUQ-Zi7gdqxGqMYMgUtXYSlDSGCMm7wq16qi2qZ1AZHRPSIXANHW5JXFoN4NDOfBgu34vcwPqN-iLIwxurh24BbKSqsIaFSz9xmH6dfpYkLhBhwNWGSUruMbUk99aXebIDZZfmZZ4kbjbiHTt6PMUSWgNFc8iRrbqg3XFZGxed5mB7ZPj7VrqSXyc3Mjn9hbZy7WXKlP/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
