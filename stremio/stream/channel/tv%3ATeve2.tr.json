@@ -15,7 +15,29 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Teve2 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/HI9t0mYGU0bRB-cjzN8VU-ODNGrVoTLqe6wNo0_trnpeiIaWWZ35EB_CKVT83XsL2vdK8nxS_-NndhuZjthaVAxl-_Umy4apOEWGd8e4q2daKUnR8AYUEtejYb8CIuPd-ogP8BcWi0w08X3L68ADghpIcK2YeEGJxAKvLHeZkfQmXA5XWzbP1MXPlQBA2XXeqz5M7Ka4vljj5vCQu8zeIU0Jc8UT3REgEAjJk7sJeSRkf2HUmIKb-IWIsWzhZNGE/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/x6EKb3dDFicC4n2xkVnF8dUtPqZADAYR_NAR_r6VbJQBssA4vZinsTVfdAQmDV-AiYkwkylpDeeC8Z7lXKUxyaNz8ZqpZtp_G5vF_cmOfJoF299k_Uu2fEpa2a5mA5eOpTkPulTD6cXNcqMRlfEF6OBmfws-C2HoBlJAj7AILGSyL5ea6ZMfOcAi8sDFGFBWwEq_AbK9SeqKCvF3w0ab4ha8wzmmxWTZ6TXWE_a63anlq0Vou-Vy8ckS20Z4l45Q/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Teve2 HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/XfuTFaBdtNLLkm8AMn7kHl4623C9p1QKeTHJ5mixz_cghVRIbXh-dSv9yMopDn8TDXIoKTi2LpjapVUJLOIupnwAtsbpFAPoSPotN9L25j_9fxPf_DCnkO7icybebXgOUu7c6cq5xo_sc0l37KUdWEenx4nMvdpHLpgF7Brewvs-e4vJJJgdug4RSicK6d0hiWv5NyLD0sD6bOejkUmOpP6n_qy-sDhaWfzHgnWQZZgE5PXeLqyL3fAZAP7rC7U_/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Teve2 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/mE8SWy5DHovgPVY1LUFyivCeQ2-Ja5SVpkF-zHMLuC3hySe6upk5em3FwBelBQ8zE0X8i1-SqDAJilTBzA8XzDj2Fj62Di2BAbYj21-sANuzl1NXHY6m_dJ9DHjgl4ACt6B7dF5og3aJalnpWxuXI0SVaMqF__I-SzS1SF2MsW0ghpJ7_CHCiOhQevJfRMhk7wxPdY5XOZqVWYR6HjykFQr2xu-KpEx8c4-88pZYGOEQRykv0a3tMFTikT8fTpB7/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

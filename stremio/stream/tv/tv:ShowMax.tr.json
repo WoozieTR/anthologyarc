@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Show Max [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/fCM30hIJ37Vfe4AesQB3y0jnjifq0EgWQjOB8rmZSpMaZDLo9g-R1ubdRlQ7ifjDdPhByAg8FB-o-L5idqKXfFlADAkheFTq7MRJrzIglzIOv2LaWZNCSe5Lh75OG1fXwKYGIC-WWS5AyS_JRDUdJ1zMigHauyeIjIMrjj6ScypHMisISFL3jHOi1YhLwQvO72omut11Z88rUo4i5ZKbeiXMnrgctpD-9bzUcz22eo7w54vV5qFMw_0LQx2Nppl-/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

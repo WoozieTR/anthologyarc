@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "NTV Haber HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/w9qNJtthyGybmYQ_XKfov8N0mQXf1rKkemC_koV5xdPGDwyKGx2T2M4SQR6N_QvZiiaJElnvw2L3nuFFwiLKMwUOwkfKzhgAKrmJmdsJ0czjdLx7ssxOew43REbcy0uto_plUe0FeAoq64kI9i7an512ZyZiMN0Wws3bQKzZNUV7Xrw_weKc6UqimLFeVQZaY4xNg_5XYkwQvR3Cir36549hPYDBYKf7G23m3Fxoc-gY6fP10YAC-_byloSsuS9L/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

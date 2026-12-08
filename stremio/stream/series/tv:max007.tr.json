@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Max 007 [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/qrxnJL8XRYWKd00dlQ0yHWqDnbs85vdtd_8iifSn7453OydPnO6LTTwclweCX_h-hHr3K5LfOl8dCSKP9hejUm4PGadKtMiPUW15x4Be8_zNoXuonjBb0CjiYfU-7B0fQ2Ma5k0Z5AIbtCyMQwOS3NQ0emV6ySaoQm1dFfJ1c6omNKZw8G0OM_iaqUO1jireMwAnJ97eHc6UQjZpJOeE2J5-P1UlOAC78Verqdo5ppk3p-8N8nNtNYWaa0snaFNt/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

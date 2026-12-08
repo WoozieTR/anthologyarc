@@ -15,7 +15,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TV8 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/VLuHnFOlhd_5gpyzUKZZjyacKzPsWWYdBQRWGFfTDrgZsijpOaedS48LstZACmx5VmMa9xp28H8Ywy0_MjUl3_UbnrBxKTnFaTMJlkh8wVtzdY7rdvQhgrF7ktY8-zSuWKm8qb4wtPDMOmHeDsp7lk_52IuxKd_o2JjbzHCYxnwWUnJ8IhWvEO1H0AIrRzZhbCRS9Vy-xbtn1T3Jp--6ioIsAz4mJKXk1h1StOs-R87x2ANsYtZajcGPNKbdeRdR/hls/index.m3u8",
+      "url": "http://31.43.191.202:8008/sunshine/w252tfDUonRk1Jk6eA-n1Sj_03UZPXSn-S1eEE51dIe7u9ypbZpM0Jry3RQrasKZKocRQ1ipRE9XjbKzlI_R7t8S785xfPtXW0bHtYqzjKQq6fCyyhjDuCbxPsKkNA9oeh-perJBEDBuOAVWQPaip5eUMvZ54I6G9RznQIQE_lQzmifxpfIURBoSihE-LUnQikf20xJPs9z1wxVKQozZa-Qbm2s4ohD7MdlVPNb55dLHPmhI6suB7kg5Rl568pcL/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -26,18 +26,7 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "TV8 HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/s9DgSSK02PvvyfzGh8OfJA5g3OajrrcTcHVmepUDte7edLBJr_lSo-cLdZGGHcyT6cWZyEQthfeIbtjtLCrBW1jP3o_fwKrBaF57Zkh75_eKJPi1xPFRMkfRPPIu-6QiASo4AmfXwVPjk3jpwTNRWGljWePe-bmBnPxw8d0Tmq5wiWdvT0Fzb1sLJ69PY6Rd8onsvOywXmL8rKmkBDRakwaQ7gA1-YDw2jeT6I-56odSdzYs5xMpxgvhYCOB2O4I/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "TV8 HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/9CJWDVH-A9J_5XRfurtQa8WDTecW_uJKjlXn9K_1Od4gTKmJrlccFbbtkAqj2XXXawyBixm_ABG5ip0cknhcXg7kpfmjijokLsLXJhtHOqKr0HwjQE-lUNHdrw_l-wJmvXzhy-JlSDtFFNYlZcVq82xTYQQ4SBIvKkEwiAEfKGwNQjSakm2u7Y61-ZFR8OHSHIWGPAvYumInVXazRB5nixM-lRXY7kehvi7DpNqDor-_TC6HtsIHZkFaWDoGvUEb/hls/index.m3u8",
+      "url": "http://31.43.191.202:8008/sunshine/H9uvewnP7_sHfJ0GOiVcI2gYTJrMV6zZEBE0TO4Qp8QuPZ0kn3F03lI-CBZMmCWGWaNj5M6cMDhYg54GPrdvuJA8YuZEoZpiLe2SSMlQxZb2vWg5ZUY_mZGQaKG_Iwf0xg7MmSgPEIu9QZYWjCUz82uPNrnzA7FhxPvfgkb-xeeRy_dpLyrtAfEQ2DFnmyl1qItMEQ1PRYGQ_OyZUENpYCItfDTfE0N08aojuesugriMi4h6pPB6o70q2Hr-xssd/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

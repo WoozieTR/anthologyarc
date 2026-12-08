@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Pal Station Yabanci Müzik [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/AScoZomGwogqQNPmEcdxMTUu0u8lcOmk8YNrpndNpI8XGX0bOzVO2K403kUBNngFS_24pmagg08evxBvL3jzsH9p-0abphfWl4gRqZmytPj3Fk1bxdb0r4e1H6rJ0qY5edSHQOnmo4_Zk1hAVu2aVsLMCGU2efXtq-6SOgXJOH-xRJvQGFyiuNoRcXr9Gs99QbYFOGnjDSYNshSTcz1T7353wpqoMGmC_58xFLZi4-XU5qiP16gu-LOJlhkO9IaT/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

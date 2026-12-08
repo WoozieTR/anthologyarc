@@ -11,28 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "TRT Haber HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/Xfksip52t-24hm4T2XKC5k2Z1vfw7rp9TlGKjB-Tsr0gpsArOahYnHqSryoTJaeZS4_oO381QTgYEKb5Tfp1hUmK_-gTO608_QCOpsUEw6y5jsQuwMABXzn3k2x0Zwhzdr_RMjszNOG_I2a6zNDP0QhChSnTU_dLU7NzcaNedjlr656kPYNHfGkdPd6h9EbGsECfh39lCTefi_cYZSL49Uf-stt_OeGFIg32a_2g9pH9Dw-sINhk7YuJ8s40FrAH/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "TRT Haber HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KIhd7LFlajAgN1tqaLQrQrlMbAomjmZQH2N_4tqgTwP7HviMLg7ssXaf_DouGAVwRFEefCvq_ArVddfTeFy6-G-gMkEzba5extCO4HSoTL2cKJJWz6cO-Z2bs4srSEJWvop2FVWYV14Jhg4n5QXpKylmvMGr6RUvVzg4iz4xnPEGf-_Qdp6ip0GpOnpLNlOoOz4kq0zg7ns5biFwqMX6bmjFYb3KtOWyIunN7Jkl9d4Foxc5iogvx9RIp-BRT1Zt/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

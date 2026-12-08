@@ -2,19 +2,8 @@
   "streams": [
     {
       "name": "⌜ Kool S1 ⌟",
-      "title": "Disney Jr. [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/ik1uyb5OR3_oN4PtbBBu06yDC8UAM6uJu8isNgDyrqXH5yv4AQ2fCDFCvH9OIeJrjJwV11M6r8yC5YIB7vxSStWKfydyH-MUBNWEJJdV_kNv78GSgLc0bcnpztNUhyRquWwKTrQq-napSFSQDUgwLN0NCi_tw8Whn_qcEnrbQrn3_MAEyyakOlDTPT1zy5HCsT5Avhegd5EL0uLrevsEQER3Vcik40MlHoH0ch_Q1QBlWwxUd3wvpaIrAATBqFyU/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Disney Jr. [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/hpew_SPDq4gbbVVF_HgyaXpJQB4coxbNs9Fy-Y0Wd5Ks8H2IbF7oWxAV_pk3Ir39hSrCnVmBruEV6Qt7oSNw1m8HoN4A9MY7LSy-7ZS4wsTv4Tof1-Joig4X-QHifOqScDF5U98Su3tXF-pOt8j3NYD0ogV752cbkqO-_YQ5O4vb_7zt_-gOiAnkEsjaTdoau0NFsIGeTB7BM8QdN-UbWUESYhub7HEKdnZRanZRNQ1r9ZZMIFdry2xYbwuX4NI4/hls/index.m3u8",
+      "title": "Disney Jr. [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://31.43.191.154:8008/sunshine/Vvy0z94R77pnbmdCRZ39Dy6UxlLyahH9Oa0p0QZd9h9q-f5VAs1oZweTFofTrlJ6pKET7ntC18rFmykdihwKm_VzW1uVnQKVfVxJkMracCxXhLgXXFjef0u7yy8r8D5_Xn9XYu6lpIWqj6eVVdM52jH6Z81AjxyHFrFr9BirAtpPegw4ZX43ivPnRak6GV0pIqZ3SF834KAnxyOCy_VjkKrJ3wbMGPy29rtowf4RkMbwLB3C7M8ishmBnl7XIdeO/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

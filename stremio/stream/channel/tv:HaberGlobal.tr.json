@@ -11,28 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Haber Global HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/UhAz3F5YquYERDQlLoHXk5ilR38H2rle_TMNvmPAuBJQfJXZ5ijBu3kfntHIW10intOzjA3y5huAV-KDTzfAo9AlmNVWWqt8f1DRXYHRC7xoQGo1r9r0zYPNq49ohPDeXFez2j6n8aXf8foWuOG7MNP_nyqZlGDwFBTB1qEavIKZEPAiblGg5jN3VEYXfWmZJPOKRsJKw9FrEFR2gXYipozZ_TBgclbw4Hkk9Ef3ay84QFf5tybd-5XHrXHD-vaP/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Haber Global HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/ETgI_3IIW8zLB6FwCmvNYQDCW4giXHlu9wcPpqSLolWHu4A7QmzuSrwShfBqB4G4GNDWszRnZaSBNonX0e70fBigYAaWHOxyuaf8RFqC3iE27m5px3aNV7nUw71Eoi4_y0gPIVK6201LGUlqiQgL6ybnsrPc9iHiDkhzDc194U37X1QK7_76M-cW4K_M9eAKAsxb_d9pnOMPSIw9j1zVm0TKGrxluLrmzS0GGgDXbQ1uYzhV0wbz72D0MRSplexd/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

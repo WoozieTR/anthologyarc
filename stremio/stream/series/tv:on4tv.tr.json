@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "On 4 TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/QU55mE3zhVlv5HoJxteQZat8UM0r-TRZx_URd0IwHSrKgSwzNOndBmxlmD2YS9i2qZEP1nOoLgwgmMMRgo24OHtVEZS4_JjNMCUqbvgtWTj7l6jecP-YxG0daZUkRdDJLuXoJYLAmBXYGIVv6atKYqTfTn2JDOb15Jmr0H8k0bFXHxr2y0o8QweWecX35HC6GoPYT7I5iiCp2HwbW2boHYrRsU4AGLBm5zx-I6wmf7T1BaxEf_6uM-xXOBVDQ24Q/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

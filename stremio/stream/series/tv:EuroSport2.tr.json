@@ -1,17 +1,6 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Euro Sport 2 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/2J1BpR1RiywX09dVc9ezzoJHp20MLULMa57llrpnSp8X9-A4axbZnwUrj0Dr9R7ZYQxiWMzHZEi7aGReAr7_yFYMTGWEKk1mGEr2Rkg2vI_XqzSw4utXio8750ip60VILe2FfIWTs_NEHGQyuM1FdGoDeifCx6-0IT3x_zLeY5QF8neoVQLi87c1bd4EGSLHF-J6b3pgIxvUQ2G84_Y5PqYxbr8kziut-AGp-PxrZqkF-vzzQqi6ovGT77Y2mGpR/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ MahsunSports ⌟",
       "title": "Euro Sport 2 HD [1080p HD]",
       "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivees2.m3u8",

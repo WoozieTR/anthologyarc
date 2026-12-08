@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Sinema Yerli 2 [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://185.244.37.56:8008/sunshine/siPEVxbPKlD7a_rLiYD55iAKDpawI7sUE3yOWes1dZcECtTZ6ODQ4o2JZkio1_InZlinfxgzpphUuW936wS3FRYphNIa7bIuuH8QSRVmIn8be777szmHbE3RPN4bhDztdarzSENzsKIp_TODH3UFUiRe6VVE9m8EKAxCunWRXFFVmuJKvzxtlRXhuUk-EO8OOh5LuYVLLaUP_AH6ALYbLP3uPfeAykb1TwJK1ua0bNc2HDnGS_Ii9m7Yh_6FO-93/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

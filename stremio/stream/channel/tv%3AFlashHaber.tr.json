@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Flash Haber TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/D5wAixG5uuMnS4y_8-AoYiBWuKe7yjt4hPdt5M9chFJxRIg_IiK9bqhnIN0F4N5Jj8ZXrS1GHkDm2062zZS6vmddNxR-kWWDHiig7PFrhl8kzFzwzSRfKd6PDMH_fFuQNNf6akSD2fV_G5TCYJtR6AsYq4hrx34V0ztWhmAEnK54KQISw1g6fg_27mLRlQrbpPr5mneEjdFU8rS3noKKjHUjN-WtlYWu-vpMASHQed1OO4lwoWQm-6aFPuwXbY2E/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

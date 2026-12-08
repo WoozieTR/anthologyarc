@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Habertürk TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/SdDPyqY3QmZIe5KwPHqz2WQP_QNHbfj7FfaPVLfyk6iupL9QkqPvOKxOpP3sHWaG7IzFDGx1Cq1wF5QrmJE4KugPxkcSzZ9r2uphsjHkodQsWH7852h_KBhszeM4ar8B4ps8c9OfUh21czcDfZmMbKBRflG4W7Ie7_ujZ8rjjWr7M5plIBVi_OeYpVbQsDcXevBumPGHFkragRRlQafjeKAFjfrnL3CIBGOVofIRmu0x3_ppcIIFW0XR1zOKP2Nv/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

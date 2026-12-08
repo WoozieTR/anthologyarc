@@ -1,33 +1,11 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Smart Spor 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/DRp3RonrdLtJhCKV-6raDyh-WyBkXRnobk3ZB9qcj8BnSOUXx1m8KbQVyayLcbCVS8yZyQBTBRSeCSn_h8czqXWNsJZOPZTId3EtkNnfWcT0HcSll42YTu1w2His76lAzOer0se71167CilxqrJxPZGFmQwPQxexLd1v-EL5Vp531Wwd1vqQUh29ka54Vq3hrxdoykAz7p7tW8aqUBnmWjGO37sj6AD74BA_Ipaw2L4iOZQLnD_V-HbnZmSaatbC/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ MahsunSports ⌟",
       "title": "Smart Spor 1 HD [1080p HD]",
       "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivesm1.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Smart Spor 1 HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/CWjcpyO6YoGkzyYrlY7TqfkgNVU27RW_fjd3ZF2LK_SkX3W-A2Ekub3gIUoZLhiSFFWtg8Awa9Y7fXO9PLXS_FdVO5pjoTJahJyL3g4r7xL8NVcpBC4nUBsqCygueD463OnaL3TLbEq9q1XUfY2KF8RfeoUk9rpSLAO113F7BKsYuuZH_iqP0579Wekv9G9eLP1Detr7vCy2yr-O3A7FZLJNEcU95tmGlgLVIpeUI-Ts_Zn4lv3a-jdKNYHm8muw/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

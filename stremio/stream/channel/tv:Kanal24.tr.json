@@ -11,39 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "24 TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/cLiTSEptUl4MinBdxMF0YeXsB8v_z2Fi3fz8t71cI6ux9DLVZhwCvC4QNtaRgmpK3qaZIK-FuVsDM-SPAKorSHYr9kFV2QDMIpIAuue9anCngnZ-1ytonqRWZPgip9Ez_GSpQBCY-c5AXNizHNxHB_iDGNEEkpm1yo1APUTk0b1LHsP2Q0M9xcHz4FEIAvCYCwptcQRkgaxhgBZHaxtB0QRTfUjbsxMZx8cDeZyvDO_QlKOTpmaF40h3fIWyGT5-/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "24 TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/QtbMs5BIZHC06IOmNL9BTfggk1bMT6VtcdVYpbr3jBMiOUk1nbgHlI8LB6L_YByGeMgVaX6JuYu8QGeu1618x1vBtIg01auHV6rU6UBVNqbPQxvoZtM5NzNcFFo3xPeHTSKjbwYtuqtzlKQWfVFs8xggO3WHo_SKJaeeozG0PXZcPI-Si-_snyRz9ncXHvaBvjIpNF1svIs4fQ85plrLMYsNJtXUMxdvDjO9WhWLxachzoSVOHimf_1Csm52JPuB/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "24 TV HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/bdhQyFJ2O5a5GEo6nrKLjpJWse3_4lOXRRKWLAX1vIFfX2AI4Ns4h0WDpe514-0ifxs7xAZfnW9xNsJ--emOyepAlSX9wAtU7fQFOF33FXkniIct5j76llIRigjQXnkwQqjFJDqCeJ-yZMl71zCXrMQPUj_sdTYMoLRzqzsM6D8Oz0Ows3e9k_56_H7ESUmG8njS-ni-35WVrG8qPv3DwdiCA66V1MObDrYjlj6cL-BH2tGCR4ikKBbKsQkViMbf/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }
