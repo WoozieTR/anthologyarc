@@ -25,6 +25,39 @@
       }
     },
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "BeIN Sports 5 HD [Kool.ws · Sunucu 1 · 1080p FHD]",
+      "url": "http://185.244.37.56:8008/sunshine/GiIL5tGxlLiGPVHsSSLNaf9NZRVjawK1XjeCPW1QXrFybKzQudpLOiiRybxyy_hb8NL_RH3t1iwTK095gFPZJ8lDBbSp53d065gJeHaxu04uP5z1sSBQHEonVEwSufESW00QCePwnPZDB8xcyXzXM48iSgndhv93MI_mnUh3OUA9p-nMs2-rfeuftueOZQszPOL9jb_5EC461gmr34dsI_Kck8d9EpnsYz-3JrExrAuQyxcn4oxcbtwmAtlgwhR8/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "BeIN Sports 5 HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.156.74.190:8008/sunshine/RtW3uxYPvlSgqxgJJ5zgQih4EQMYg7QVP4WzEX2CYhBCG46_fSHajqAubpvExITWpwSPuWF4RV1ni6PKFmPlmGHrcpBDSt6a44ADbEifjL7FRFNnSw6s5rWi6g7xlWuErbb6NOp-KoKyZ3Edt0dePTzOv0cZkQ9FIxvqWwsLBfXG1M5Ya43KTKQVORDfxXmqrowbRcrv2FTHK56nHAftK5GPB1DLgmWMkye7DcJQLRZDG1tASXT_8FCwipCKZloe/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "BeIN Sports 5 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.156.74.190:8008/sunshine/sUfMJ5UpCJ7EfLc_LJejsLjJUdV19AZv5cr4HVMdT1qAYbK5YGrjiUMlsXQw5iP2M5CWd2KeJ4l3yDfoBvVQuuffjXoT8a4zI0kbSmWheTcndb3dV19Nq99klavAOJ38c0MgFW7fgQevEWownvOcKRWYAeTMX0NjrQQXup9n52FWCHGRYWfT6KZxzkIMSlCSqqkUYLQKJYRMH21eQS2rfgbExp1b47hAYPgfEv4ePScNUkxq8XHT0A6EJPalgbtS/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "BeIN Sports 5 HD [Canlı]",
       "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebs5.m3u8",

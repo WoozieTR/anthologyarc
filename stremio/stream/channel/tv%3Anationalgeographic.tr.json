@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Nat Geo [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zX9jZHKRL6sO9DBF1D8UkKS211QlbYxjS1g0NAuhkc7c7LZ9PhZsCckWRWCfI3o0UI-Cq1uimrvdNfTvQ1YYJM7DFjXSOAiR7Jpb_eHjwFe_B4XY_oXtYH9PTeF2PHLlc-J9YSv4Im7WOaQEtviETE-M1Syxb9bKeBKS-XeoJn5eAf55g-iCknjDUVVZ9_gjCsPdQKRb4j9udXG4plzRRsHev85_GiqsmEdZIejry8iKrqL1nxQ_G4txw_PsvsDd/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/c2HwHItV-iFd7IBW_xtEqWsJk4LtLOfsxH_79pIlu3XjTeVSlYaH8hvSOnvSMiU-Ub8L5hGhzmkqOvhYGc0EXuawrptdQ1O7au8SkT9LPuFPgCYRhxjCNKLwHjz4ZI9_MleXBY-RP5-7fZUDEdmt0iHj7zYakB6W8kkLsvO4E_6z5TxJ-G1YDEBex23uQ2JAbj7uNUE2APFp2EwgVVS9W8NH0qTtUhS0iQhPzW6pABgS86EboHbFKjCkUulKRUTW/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Nat Geo [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.202:8008/sunshine/qShhchDkkvvbf-SBxZZZVqTxFSHMxQ4UJl1UnSykmq6VCxQnPn2YT-uyP84-NT4_hJJAiTDDGJOvJubyTmek4XJCKQyFxhrexy3R0Box57dud9FDiTsEFhUqjWekh992F9zweGBCR2S8czG10UGM5w_Tk0k3K-bnD8nS5TcBVFnBbzcHdgoc9Pe4ES8DGfb-IdFw5SDkwMPGRHRNlij6Jj7EmEhO9D4NdeIWUpEcrufQutGO2Dg8UT9R-7i7OHRv/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Kanal 12 [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/jOWzwPCw0OfhbXe1_VYEAXucv3PvYX4IRX-QEQZ3PVBhmMdiHIyTjQ-t4fueVxn_TGlECqUoUWylsoZ2qeuzCZlPE1YW3BtkX35BkNy40yYtqrVQhFlLgmII44xXgBNBg8DgK96QtoWjV6PRGisRKl3PVZv2gfBg0Lt9oxXvS0J09pD0xvqffovsVC-JNZ8caerTqNij-RvTFUTCTaOAcJBRh4tpHn10scw17QJyhtPZpJAOu0DZBlJy5DkI6llw/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

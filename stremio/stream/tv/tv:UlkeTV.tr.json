@@ -11,6 +11,28 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Ülke TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://109.205.187.47:8008/sunshine/k1cAz1F1yDKSquNCb0DAfosGmw4_Y1SdDg7307c-WsJdVo4NK03Zk4JLM8jpILtbCYImr0T9cBIu5Itu7qyO184rDNl3jkYLMJQXTIWi0k46R4vyKrIntjGF1cPcVgZJnqxRy8W5SnY4xy0XqxfvHTYsC8GhYVTiFn1ST-_TioJ4GrSficonavfb4dRHx2qlB_h42aG9iF42Q8S_pw7T1mA-O8wWxJ6coVILQ2fqZ7j3ce9kCLt60knQt1-kcXDe/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Ülke TV HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.202:8008/sunshine/ErXFRlJQjf7febX0DMZza69vHJiyzHb4cN9z64cyI2F8CRfyd4u-yurkwuo9-jXYB3_4MMU0j_xFpkAI0ojY3kQaoQ7hG-yzyAiK9RVGBzJYHy5dlEyT8FbSONm2ijRPr2z7o2r2DK3tb6TrKzRjv1qapzxLN_pfJUb0ZKyXEnE9I7tdlahjjFluMXOP6S-13iezn7e2yMXDdt6hcA1L1h5wjDFR0Ckh82VP_SRB5aEtc_z_kY7Svb_EtteFyU2E/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

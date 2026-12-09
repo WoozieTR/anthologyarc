@@ -15,18 +15,7 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Kanal Avrupa [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/yhCSAOjnd-jgJUgcxsRN5ualFeAPRlLDBCPPvL3DjNR1zlT8BAphaEGSPgAxrfgu2FqKy_-T4lNA_kXOyQ7Rj5jWmmjG8g4VPuSB-IjKAILBz3dQvBiA8CWu_Swj1O4geDHA0ZLJpILtE2cKe8o8T67iwYpPfGhOh5TnQgUa-FWHmCeBS7F1p-iPa_aKRDYWOXfqCPAzm_tMFLJV_sGSHZ75OxjnYvM5Na5y1hyeRbMNDpVWQpTD5VQMaTuStQt4/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Kanal Avrupa [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/saADjPgbDebrAzGZfZEMY3D0wFR6p4xPzY0uFCqWxeJoSG6TgrgY_Prw6SgcKmXK_7fffcBIQeqgzuVkkaDlqRaprVOTuhTduuQfeAvVn68-iV2kwBOL1vj9GNcYbO5cIyoS7TeipPAxyJpKKyijXHWBstLH6jBduacdHnvzlBT4cLLe6r0hlO3zyqRENLHR2C8ZZnVmyuFe4-tUr4imUnqafFSzdmn0QYhoTg0hVLbbW6dy7tWfaxBqDUHPS3Kv/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/hvgT5yYdE375hl9szJvtU6Q2agEDNygWM0jT3A0TOn3BEjGbGtmUCTenyRF4sgjzTd7DcMrMurGypgHtIY3LFzRaZalU41EpW3Zj3EGh5an5h84H_O0m6Cw8BGYNmLOR9DBAdSWQJ-kj3qa7qMk9PIvc2wXlvZrNeVJnR0Nnnf4PPZvt2QIwC2kXxS5ee_1sovcyv1_4VcoOhyipxNrA77KeFeZio98vvRQB9UiLMyTog74YFquqIBujcztm14PP/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

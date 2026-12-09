@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Max Animasyon 1 [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.156.74.190:8008/sunshine/IES9_UE01YuH9aJc1x7KWQY28w1QjU07vQMtAUcTLd2yd8V4WP3r2sibT52k3FTyWsIpqx3z9VWXo8LACjJUrZoCyeciucV4fKEOA3biwoCb7OookLaSIKnX_4A7PyhJQjfumOBrzWXDxasg0Vl0TIyg_3-lqfsBCRVbZmlLkl1cYW1xQxaS6sMfd02T-anI1nsOwF-EIk5VIhpbyw4nf0t1K8-Tpt9Vi0QqPA4ARtTY74HjU5vhCloPgdj5PWRW/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

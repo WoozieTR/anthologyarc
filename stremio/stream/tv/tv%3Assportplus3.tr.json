@@ -10,6 +10,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "S Sport Plus 3 [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.47:8008/sunshine/CYL-sn0dTymQJwlXNtMebVH052yfL1BT9nYDf7mJk0p4F0k5pvkqBp8sRWjI4pYTqs4lgZkugIDIgUcDCzLfj91jvvrqhDbvJH4FcQGWz2uWTXcPTPZmnHRmd-t1Op06x6FDuWxihpFeR1XqqsUKl-jVfiBbgJ_nm1HhF13a9mCL-vvPueg7z7P4zvI8J0jCkI91LNvbjuu99C5laQ63Q5c5cuspF1MdPS3F3UTpdZz_uUTccjaSjFlgedxN2_Sv/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

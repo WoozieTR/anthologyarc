@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Epic Drama [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://138.226.249.33:8008/sunshine/4CpPrC_12VIYLgeLffieykaHHi3c1SCd0rCh0M5pDdpY-iqgLWI7QisRgONCT9jPZ2UB6nEpy6o6LuCZvCD2iM3dK-fCyuJ7UWe5xyBs3RXu1pIemVBtVOzpFk5PCjoWZkpZ0hUbhLVggq4LxnqjcSQcY2G10U0y4q_jiEiZWssM2vpWQUdrYe36HgZ9310eoWnvZvY1A5gR-wfGM5v_R9Cxp_hNO4RCnkvkTeswhPicw4H6-IMTsGn_hI0WvVRC/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

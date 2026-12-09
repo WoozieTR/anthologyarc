@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Sinema 1001 [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/wKpXo2FBe_liJYx8HDBZdGgDN_ov_hpMAUlTPyT9AKflFlrsA0cVMuvoVlXbxqbyoIeCehqh8bWL1in5OtNqMROHByzET2q-TwP6RESIsT3nF2dkdYdQY0hULD7LsGIxOwzgUUU3oDlWszO-XS69gbn-UcvrlykKZ3mCC3B1SD753l2DMcLJBhIm3kSPkn75Yto8rFMCsr2Sb3Nmin0OyLjLkysY00_xyuqUWnLaNP4fnNTKYTBS4lEI2dTKI9GC/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Sinema 1001 [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/xp_e9229mzc7896G-lAo5BW-MEqua5qgKKbP5CQTDeuD33P_LM4Qwqe4NY3QR3k1Vqvkiz8XoPYOrOHZNnWBSLpZqlF5zaKNl--VKeLzA4OW92Q-26RwnRy3gpnndLvuYhd80tuBc3n7fxeeLBQS2_G99mFQB6CSBzlOVehSHPg0Nrv6pmaK6E5d0dz0sCe391KNIYWq71MBTiovVALQhV_sl265MLCTGKGG3EL_csO_Ny-mxaH7OTIQ0gs4Dczm/hls/index.m3u8",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/WyCekrirCXAs8oQbli8AfPiaHTAKgaVl-F6CoR6oupD_V6js4nkRnW1_r81hqU2pBWVyJiSy78Di69Lj9EKS8LbkwE_arlZUCq5OxMZt3dlx0mxczVwvWv-trocHxafkwjzaQvxXlnnUev64OvOZTbGYMSCkVqFGBEBEggF1bOZVlZOM_c0KaNtfwcafC-goS9qpnwSnsVJYFIB2KLmwrZsZLj5HFfli3lxBn_kn3ApVqKchI2QzgnsaV0_z5G1t/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

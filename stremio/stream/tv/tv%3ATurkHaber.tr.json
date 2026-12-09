@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Türk Haber TV HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/HeLwmIg0DCSoVcNluRuYQNtLD1hGLX5iO0x_46uZb7aqOyvR8KLRd-y3NHLxXrXO7ESM43gZ4-XiXlszz3sunvl-3ZeJmV6tULwdkjv2EdU9v9n3uI9tpCrZs-DdfVf_6OB0A2FXXbOraywrHazbB2Pr7e3cFMEq4OWTecNgSfZ4FcZ_bLRP4VWoYhWip83mK0mEyV3FAp2ZA5cbI5imbb3bryU2a0HPPWh1Ra3J_0l32I8DxCgZPXNTyI5N6HKx/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

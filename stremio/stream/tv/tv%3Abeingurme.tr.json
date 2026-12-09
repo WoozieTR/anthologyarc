@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "beIN Gurme [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/oGFxcVIXosKCIBGSPLA2cQg7TSl7Er49lX25hLwiwLE5Qr0FpDKTQAB9HIf9QNYXHFXctr5NTWFOnMxDs7C2pZTCi0F4UeObIB-sPAyH_-0c1k0L4MBb9Ek9yaAS--RP_gWfeI14lCcXYOaxJCxwo1wEzGjwL25tzNklmaMR3v6AAxqBRR6y8pjj3joCmqNVUiJkiHWwGuPwA7vBUNLubfeSivT6FE0vBPC4EPDEAC07hVTmjAkfN2mnIwp4wb08/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Gurme [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/Y2RixzOBo4z6zBVVOFgRfos2cdV4bJRy5jT0JWil2G3pVmVSBzyOKklAJG87sN-wPiHJiC4bfHudxhrkRsL9lfin3Dp0n82sHqsBt4aMS5CcgrntV6tPEhNaFl7qs0rQb2KIN6imZprYKnG0-OIt5-8yacACZc8Evk6-dQM2geAkGBCnpnplAMnuwD9VcR44EnkVSyaTsrjvK99_sXs7XrUpE5eidWjSvt-SHXvGYWbP4zMvr14g3H-kO86w0Pui/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Show Türk [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/H4NqumX73f-gdW6bpKgBAyaSptpQAXgtYAJhey33TZK-M1PtzPHLr6HSP7y-yvIOcKsBoOlB7GtzuAnWmOnQV9YnHOyxntSIfMoYeDI6hsMhs96nOUoDytkb8px3kJHZlnbcg-zYc7mg_2C6djF0r-PhzFDTrpToNXRMUSs0w_1Wqi_l6VgL6WaU9DGrt7GDJ7xhxchkdbOzH4v9IAL8NEkO9riyuk0eq37suLhvA0swM4M5KXpYnPm-tDaYunvE/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Show Türk [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/z4VVaGx5jDeBz65tnxxIxWrMEGH3BfCQ9zjsllFaK9tg3BQ8SrpoUVf3uikN97sHViRFS0Q_X90IicNg2F2cpz40j7PqLgd8XKqGbhFPQvz3mXll7cK3Pssrdb24KUWr2TN0xSB6igMZqn9j0JWvQ24hyuzFfoUyV5fZukYow_-02k0-f8nWlkHeejopCkRb-p2OcPEs44aExmjLoh8kQYRFMJSKpjsp1Vcxn2UIto6PzuptzSEMrC0lbw1oJh1S/hls/index.m3u8",
+      "url": "http://138.226.249.33:8008/sunshine/rHjiS8xzGujVw6dMb57zBjvpvDnOuBaW-wshRpkRUXrl8bUnDeG8BvHVBirC5cJ2GK3yW7qSSceckKL2WJQfvkQqR5wD7UmewhyHyYndmOdntNl6WV_QRlvIaEP1O8JstDQATpmG7rSLwdx1g35xY1sUEve5ayiaM2haGfjtt20DhxTUtisZt2yjFElRcDGSd_STeT7KDkR4CurOhzIox0g6tMuGePQKfmu2Rk3zwIwPgmb8jlgJ252S8UOcqMbu/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

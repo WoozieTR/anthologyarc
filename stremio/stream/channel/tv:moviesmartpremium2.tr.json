@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Movie Smart Premium 2 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.202:8008/sunshine/rM4X1g92ZJOmgZdzPymh9vauhcBY0dZHflyA6dabCM0qZ6rSI7B3pIMtFBMmcdPHWPZNzYSFRxtu4ULzGIRxmkID5xNtSI1zgzIN7ZWTAdklLKeMq_7ldK5vThsuPfphL3u0_YHT0yotPmeTNoraOnSaRoe3PQaDmdoYkf0AwWs6SRtH-_dnw1XK8tjhNXkrHeeA6dItPlKrfLAVqNwW-2fUkbYY9c8jbVbtLE5hSqlOUbb4xJnhw7OXUZKlvcTH/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

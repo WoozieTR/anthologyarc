@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TRT Spor HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.202:8008/sunshine/mC1ucIvSF2vDQiCFcX7lX_7pJsFLz7wLg-A97Qojsu08TxZST12XmoaUULmp3L6G6eiR0qTLlHYj_boYZMhT1jd83kW1ehs9k7ka74aVL_oA0rcvEtDjrz0nlbznej-0ZbcJJ0dj-_IkgdLGrr9Hqvnc3pGbrkqZPmVFGg7oEZxvurE13rA7hFWs6jOTHZA90QnPMBKfYUqk3JSiggMq6PgqbHrdn4SKKaK00JtV-nsodaeVdOyRHGrH1uGzT30C/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/6AiQgEEQeXiglt1A2J3yFFbOlQfyxE-2ZP7WodT3jazCTGbmzV7unig87ewXnk3N3XmdCbDCJot1iQII-TAV38n1_AW-PXInRglZlKZDVB_DTc6p7ZhxohIf41vAOMAd11Y-RgcvojBbvwZkX3pust3MCs24jQUcDK-1aQ5NzXndaniMwLanVaRs3BbvkHEs26q-yQF-QirM7QPtoCXBra-DiSasudJj-wm8UnAXns2-VRAL92atO4LO_alZ6_HC/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -27,18 +27,7 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "TRT Spor HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/FIuNK5nRS2z-G7Sp1Dj-GRjbYhLvZ628M51etW28BFAf3iVOOzK0AwCKckG8TnhHBCJODpK-9KK2AZmpo2g8Dal29jJ4MDxnMxB-YZ__JrP4QHYB6Rb4sVn1isT8L2AjuCgvSxLsStbzZSQSfEcni0yaKP6voJ6zOIwq_Z7j1aaz4nGfWSlngEAyMyn0pgrfn-GINUxg3jNjm5cohrEiOwvLskNwTd0Yj8XV85AItG5CKw6I1u_MaEUgIr3GTo2I/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "TRT Spor HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://31.43.191.202:8008/sunshine/byWNYJjUYsh63cMkkavfNhO5aZD3rizQd6cfqRHs439ffC_5XEfI3tmBo-B73_-wu6a1Byt34WSNpXVKoAliE608gwTMmXfX3NSNKdHdgkYLCFrrb16uMcIaUc9ls0fV-y0GsHJ4y5BrUOAUCZkDNRvNTUVrfusqqM1DqerWFciJjPAhAkz3bmzTUDFPVMaAlgQVstFNuX-H7GvM2gPixE2-bZdWEqniZTdUxphb-I-nsKfPCG_grdMF75KeY_aR/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/BfgCikoJQG6ikACCTkxC-hTRKa97jPiT_gApQH8eIzTIYCfMJKvoDiWphD59ukFwl4WfAmSUP6PtB4T0cm9BgAy16MSNBgAm5DeZsqFAxzrrjQdh2Uh4r5zrqaU6VgXH7dmA_gBrMqcshfyKum5LPC3BGZggYV7H4_43Fve1-kpMsNsIaoslkSAGwVSAXwHiaeKkSsFH4U9thl20d5Z1S5Ye7bcOuEEERA26mS2qOSz-lcZ9HK1e8ZtDcWCzeRJN/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

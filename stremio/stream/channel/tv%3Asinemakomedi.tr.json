@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Sinema Komedi [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/cgrLMZZjb6CoAccQLk2xPt7zChWBr-AReDdRG37s80IubOz0TwSGMNQ5n9Onra6NA_3RaZPi2Z6JxL2HLhTgGwHADj8hv6VzOBB8CQrgUXHsNT-TASMvqqkrw5TRhldNXZ_IJJ54GtmdZCYz1Bvrn_cGyZ-MsjxLrWi-_LFOfzvtuEqLWJw6llxKD2Ha_aaKm7snC_VJR87f0PIfv-ppqW1a_Uupx5IJ01sOBIypNgyMZHeUdiv44BBFqF8k5Kgt/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

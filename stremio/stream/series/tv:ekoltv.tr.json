@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Ekol TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.202:8008/sunshine/5bmI04g15sif_Pl-KXvpt547XFQxuvCFiCqOmMgDrsbpOtJ8pxyNerLWSU0_1e4dvQVd3MXGntlBhwmPnTEjOW7-BddSi12Q4bYUQjRhHC-7H7gUtfjch89GqC6jzYvGYXxgILIWJeXMXeYt06BvMNE768ZVFIsIA_BvuA4Qycd6hogsLAa_pN5rGs_OWZVgm0o4o0SZFEKs-fqvRpKSpt9_8x8bCBztYkw15JSU6S1by7R5h5NmAtcv5s3CKWw7/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

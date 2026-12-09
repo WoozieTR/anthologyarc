@@ -3,18 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "HT Spor HD [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://31.43.191.202:8008/sunshine/4IuysY_3CKt8J3wk8xDeUwLkln4Rj4gqYSNktD-wmhs4Whm_EcERe5oPY-xGLd1YPu0bIE-Ku4eZnCj0VQ57AA7bgiSfjM2cWwlxvadClI6hzhY0LsIOJgNpWgEcWJV3aW8jbxj00RUauYf34CPbKPq5RUntrkb7l4IPwqBw_h2vH6ra_nvq8AExpRA_EZqydmM2OLo6EFIlo_hzL3ysIG6a2NLaj42gXrOUfyw9MxbQe2RXhRAASRdX6RVT9Uxv/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "HT Spor HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/Chc9l48NjDAy_O0mBM8_oXf07pMrEQHX9ymEKvOtplPDOSyoivcWE7ceb2qudeH52emmYH4mJ62dVxTI1tPpVd8AYcI75WRajV67hG_aoB8EPO8NQAeRumYBlKXZw3Fy0yMhR3I39TQxfSQSv0LBCJyt6CqUgfyJ7UIrc6cInScEH4U8bZdbtyXjtbzoxeypNkheXqj2G02RaCiPpv5PnV_ZY0WkrrctJW5L5Mh8pK37uetW1t2MumNNsWZnkOqB/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/N1pn7QJLXLaS6475LXltF0CqKBdW_tTdPLoFAQ2X86JW16gwheVrzBGIKqFNx2AKX4t3OLUHL26AfGtryGoAgdeI-g_CXbNVGLJNSClHBAZEGQsrrvDBukECcC_0mgXJvSM4CUyqOp44ISlOWDUIiyH0km_bdVTIxVBINmBhiX4MAEJ0LVcgBJ0ZfcCNzAJddm5hd6Zzs0nV54aS9UsgaMcK-vazMUa0qHuCGfQLlUVYero-6sYCoxCxASryFTXw/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

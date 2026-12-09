@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Kahramanmaraş Aksu TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/u3aMFDlviWzHgjVP5aKfwRJzZ4CNcBkXBVnY4bVX8nQs4zKbZnUusRcuLHKP9dFjUg_K-zBby2-DFZndPAb-5A1Cn2Hz3KO93E7sX2S9lzJh4aqMNwbgbod6lLCoIf33b5f8X-NGR-N_SXPBg9xg5D-Z5LfPOdgC4qSrCZU7EDCNsHtZFgCOWuJrDnPcoyHlYwS0u3eHtxiUOuE8Qkb9QQXwqYUUsCjmpRxOtum6VSUjS9bNyABa64tKal4F3lsw/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

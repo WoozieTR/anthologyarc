@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "24 TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://109.205.187.150:8008/sunshine/eX6QvLQsnp7vwVi44aGQD_qeaj3UsK7qWkC4mat7jU255_IZMGVLxonc-TWi4BOZiKKuaggzFzijMG5lfoZGPk_W7Y8EO5hJOZdTSAbmlKkaWcU7ZikxQAPsZB2TLefwxpz0wdkTSPzeZXWxzOdLdSnkyuc74XfQPxoQpK8TZOm3pwPvLl-Twy-wkI9jMPsJJftF42THfafcNb0qOvN3hy56ov1p2pPEFgRsJjgKv9ihJlvLb042AmQYAKy68drN/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

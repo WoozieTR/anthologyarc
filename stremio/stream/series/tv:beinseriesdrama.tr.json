@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Series Drama [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3EeTrKWjd15uKj2mqobs_zknrJhqRGW6bQSHJ_mhyDZFaya-vNPQXGSr2Aeq9377tQxjJsygaQQcGDkDUvklu7hhblQ9tehAy4p2Y_PmXw-VrEDXH58kXnrGzHVwMNDizmh38h48DEU-SJ3PsQgdFYexPOGYX-6NsVona6utVdfDY73XyvS0tkYIlQ7W1O8qmDtY7Vtejw8UAcR8-0tIdBf_nlUWZrTfpzU8QqL3-6X_GqJ-jfrZgTWHBNcvGrPy/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

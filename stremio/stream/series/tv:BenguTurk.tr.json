@@ -11,6 +11,28 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Bengü Türk TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://31.43.191.140:8008/sunshine/YDecNJU98d2R3nmLM_k-PdBdl5xkDfqYf89w4Oeg7zOHhnFfeOdHfBjgJAQaxP1PAb-0R3qpiZN15V98U-HCWxv0qYko9iB__REQhgriGl6JPrQWhw2_ZPVgOJ5rBLKbOloufiSp6eEvlrjJqBDHcLIcH2OFEMH90g_rEyTR9L7Wc3hRTXg_psV-GhjLjqG1vMpz9KZgnjr5c7PkdeFCIb59_b0uZPmnHUgX5Gm4W6pQ86WqbQJFlyd12zNWRYyC/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Bengü Türk TV HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/m41UxVrrBNgx-0zu53ZzQdR1SkhrRTh0nsymikt3IcA-kyMkpAO5w1s6CTybA9m9gqhZsWYk_WhL_WdSL5dJYb-yBZQemf41uGXrztPvYgNJ-ssXtrMffuw-USzVkPdpkLn5tcsuo8-iPwXWwfnT4md-d3tmfenG4_dcCmDRJ-rMAYeQFTTl2JXMAIscvswW4Bbp4OtCcYQvxJ_9f91bsn3z8iCUTHO6hOibVl7Zu_-SW_irHb7N-fFRzKTIPtYZ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

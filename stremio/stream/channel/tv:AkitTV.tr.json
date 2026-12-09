@@ -7,6 +7,28 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Akit TV HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.156.74.195:8008/sunshine/qOo_KrdjUXfYB4Vgq0k6ItDP581Vk1ZRkVrm8sxulRe2lv8JXnD19Sf_A8Fk1CPOEftl5t1q60q6qabBWtKuWEB0VYxQWJ_fzB8oc16Qmakxtg_L1kFl8R5PAediiGcr_eomTJQcjpIsWqKQXv28lUFJTrwMc0UXBcqJUGSoQ5ZbwdqZdv-S70WJXNT7IL3wyooXUlQUno7ZD8Grn3GyB6_jQMQhE1o46HaY7vK1UbZf9Qx1yRJpYmH9ZEjqTODz/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Akit TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/VJAcQ78ny0xyd8U3ppPGHuGfS_ya0FyinQDiohJqK2csNTEsp6bFqY1qtVsct6UTZL4kGby-dlVtfiWBNFoE3_MjoI6p6jdGtuwLLbljx4HWz_sJ2J4_gNXHDyZLxwzAWbJgavrdRaGyYUNoxP3vOoNCKDQnhbboSpUSkE8LIMBod4datlae83nGqZwLQk3PvcmKtFfSk0nuxAPNGAvn40hyQyTTN0iJu64VkAsG3GU-vewYwwClCjySleyF17GU/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

@@ -11,6 +11,39 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Habertürk TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://31.43.191.154:8008/sunshine/XT9wafnp1a3JnbGXeA9ht7Ub1xCCbRnNt_iz7ojFFn3P3-v6IZElQUOaJ82BsgQxbpPcXg0twfBsokP4XMBww-f6Rc5b3B8VN5pr1a4rbdvmjEMI7FS7kWtp0n8irEDCPJT-qp2PmdhkYSuHmKAMOgT5VOh4VB2mHepNcIyLYvPdCwgLTSD10vigg76yXLALet9snNV5VwBPEXrvckJkugxbg1nOAkW0sqIAkCEFLGrYsorxgJY8iofltbt5LPDl/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Habertürk TV HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/A26hXeKFHHbTUZummrcSCJr-lQehXqPMoGo0mWqVGaH2KbAUkWQtkH-i7dlxuy0hwMZRnZ5CAtKhsb5sP3m478Ku949tW2VAhvDE5nPkVLrwd5MLOPD6StbZpVZZs9E1WHSdTx-84Npbdw7gcRas_aGQFWHbh5Lg3jaNPuzs46lGFhdigsUbi25UjAKICY66s--zzfk2x22DEo-JAlBz3CoR8n_qHN3zDBF_1EImfJB_Ps01T8LDFHdgVa-TmyIJ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Habertürk TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/H5akmxInjrB91-QVF0GX0eKHOc9F5-lVqRi25u-UwaKnz8wl0hmFGYylEYnUuFB1FHMATDEM4C7jUnxK3INx_h3HxIt-oeQJlXhFLr6y1XTWEKkN0vPjXOhPzHKwr9x7gxZbfpvHStBBhqLdikwiSpa6uHD0ux2jll0pCg1syS0FZA7zWPWqjLBf1rY9fi2MOgCVdVM3bKlNacOVTuii0krp0x9ATLCIvK8gZaCBDtXR8Q0XXRiL3QnY1teioP2k/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "TRT Müzik HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://31.43.191.202:8008/sunshine/_85Mcgo6WZc5iG8aGPlmsLPmZTd8ovdUZ9qNMqydPo5zR2NwJyzLCVBfe63I_Ovegf7OB7y7NgEdcF5n1UlbPRkc-sJ5EshGKRsEz9s2H9HLXF5vMxrfHkwX1ILtszdfXcC9AwGIzzR-y-REfJgopMgzsfsmWtcuyPhiKQyH8c0koKGNe84EboUJfFa1B0X8M-frnFnJkdZTnISNqR37oIdeuqoNu-fjNzekp7LN-Ijkzhw5M0F6wo0I8VO7_Vm-/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

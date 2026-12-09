@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Fix Cinema Macera [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/62aiUoXkmxuw-qKi3pTAXuR3s5LJ2lG01Gw8Ga6tJzD661SyUNnVbwuPVzk8Lswwu6sr-CewAjJWUWTKUpeVXgnskmfLmIAa0q5gB8Zl5tMaD9Ufu_rr_wY8-RzCF3FDTSc2svOrzj3vKPekZIvspX-CBImkWcXbwMgikLyLaXOvw-6pmIDCp2vkCYQELE9ygybTrkUyajGrLW-OH3FL6ySyVnaPZqoe4sJrHE2sXGjw8uUsWs9fFEl2SvXpMYWg/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

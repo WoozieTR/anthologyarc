@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Cartoon Network [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/IJlPE6sFPltvp9_6T2hcbOW05C06RoRBn2YD2pyiysoeV6w-R2YexI__uTFD3uMMU7hI9UhCtYtXCDvu2C-CAfXDs29SRlFZ4109hgpK1f5XR1tkCwlyk6Qjy75Rt9a6QkoKFJ027LgC13Tz3U5PNXqSdyrvv0wNWZAikUr5quqMUj93Wnsl0NiFMlldpJCSYovklkKHdTV7mHmOxn16OHqrF0M6yfs7gVImoQNXv34bqr_4lwWNlCoGqAHvY3Ze/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/ttpCH8t1c4heTfSrcXKeC0DALZDDWq-sVjhPLYxk7Sxe6RnXStwdtwiZp2Nooe7gszXud1bI8PjSnugjghGB1-tDsnw8-IcOc777veECBuM6XUmbmYREZjEEYFH9kq_12MWsaZnj_EEshYHbzm1nvJOn_3hsJPfT9RD5UXDgOnsOFTBYWLf0VGqQADd3Zu8S7nBJb0GuH21aU-FYNgLlktdddGP7D5KzXs_Csd7i8LfE4ULFAPNkJwAsXs4uAENm/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,7 +14,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Cartoon Network [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/87DcDCJRinwsZml2zMmpxern2IIn7KO83uMhif0GUnci191UNDeE24gqH-BA6sSCTtPwb11bnkkgYQ9EZanjFfpZDmjoKZxGt8wLMiaYFSyPCj45bIQTKvDRwjA1TkS-6MIDayFwrFDijMO5F5LHkT8VUYBsPNQT-YSaf2XBxsOUj1-DmEkqVqXvyj0omvZZOIj0eusCFMv3OkbqaOgqsjXgKQMOYEZA8QcCJcxrSwb93VDU4RJ3XnWp2xOoo1gU/hls/index.m3u8",
+      "url": "http://31.43.191.140:8008/sunshine/CdxoTy5grdZ5TvhlxUxEt0sypfZAlvA9ZxUJztrzlXKDRWi3bJpkejuecOPgiMJZggPECGyV87UgS1rbZXLA7UeI9lGAoxvn29WfTRTZiM6u4PPa2L46WyWEtY45rDSRfiXeZF8DnmZYf5OzL4M_kfrU2qzdYXqY_alhiygZaq5OVnsASfLCy_45aGbP_URBVq5oS58QBgsuy5YChbv1UqO3ipXXrcaalEVy3vNAa3Bzl_dTuHegXZacPS_vO6HA/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Cartoon Network [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/uni01uMwhTkvgHS179CFF4euR4Rya1f4SzI9U2T8RQfFoVGflR2KhzjpGPOOeeny4xjhjU_tc-WxBbvcAgnuVSQilFhBKsuqGoWfkr-WRVMGl8QC_q05fMwTipfy2y5-Tfpbl52M5HZ7254uUYiUgVdQKN4rslxBTyFCqxAdL-UE7i8GbKPVkjZbn5i-HAYHM64AxhrSLCBmM2Ann7zxBqlE6_o-jdmqNREmOJVikvc-CVPQ0fHa5pOJi-04lgal/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
