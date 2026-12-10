@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "beIN Movies Türk [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.156.74.195:8008/sunshine/2ABQkFismfYb3NoSTLqvBDBp_UjE2KBpwCdsCrXR54Pn1cbVR-zsnDFGduigWsi2VfnOUT2-kSV7fOKWowoK0L7e2ULvyK1LL1t8tYr7ALdFO5lEO0XkMXiFIxUJyfMyVG7opUKPCDn6qoLRaiGfWziBQj285Q-1fgY0ufQLhYPgUx5W3afbqAXQmy9jxcm4yxT3n-T87uQZn7Vi1tVBleWNb13QMWHRWGvxcWej3XI2izWw5NpCG7uhH8jTDaeY/hls/index.m3u8",
+      "url": "http://185.156.74.195:8008/sunshine/32EOqAOPrdO_zR4CUhEWV-vpJ7fPi02KJiE4V0NM668YwWerGJWWMxDP7mX8zxYUEpBrXQNXlmwQodeKQwJuWBcVdIG7U3oMMGEPENnVlhgp-w_Bhm2VHOKOCyDwmv_6nyJn2vSBkYZS1pX1o-zoyw6Hkip84eVLhc7nu-N77QfHwa6KxdmxcZ9xduQzHd141NDFMFKS-cCCBUC4TcBWrabmuScmS0YlrfmS0sLbjmlKfdT8xqDwXGn_J0ICIeGf/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Movies Türk [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/S2pAsDlm8kFOhl45KW2aI6zoPO4JT_POHV9dSnkogoH9NTxVf-WDeGJZwNa-_-0oEjMomd8I1ZXNqMfH0ywJIVuh_z3iKxx5r-OXb7Xv8WONK3tlEk9I2T-JfO56ho0H-AhUEQbJxeAR1k0s5cFHjIryV9q-NuaPtszP5K70GUEFWNv08QjSbH-uKpNR7tCKvTiyp31kIYhxUIQ2L3CNxH5Eugeunn3GXglZPCcSWjytTWoNe7LpkcpNuzjm3gGi/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

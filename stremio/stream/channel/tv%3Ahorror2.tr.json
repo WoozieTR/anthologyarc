@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Horror 2 [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.156.74.190:8008/sunshine/n4uZSIBMOQ081hSCG0g2epGiXR6iCUpZCeKDEIOZyU_8WXxklzrFnXMzCntYBmKyuaG5dQI2El5jpxtVGM9c3Xdp9qnTnx1CI_IFzksO5d7Dh2ekMKAPcAtZkZ-Of8OrBfI3r9SdHBrQD57yc8WCPymQJY3ODyIPO68LaXUHiCoahDbRB-I9hxfP80_Dy2TnP8lHoQWP7UPCcewkV46QZkw4kIMSGgDYR-0jHekSB3xZseVWxik5TkQSY_qrqoVi/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

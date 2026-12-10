@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Sinema TV [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://185.244.37.56:8008/sunshine/bAaRDUzBLvZRoCtrYuHbHl7gKIfAh0VXqvyf7hLhoAwGWFdwf8haw5QPCB32oxMr12WbruYdI7oS_KYQgUeRllfax5gHg_Af_8AZa1D5qx9BfLtjBVEk3juT2I4NX8pUdYY6bfpgfDxr-nM4VU6twcD3q3q6tcxkT-JDrlGYydUAwZg2aI4_IwpIEfs8EAsqcGwlI7Nvp2uF2i8Q_x2DWzKD1_oiz0ecpmBJRxQZsMJtEJzCDpQ3g1Xjm7vwVj_6/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

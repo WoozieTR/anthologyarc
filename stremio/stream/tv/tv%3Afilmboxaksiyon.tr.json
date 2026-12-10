@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "FilmBox Aksiyon [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.156.74.190:8008/sunshine/G6I-ur0-YpA1Jy-A9Fc3kfL0EX4VwVNmBhB1yUou0vrFTl9a7WeogX5f3ABIglarjDSbjsSn3hpSQ6512shi4KPpZzvD_K2Rd-642At6a21yw-1eJE2Dxw09ur_ysPxW6VN-7OOixaXdcVOW4WrrEKn9sx-kzvtsr9dnmvlcgCumQFGQyDFJeucb_G0ceje6mw5rBRrDOFIF3SshgYdjLbmGD2T9AjNhTRkeSsj3d2-jcVKoTvO-HKGfOYUEFcPI/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Sinema Aile [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://185.244.37.56:8008/sunshine/gneKT2uTQPLvFQZeSApISedCp9Oidg7_tdIXonCK0CWo2DFZMSrD_v8Q8JTQxpMyEjDrtxmfJXRhqSehJwVsaJhnfz1pK23kdBCbLl7C4OoVimc6Pyr9aw5NnT66kBcrvfarX8xYYRFwa-sqRJIWwhXmPpbX0tqMbr8BPlKA8C1ruhWTOOROMnpgs7JZxeN2xdz2-r6vAZa2hVYPzwVUQ2MT_mhiWO0JHgXQOIqnYdSdRWq5b4gojNQO-SPdS48B/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

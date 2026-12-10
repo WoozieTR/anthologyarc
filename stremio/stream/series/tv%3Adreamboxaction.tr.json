@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Dream Box Action [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/cGTNpsOwD0T4GYKS8QubVEVZd07eV0JK6a3yRg1K7CEsLIHkIZrX1s9V_8fChXcd04LJSjCp-kibMkqtmK2xdwTTRDYpMhhDrW0DmtCzOpeqIHv7pjaIaDjS8xlEA8qHB-SbXtE_2BCP81Vi7xEB5EbS__li3a3vH83bMQ94H5Qd87AG7uV_zbFHtnNvZyIDvfbV5gq8cWQ6pgq9VJ3GcjFaYxqTwbT2R7VZ85tW4ueNuBZsbDvkL6xuwM_dF16S/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

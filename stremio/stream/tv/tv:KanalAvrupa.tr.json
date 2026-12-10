@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Kanal Avrupa [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.47:8008/sunshine/hvgT5yYdE375hl9szJvtU6Q2agEDNygWM0jT3A0TOn3BEjGbGtmUCTenyRF4sgjzTd7DcMrMurGypgHtIY3LFzRaZalU41EpW3Zj3EGh5an5h84H_O0m6Cw8BGYNmLOR9DBAdSWQJ-kj3qa7qMk9PIvc2wXlvZrNeVJnR0Nnnf4PPZvt2QIwC2kXxS5ee_1sovcyv1_4VcoOhyipxNrA77KeFeZio98vvRQB9UiLMyTog74YFquqIBujcztm14PP/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Sinema Yerli 1 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/ykKCest9QLiayugUfJVGXfHVNyQ_QfQERhF90DDoxeyyupSPDnQX7qecCo2Qli_w_jThvwMjraAkiqI7g6hANUOH4wWUOH7FX-8Y_vD26qn5aPyR9tGwV4XHDfKXO8f3l-fPhW1Nr3S5QzofJtdzTFUlDvMucTqeHf523wkDqjKJwgo3nx1AoF4cCMEdqDYsQe_KoncMyKmM4kE2G7Sh-skuXC7Z42mV1hV0Rhtz7z-Mfkw99ulalmG1GDmvUs1b/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Animation 1 [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.165:8008/sunshine/yNJ7WGHpaNe1GBxK8CcmU6EeeJTfNo6Ld7Zk22TqLeYgVAoIk3nJF9Ely2jHljaNBq5izv3SuLEM_uvkpT-ZjDntM5Bk99yvT7NpuXfZV_DCwt9vuW8-5TtgBzId5sw-WauONuGU91anh6oXyjVCzJYmtLz_PapKy60PuKzT2eGuMvG3aIcass2DdhzrzAvbOIK2DL3w_VxiNPQ3nL2Az1fByEx75imi6sE1gCFfoiccV-HzeoFAkdL_M7RlOLtK/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
