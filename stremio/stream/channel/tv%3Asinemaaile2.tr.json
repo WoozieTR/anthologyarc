@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Sinema Aile 2 [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://31.43.191.154:8008/sunshine/439QwHFhX8nQ9EVRuDxOPNBHMTyW6S38D6c6u9yEUY85-zWy93SZst7NA4tUuLe4iIIKa-67oJHtgPiaOFo2HIygyzZjB8n7RQjrqlLywQr1VI6VOWOqky6oYuqG-7wICxI1UM4sgvUkSgBGwUyKlD5hn7lZBPURyj2SvURmQ0qBjKLy3zW6UmoihfXVzbIvdo_KJga_XsDdeNxgVUgj3yMsNMecD5SrxrCwZyXk-TAP1k7h-o2qgfupeKTFQS2g/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Sinema Aile 2 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.202:8008/sunshine/Dg6gN3vfMxOoDbqM9mKHwMgecf2B2HFAzrlztfm0s5yR2b2mCQoSGX5tcNkMUKVzP_i3ZiAOq0ELbP2-GikOAm3WlvF14A53bWDJFN-RoHWjYgqcsc38AeidVczKNE03g4-lH-JibQnXxYW1GkI7ajA52XlrwNt5Y-O10e6VEtkF9isCiinhGwluX1_s9TtRCJ7FRRmDgpoYBUvcT0aInEI2nFjNsIOMUbR6d514XAY-zSQ7-_hQbWzXRiY-3TZp/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

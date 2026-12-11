@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Movie Smart Action [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/hemwzmVtWCV-y8S9HCb1psOAwbribE_Okl37UJtsMLPcBrHmRXHfJ4pAcjgjYiZ1dpRWMZ9v00JFn71g_EY9BtR0S1r7V8XjZqv3znYHiQcPdSEqZNJanQM5NCFKQISOjWRfvGhc5TfFyr7N1fd9ztiPe4OomibspQ-6eWUz4r4VZlukscIkMj65d2QEAYgzxYqiRm3mZpGmWSDEzPOObJPdX0XfZUxP3597Y4Ol89N6IWHLaP-qiGsfqkk4q_xi/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

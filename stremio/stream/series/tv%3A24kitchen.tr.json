@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "24 Kitchen [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/M7v95B9lwlyw--ljWrOV7mAo7Gg9ZQHQXBOgWFs6p8Egsr0NUTRjl0WLhTkBD4sF-KU7Bxg2eP-8hn_dyxBpFfbCo6urSXdJ3OhWIhF20ksrNrqrM-ZWw_RCTSn3072v2rBqE0iSSk2n1bTTMSsmk2BL_3zLhQOo6jQH7sqj_qJS-tFU9qNJggyX4iUqYj6eZvvmdypSXsqzB0GljDt4AquqZh97sAsJeVYsm668ZHhngzSrtJwipPjoMrzTprur/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "24 Kitchen [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/DEx_aQJoWVtt3WJIZOEQtEUoqHJ2LmID_50p8MbVW7C_fXSdo4OuWSueC-6pjbMjIdkjqO2vKKH47_crg4aa0k6sC-Q7zefBHS-VIe4KWhCBfRqeZXinevpt66JohY88nlwE1TOYDFI1HdiKLK8C7AdOosdBQY7RG86zMUCdauyCg7TySOIPxpH-F7vd4CtcCOapRNXOKR6KOhdMeLl8Wr7CzW84RbEKEuYzmcqD3UVHhyiykrnZP5xhoYKCkv3L/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

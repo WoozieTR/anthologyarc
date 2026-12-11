@@ -14,7 +14,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Tabii Spor HD [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.156.74.195:8008/sunshine/7aCwrnb9ysfSQCfEpv8Djk0r7Msgdin9pxtCcQ4Msf4Kutk1idvQ9IFy-9l9i97UU2gNsSqVFgrrPiaS9CbjdQJnt8WHOSkwWlo6Q7jJOaOT6DGpujjZtqvrvpg5wIeB-62glO-1318QfvFMVUwHD-W9xeix9ev6WpZvk-ixhpiwvz0OJc3KJIoVIRaSVSbQLS_sQxxvsnSMwI6TSYxKX_RcbtY7kM72Nkji_XD5cjsvkCUMVdnxDxAW4u914yEv/hls/index.m3u8",
+      "url": "http://31.43.191.68:8008/sunshine/d-zNHbsJWb62Cm3GiBg4qCnsDQunq1xvvCUTycQX6AHtB6hFBxvMRNpOOLvx0Sfc-1V-_wEduj4bLK-rZ85rGOzwylqfQZOHo-LFS2U-4LD6aF74CE_FSydc7KvkrKZkp85LphIFXarZbQcW4Lfz3oZRiUQ4q0dqFq-s4TjcRFM1wGYwdEbpIPub7czVs3PVGb0Ujf508n6dmWPMO-FlxoVeamv3HoVB0SFHn25rAOV_jJA_cSkmfboR8UhXvOuB/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Tabii Spor HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dDMBIwzYUEDE6UOfflUsVGADeZYnsQfz4US4hyExjTndLiZ8N0OxeoiKQbL6btjUJ8saGIWehI8uwaRTPEkTmNc_AZTvq26m3JDhiecxrs7uUlO2TthKflSPmNgjcjFDw6X-dWBGNKL_Z0MOsrW34_BnaLKEOhklyg3K_Rwfwy0efzVlUF10fsmD_LYPQc5QxEEYclNWdOzKr2rQUXnDHvaNQnJyMZBT_xRrxViGbxn598SPVPh24ejikR2KnySN/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

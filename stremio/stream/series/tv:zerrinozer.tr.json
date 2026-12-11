@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Zerrin Özer [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.165:8008/sunshine/q42nlvXaHTonCqpxa05gwlD7pdhro-nPRImSxCPytMt0u5iW46230K53sWKI5ya_bjuK6900MRuhOxVmpoOtQiHtt1G1fjx-I9ni7tx4-0B6Bat-RycyqcgyXj7SrCijIjG3uY6K44mrC1KLLeXqUKqbWZgP5QkrDWmNX0TghdAmaNKTDMu_RCATA4wZbS6Tp8Hm_x0KQyQHC-bd3CU87LiBx9uyOxcSzy91zqu6vscuIMeKG29Sly6cDRvR4lo5/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

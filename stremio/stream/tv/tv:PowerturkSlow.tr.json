@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Powertürk Slow HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.156.74.190:8008/sunshine/1Jrzh5cHlOqnbyQu33blTaZ5DdYPRDGbp7ZEeCWb032O0qHXaVgl_leBziWmXuWWYYUHeVxke-2HErAmxBk9P0P43yM_IkCMMj9OgWxitd_Wptd3USm-L5KOk6M4F_XMNAWQVD0pJrpEtdBQvxDcLaiQRB__DKJLJqzx5ufhWOg5CTyyjCc0GnzomqmukynQHZNuCimwO1paZh-T91caBDI35f0U3Fcj8RHCRBB42H02GcgfeOnxaHtDYurfQrgu/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

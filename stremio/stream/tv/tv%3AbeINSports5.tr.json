@@ -25,28 +25,6 @@
       }
     },
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "BeIN Sports 5 HD [Kool.ws · Sunucu 1 · 1080p FHD]",
-      "url": "http://185.244.37.56:8008/sunshine/RQXMddrRECZr6UlI_jDyaKxGd7cIpAOmuLdEbBkeZFup72NE_c-NbuO0AXIjZ7dzlLXjnGQiq9OHFzmXvMSmsL80O52POtmMUJ_MOzLzgtYJe2oYU08gXdyQZEvK3u4odoNc-q5d9nFVhE9rNNFYzwPDTaUMxMV6AyMoXwYWRc3m95josZnjyhrDqAW_dTRvvrk5DRSwqX_rLQZhxuINC1CXJNsyiGNZbyBn4ILH_Ixv4SgyywRXKntDhHvKYSF2/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "BeIN Sports 5 HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.156.74.190:8008/sunshine/Zf1RE58QM507khKSU2cf77Qq45g74d3erqLWNaoLgOrbAtKwHuRyGKbLsfc9T_lgr3p5miViC6RmZ1FNxspz0oKOCIzUVOR95GTfqw4dmStPfzgtkpkovIb-DEgT6I0sJxM6wh_UkVBtWj7oADz0BWJrMemlPxhRWptTbyo9e-v5Izo4ExV4XQ0D7I5zG-0Q8LgJq103AhfmtO-dkOWLAtGAvUDr9Hmtrby41Uz-HGmGFAHhEJnIsk4DIkQZupdx/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "BeIN Sports 5 HD [Canlı]",
       "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebs5.m3u8",

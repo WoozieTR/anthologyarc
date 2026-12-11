@@ -1,9 +1,20 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "beIN Gurme [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.47:8008/sunshine/buTJddT84IzifVZ0j-xNutrl_tqNRtQTtNc6UUtTcVolh4dOCT2-sUg1HAuJcib_1PS25BdgHRkg4E4pHOKKs3CcdLlQGGpejZd8-qWvXdOnGptAS4zyqcov_lHM1s4mzKNJNhl3mHLqDf8t-matBBCj7DA_UaMX-PawToNrmhWk_W77kocc6Tkgn74TPfLRVeUeq6KTeEJq2Mv0ZIMCNeUQsUg698J6KCzAwrESdzA3uS_HUatOESasidWetCCA/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S6 ⌟",
       "title": "beIN Gurme [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/NohCtctVvpac39P8ZbRnGhtOO6ibz5rWose2-soD_HoRXqjKKSdRD7DxfnwTEx_VbPJ5IlByXFPJ2yrl0w2PAsPTJqyt3d9U8vo_tOXKsHFzkpcvjrXSllxcgOJDjNZlltZ56xlSRDGFxemssGpZtDvpEBOUcCbW47CvyVNnGYmxgdGe--jRl8-NH25bDDBS79nEm0eQoJqMUkEBJGRPu-IN-x4EPJLXA1lUV2kER7eq_ixoCSZzKGp3bKpa4S58/hls/index.m3u8",
+      "url": "http://185.156.74.190:8008/sunshine/ZMCUfq4waWcNNGF9VPt97TJQWJnQF7E4WtrXrU_D50Azbtnnolsdj0W8UXjzhNd_xZu0jnlMFWIJZ_fwFDfBxqft51KP4PkanmaggU7NCms854xoRO9BAVPWfNc_y-miqiapj2lB0qBpvUO1VP-dFemvfFlTkMvHlDsrgF5SiyLOXBhpRtqSmsXDY-xaAVAUBZUxRiGkx9VhiIS35yFqeoQ17hXlE5cT5_2Y4CvrUFJrkeUtIAjSWDZY0vd8g32y/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

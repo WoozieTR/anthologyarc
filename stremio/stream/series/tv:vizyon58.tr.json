@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Vizyon 58 (Sivas) [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/czzyS_H2LmJdY36ihjq8ktzMLBlBr70b9SLCtHrQlVwhZKJ-GvQ7QEDlkeiANKSfeT99h1MsPEODWVURTjZ2NKjqVnX0TpPxBiVqzEG_eyzZiCe-_hTcxSrs5C_HMxXqZlHuSxZ2puXQpqynJ9H9cts_KjiNw5BQ3EOzrEsL6YZBPb4_e_Xfu08YxIE1aRHQeuYxpwe_9gl3iUCl6vxrCWiNDxol-xLKlcKNhhJFw45cddrL8Ar3EyDjF5uOcerX/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
