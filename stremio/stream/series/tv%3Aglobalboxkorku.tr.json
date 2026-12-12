@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Global Box Korku [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/QYlCCNQj3pTJkBNFbIEtod3EwMIQLzEhvYw8UhlCYQnqUqCkOneOqmf81hZJ_LWGG-mGGHbYFwvk6wKIpfVw12uAKvGMXimNdsb5e1eqImDTVcxOjE-vAxZw_5MZJPzuZRu2smCuZLDwkUps-xA2eToO0d2U47uo9qddnmDjSVkL7TCbRD6f_jVUH9ZTQqsR6kaFF-Fq6fvwQhxvRLUZZ9-ZQ5pWrF0OQvdcWgB9cJdJEjHxnBTt08ZtzJKDa4Hn/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

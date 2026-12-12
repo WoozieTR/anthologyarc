@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Edessa TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/b4LWSWhw4DUzLTl607YOryA16bcjLWoPS5WmzikweXK5H2rh9tyoItvRbja-emHPvdG9SVprOGKNHqadMAqwvo7N4q0MgOANvwthhGfe05J8sel5sKqhrbuEuHoHiHXIAHkr2eHuj-36hz_L56no7wbuG2VU0HE4z7_icS1FtQA7kSsNUxzfTU9MN8HeknY71WK29Elg6zk3sT9EeArNtZkcI1K_pVP_vgsxlaL6_EKJNanpT1kYb6VXxBvyjv1l/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

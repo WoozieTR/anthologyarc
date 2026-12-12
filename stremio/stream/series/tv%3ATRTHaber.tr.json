@@ -15,7 +15,29 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TRT Haber HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/9oaSQQjyTiT1Luv3ZRCXv1Qlbz30a8deCTOySZAcE3g6Xu-gLNsGwoO5-Wq0pv3-mtGJmE5KYk9tczSzjHkvPI7nSxrybbocRwXISiWi0gLV5x-gKOZdwpYGc3Pt_wWqvwP1y3IJ5BVsSIsjAJZIrbWoWY6tWuuBqUDihgHF4S9GjMFmo-kAuKjQ51JppNt1msYHHHWcDSFcXR4c2ePhnVPFmQEg_fIgTjX7hXif3e3R7V8i2khvO5RS6q9Re5r2/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/LpPZ3h_Xr0LfPqjcuCJP80l4DSOnBFQm8ECiT8O2QmBZ0g1bZ3a-HtqGXs15zQffW64rAlCIV_ljIXRzoGjel3y62LuGIS0UAw9yMPPOKetSiST_vJFxQcHFeWN8rPlym8VFJRZFSAtBL0TodYOgndV_rgiJLFyCzD65hZD7b26EX06NCeNiMJhlz-XiRhV2VZ4tmbXlwzGxeUy_Bv1F8WXXf_E-V6usO2wNZudvS2m8u52zOL9dEuGay5puJ9y3/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "TRT Haber HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_VUDp6HixYqDxt7dCpyObvpY5VbPFGh_rlEOJl5vtN55Lm4FVBqqlFEmVRasRC0lZcFAUeTCArtg_ukZcwTNj1GVgGXViD7YTdhzLl3Hy0jUYzHeHQvpMQcBIRlrbvHk_NOM8AzqXOT2179Jebs8Mv0lwc_KKfhrmLtk402Z1hE5AkUBbaFusFH-pf5R14MJJGAUWLPobQWSR5Cq4d9RDLgUaLfmvQyqSY1eEXk3tZ8gEeSEDFYwVz9ns1y9P08N/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TRT Haber HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/R6FxHpelROmXJMoFkY-2p9r7UcjmwEcJSZGk9HMEia0ZTqpbzbw4-KOwuqN0rjP0z0p4Hvy1IEBkv0B45M6-5Xn0JSZQf0b8m6h34-YQZ5_OFCGZ_GiIVg6EDeJPiqUpF75XIgFPUAdZcZg4VQ6fQLsyD5ps4-CPjI_Ke3HSc8qlXB8LppT48oiZyDvc3u0Gj-Ddt8XitYuXZcUukT6kECbhDt08URFEJXaDcBkOxsnrR7aWGO_-qkQ4CD-biUx4/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

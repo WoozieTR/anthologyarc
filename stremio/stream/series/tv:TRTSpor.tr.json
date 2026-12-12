@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TRT Spor HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.165:8008/sunshine/VZZx2Dzt3l5B2gD7S4wXIABC7o9WBwfl-m0RZ14ce5ScCSPrVVnc56IRTIOEvPHXFZcuhOmuL6c4rSD7OhDBK3cX7fXl0GxsHe0dfBMXssPPHwDNy2ZP0lQU4cVlahetYMkiIa70jBxS7_JAA1A0W-K8kzvO_yaGN7o7a78NhsGwDsczkDANSa5TXmP7fmBLbr8m3X2gAcXin49TvtF2ujmerqNFcLBkDpucvtQOj-5XcUNiE2f3Y4w4FlpIxbY2/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/LQ80Yg5ApS2D1KFIaC70Pbl2WT2hRw8EKW9chTLNsKvs2UozPIIrGyHfU1PBq1YKB24j_FvGozwUwJYkmf1x9z1tmmboE16ytTOmGUjYg69vD7QcvBa2LVjRhwm5z9k-7zaV7KwtCVWy53TK0xRBsDOEldUEV5Y7q485GMrmCa2claz3v-Uib7NHcBpm-JbN4X4uXP2LozBcfpYdGZgZRV69gv3x2IvAVxe2qijuRGKhQmXLIlVwqti586-BLlJt/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -19,6 +19,17 @@
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
         "Origin": "https://taraftarium24-246.top/"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TRT Spor HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/hbqzYxPkM83rEJFn6gk1eNauikhawx6WevW6Gf3nc0PUQikx9waxACzh_H2I4X_Vdz991PssImKzkokqiti5z__rQVZFei4JxNNCVRRhCm8CmthfJWvOMk35QiiLmHCJytJ9KiaRvGRnCsJGJ7En5bBkpAQFcY3EMcDfnsRxP01X7q-Q9DnAB9A0Hmt_temcL44f7kR7baGjOHNZqcCMYizTCaFF1xsqzemiQW739eLyJvmz4ATU9jGw3ROe5uEJ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

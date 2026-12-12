@@ -1,17 +1,6 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "BeIN Sports 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/EjQlhErqYB8M_W129u8YnoAt6vF3hDd8jYCgwQaNC8VG4lipNxuQMeax8A3GgGQbf2zxkViRzWunQj7ADlbf06cunce7SY-dCsv3_9qZaxM9-eGsdhbYIOS5afI5j9qj2Bn62bW0qTZzUFBjom6Sdwpy09s0E1zIstbNFTHoQasmXbcy9DSUJaOV_gbo-NWL6K9WNgo31K5nK-GyNGaVj4TPdIl_ZGSrhL1Ux-vU2pZTMaggYQ2EUVPid_QV41nd/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ MahsunSports ⌟",
       "title": "BeIN Sports 1 HD [1080p HD]",
       "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivebs1.m3u8",
@@ -30,28 +19,6 @@
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
         "Origin": "https://taraftarium24-246.top/"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "BeIN Sports 1 HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/Xzse1sbB1z95ysKtP22si7lvCPYsQr-nib-VtArvporztSpCzLlPoZREQ-batLvZCpQBEkwcwwnT32e2xlGH7wKFolLSOC1DpkyI2FouB321ZrDNwage-_omrPNuuqb2oB0PGhZjFyOlID4jCrnLS-oARxcRvX58FyEZ_fj8EhfVMXvMvVnC0y9ohirgVpdmCjNW8iRCYfCopvkQhtti1-zWZe2_1X2gwYBuKVDoVkaNcllV1e0fyy3prtutT6Us/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "BeIN Sports 1 HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-q7OEKVXSsnizp96yRQtOeZiuCnbU_vuolWxp09CJxWCpdZeOAmWybrdD_Jb1ZoJ_jUvRE3gGaJSjpYsiU9MNBV1cRHCrUZfty4x8C-125q35yCgf5jHHPmNznaWhkICS5VD6cLIFhXaPPqEjVejPe_0rbecYEqlMMbWIj89m9ke26VfcwAhfm0lO_zWthCE-dDklHMFmI3sn04y235_gc0y4DL_CgvkIm2DW4-m06Reve1bdBlnK-fHN3vgT97w/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

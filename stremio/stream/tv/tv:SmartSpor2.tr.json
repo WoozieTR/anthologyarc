@@ -12,9 +12,20 @@
       }
     },
     {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Smart Spor 2 HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.202:8008/sunshine/XFAtXdy0KxVkaJIF5h-PdRffdns0aB-EO3voNdLpijetJoyTCdjLr573XXWr2hRI8b3a_2HygJ9G9O2gTFUNaxh1AmqUMrhUE1gvUKeMRdvc2TcxTOYaeftJ7Zur7ir3-kiHoEkQITW09iy8zszHlMgPJGjhH2hFHIZTKIMNx4SsVky_pVRtif970riJ_Mv1bESi4NcwJ9FnJEaFwVVQCJbUHUlzyBRejMJ-JotGEKZ8pKbwL3l1GiNgzjSXNttt/hls/index.m3u8",
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Smart Spor 2 HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/T1ai5BpR6VbnZW33pgUPZSul8WnCAWKL2iqarat7ydobDsRYbE9rXtVRmE4fRCGEo67Mq3YENFbzS_D2tnp65a0Lh9ue3sB8ZNYBuLkzugNKr2Ir8kfCn4IISXIZSYa4JpW0NLMh-VLWnyMODg6uTU3RpuhEe82RZC8CY2mrGlRIiuAkVjTrYFLmE-DGmIPubyunXkBVYahOkxDSmn0-yN6fu5FOI72wxm9WysK8CZ8T4HQebXuOD-vtHTjxrWGu/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Smart Spor 2 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/_4_Q6kQQ3OafyIDKBZ0a7mCPKtR_k64FxSx9Jd90EDxMUhC91UfTTb0yapLgte0O9_9uOU8n41eK2cCNlcOyR5h9WgDCml3K4CoDOXaZoo1MSLSAwemBRYozU3rwPsx029YtlwTNXjt3JhH7BXSYNR9obshYHtx8rXP7dqMA66xXaw1Q3PV93lkBgym2hVu7Ko1PIqRiX_3WZZUsmz1Q5IQeRvFSx5gMkVlFfPLS4CRYiFHXj6f5Pdgsta4xSIgW/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Smart Çocuk [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/fE-3lFiJ2zO0SQlglXN8Pe4IaIj34VOJN2yBytEML8EM0CAZJnVwFe7ljdjDeVnBMIQ6h768S5OgWZz6wJb_GSEq8ltqo11xFBb6VdbgatCJ1gsi6MSMiPncRFWnizqpnJoFQEmC_0xN8AavznmkrcdlGtZvYSZm_Ve8W8tFHicLu8J_mXqb8ro7AeIbJFij1Y0m1pflOwP9bvvrUQIPkLlrW4rXHCTUl2yXJ_eUIl6hI-0X2BqNnqJ8xTglDbDf/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

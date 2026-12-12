@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Movies Premiere [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/llsPx26Zrjpxjc0pb914n6-_qLdyFS9CuHEnY78_J3Kb2VobZyY-6ScNs7gfIMl57FTJUke7-zzZgHDT8felx4hB-YVbWoYRVC-vMTVmPU6tIwvmWYBNz5wHQB2uWhWGvF9-qV1cLGa0bWHvy6zBbRwzgyu1GYoariD2oKRad4BeKzc7vnEsf2a2UBtKBIgwNJtf75lY6DJMIdKlAoqc4AE4WTihX01jJwSnn8r0AoVj8HCNlqg6BM9VgZSnklFK/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

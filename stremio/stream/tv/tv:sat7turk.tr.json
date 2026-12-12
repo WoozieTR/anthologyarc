@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Sat7 Türk [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/k_14-CurPQzgsnCWV-XCb0_bjGjRKLbimtotRPpoK241_C7UNn1bSywR5S09li_1TY9a6OPUJ2K9Nihq3QkXADjRPa7_emxN0SPILzLnneXS2XpGI-A0zgDVNx-eF4fxtSRgZcIk-dhqOu4bezWldX0_V2duXmsE3hhPYZZBp-5x0ImLPj1cgg-n4dIXExSQdCddtMxziyQ-I9unFu1PzFeZSOKSHVIeRIzWPj2HUSMEe4Kro-SDaGPt-6CYyWmR/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Sat7 Türk [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.156.74.195:8008/sunshine/ChSH4bbbwfbsBN3GDLB9aS8tQn5vxG5aufqS3r6iVkLTsGwi-Q_iId2ZOepwPbLElR5Amhs7mhcpiSVtIKHJO-tfdLeQ4Wfm0gHgYf06OrxjcmDC-sGYEAnvrIHTAwzsi3JMy-LChMbio5fx5iG5y4g5HUqXnd8GLC7YM1K7auTuLglWpn6cylUt_5wJkFjkcN8eBrtrddEysZR_y3xZTTG0adEKNIFVCEJEkKbn3ZxogR1KF68rI-aVIartikM1/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

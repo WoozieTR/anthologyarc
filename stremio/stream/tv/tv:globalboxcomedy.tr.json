@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Global Box Comedy [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.156.74.190:8008/sunshine/itwXlLz672PQDYn0N0erGNxw9Rofs0lLRiqzuaLFofRa4o-jKS2bWXIrXs9FkJeSDgS-qtJHAY539SOhK5T9YDHKW0RBNCW-Zc3gcS0enxJRePCp-sqEKgqz-QeASAi5Se3VI7lxjO5t_UMs3m7kwUy0YR9nnkdegEC9urtjRJSe9DqTB3kxqFUR0HKZm8AAxUEUjMr8Pzxy8_EaDH4y_uPOHyd2_2a8ewILm4dPIAI338KPwEDfe8A1VL3xe-Zr/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

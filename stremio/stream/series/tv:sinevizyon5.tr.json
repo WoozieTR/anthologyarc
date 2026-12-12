@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Sinevizyon 5 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/v2RRc7Ypd1IAGT2ba4EDID7zEVekPoiCskvuiERGuWoZEpeU-KSkWsJsnExv3CzrTEfatnIiJq9WuGl6YbEIAA8UXpszc74omQteBk5AEblDo0UCw0Scukb-kfl7b0PsTpKnxtinfYckYYfOcrGe1W_cuIOoB2Swski4eVDmhvvtTq-DVk-td83i6uyinJJnwW-SJxpBkRcCNiVT6FAXcm46SEgFX0qLvsOVsScvC0jWcuOl3rdr82VV71BItJsZ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -2,19 +2,8 @@
   "streams": [
     {
       "name": "⌜ Kool S1 ⌟",
-      "title": "Meltem TV [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/cVJ5FUwR83m0QNkl6gjTTJMWhywbG3xiio07o9Wn0TX9U3iUIToouD3o9fdrruqB4Oi3rP4gyKsOIjRwxNBwu9PTytAnzlVLCkNs5uSijPlbvTIZHDbpTQSyCN2vyKXxmRY1f1iHeuXTtrhttjgc2RwnTHl2B_F7QDhar8bSQMsqsqHY9-Yh3jwhIbFMwnczrmbb4rsrc6FNOyRKdw-Pubv5wLCo5VEcoV1xkltEf-IZ0z1yXK_DMnK9jU8bxkJY/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Meltem TV [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Ye8IJdVPieKlj13EX-eRWMlpXmKO-w-nvDT4kcqPHihab16Q38VVkGBXDs8enai2A7S1uXJvyaBSqNC_4HP6Kca5hiwFjSdpiKytfDe_ihdpZd59LccxhOBfPy5aIPjbWWuN6pfGykLxEfnCDosIUYq1QSLxynWSYH3B__HpYzLV64hmDu4dFOs5klU4Jog8LRdRXgHIfPSFaMYnpHP5gp5mjPKFIO02mLZx-1RmlbvHkYUjjVVMVoG2tJMCeLTj/hls/index.m3u8",
+      "title": "Meltem TV [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://185.244.37.56:8008/sunshine/Ip1NKxYUpqlTkg3_fGzD-TYNZuLbYWd8S38_ukeHiCQYEj_1-nBULjK2XDo3GiLpHXc_Zl9WEhsfU2u0PbCArxiEmarl3Kp7tEzE_X4MaIg1upeCs-cTwOFpzA5GfI1iAu35tiLinAokVZg5wk2WEt-7a3dQKcsXpomdk7JmF5bspq1cKa3d045BVIZstv2hfb5XUj2Ua0tUp6x-vf3Sn7SjSsD6uIWDQlbraQA9EWebrJxi2zjXSyZdMax47Hpj/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

@@ -2,19 +2,8 @@
   "streams": [
     {
       "name": "⌜ Kool S1 ⌟",
-      "title": "Sözcü TV [Kool.ws · Sunucu 1 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Q9ksbZCvAzHZVhFMHfua9cefsdJ2wU_BAi1H_8H5tMbwPnSNekApvFol16MTJTIQx016PzSRr7i96Fa_WCYUQQnFXd8az1snyccFhfas9ZsU3-6Q81Ucc4--KqwN9r4zFokZYNKpiAjAF2R_zOE7COLWCo9e6dtHeUGYVCnZHt9i7Uj7hWLKJ3s5QoggfETMYWpuL3Zr7HvuFjJzwOEb2Nn3iCzMd8g8FpIWKtDfCLKl-Oy0xKjcwi0wBMNWSj_W/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Sözcü TV [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://138.226.249.33:8008/sunshine/4xIei8L0ld6Pj_WtNuRjIRVmOqeeyPaL8_lX4hLGkLViJk2U8t4dRNPUySqIThdTrBSV4xPKdGy1fIbNLpxn1Hn9SeXpneT8jC1x0hoJEFujFQrE-bMP5EXt_R6HKTy_Bpp1h2aeKo4bnZYZO767ElsnsDfTzE3PpRcYxWayysHwWUNh3z5fFOmXi__Xo9Pb7SaZ-DgeakMqR9OLfa_mYUE27mi7IveXoUOQYcyg96dD7XGREqUNTtjUB_UM-CzD/hls/index.m3u8",
+      "title": "Sözcü TV [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://31.43.191.202:8008/sunshine/Ita0J_31wG6N698V193kWVTgcDNX_X6MCudp_8OOa5t8lTNApR7JaleSO94OfOfHaJXTEWgOHB81R2V4Hxw3a3Fjj3ZuyCM_N6JC4_ngw7gtG_5r4lbPvV9nV7XgkoZexW3Id9PpKxHzWKWMnapDwsfUVNVA7e4mFlKO-3uNnObV9TFbDbNG6f4jl-X4mO0_DaggfrPm0oHjtd9xJx6FKp5Zc0WWz-JHUJjlGXsfKN_syW4NCJXgsO4lWZKRzeIF/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

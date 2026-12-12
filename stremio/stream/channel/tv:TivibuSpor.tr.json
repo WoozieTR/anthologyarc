@@ -12,6 +12,28 @@
       }
     },
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Tivibu Spor HD [Kool.ws · Sunucu 1 · 1080p FHD]",
+      "url": "http://109.205.187.150:8008/sunshine/70qOFrDADw7e-woQrzAoos3ygJPJ0sTp3REF4jZW7yza0J1UVOesPIO9hlYxIvgHsYqn3CvzhR6oGjr0DMYUliwL0okP52sBcdN7ty-IzwOakwZZhi6rKUnDJu3A1aFj-2-F1CujRFXJoHz5jaQ87nvRU9MhIC4NqrznFjyyTimVaTPaSiwdahL69koYMFeFsb6Hi9dlblYldI7rxr1Vq8VNZK_z__oVlCTh4x61PhVfcSZpsDcx8gkSTSKfcywg/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Tivibu Spor HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/S7q8OXLOFFXmo2UpUYaeSQzEfmDq5YZoWrSM5ghtaxHoh5oGuQ9fud-GJuvTv5ATasmzOGAQc0XR5LAElxC1S62Wn11jttEOTdHjM1qLoRekreVnGqFbFI6yRMbEpm-4UkzRua7LdeusejbmASAJjNYhnNQdbgUQA7ABSfjoz6deR6ShWU98gWbyu12Jmaui44DDpyUjmD-AWE8J9L4ufrR-Rm-xW9H2RZPcTdCCR9MaHKwKjEgc4Y0bmJj_UUK2/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "Tivibu Spor HD [Canlı]",
       "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets.m3u8",

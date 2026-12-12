@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Proturk Kemal Sunal [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/GOwVyflSRxVD0_7q0TNhPI0uXnVRAHjQ8zRbQfyiK2e7U654kW0v1cIBVB9VTboHAGUOwj5IJsxk5lGJErN0EVytHDsGluXSYWrIBnxw4IKcjQJSOHSrhO-Y1ZGd4I9FHz3MdqAlrsAwvfhM_aDhAMwpmuyKdGrcuoT6qwlLPZ0cHziDejpN_Us9pgbH0zyxq2afFXn-RLHHI7u08xTfG1_a4sknYQqpHaiPIq0BJtLxo5uuL3J4MPf9cXd9liUn/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Semerkand TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/XMPS7WDLmugykFdrDiefC-55lJIwLlOV_cJOYKn0ujAvgsJNXNg_ZY14LvYjYU4RRLYusjASPaHsYLvljZ5HJufrkbQl3pK8xTJu424mbvXG2yhDrou1FRkoF_xqf81r4zP4bNkOaI_F0aBGPp1K10qVLlKtkN4t_8O2pMoKbDWoYLDuzcPLFFuMRGWT73WrSpII1X8VWnWKvocU061uNm3ShrH4apMFXPcj0sFkZvoy9xa_QO7S9J3mH25jdrez/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Semerkand TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/WE92DDneAdu1VpSqi0cOWT815CkCe-UeNIZFtfCY_e7PiYZDyF7KPICOnQfQ9Zyu3dTyPeiWqRFPYVS8kf29B6ZPNcHJhx41MCe0PmptSUOkU6jZCE73630sYV6hNgqIOWwxzSAnmyex81Gjl1cMGajWoCW4qBepoSx9kywmxZ5VVQO85DsVAzxWg_j6FZebTFczyPXYdyc3rE55xIMqzOGYRdnw5MpepIRCFAqFJPEhwTHDBd9L3He9GaFisv-4/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

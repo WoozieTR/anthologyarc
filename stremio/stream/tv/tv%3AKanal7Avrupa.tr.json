@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Kanal 7 Avrupa [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.156.74.195:8008/sunshine/uWfszJ0UPxda4lQz24Wr8q-_byEV1uuXLmVSztwsXn4SZc3Xbj8WKQkkgAHRydT4fMdKAUxmbEIdG9zPsCuZH6QYyCGFIFo-iXOAqcX3Rm5jW2A5mUs9LyHkJy5JVRIu47k9wlQ2kEDchqQ6JHPx_c7w4rGuRhC-ZgXpZ0OkHEI0o5FimI34zjwfW5d5v54MZI1mCZZhJTSvFiNixBJ3C_aYME_Zyj2sBf5SNFNeIOE_XxS3A7hxMZpXpbNaN7rQ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

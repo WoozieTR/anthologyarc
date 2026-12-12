@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "BeIN Sports 2 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/BGliP0WfcOyQ9VVZzx5ugMWwxHRXKmsES6fUj9yjkjccm8QSrJ8VVNU6w7Rh8WVA0I1uNcEYhSusyaRhzWbro9Xi96Zj37MGqYTUYa30M461GCiL9P_2AmRdj-IuWKM6RSCaVsjWkV94Ftf4XC0ltPiEm8QX90YM7cSO_eM30fHcVnX_lr9V1hQDcwz2FCwHzmKWnqxszK1diBu_RnE8WDdIfO65CKwE9puhW-h7kp4AnpJNnL3DlqqPDD0rLbZ6/hls/index.m3u8",
+      "url": "http://185.156.74.195:8008/sunshine/LYirf7490D5cQcj4xlPs8nR7ZFi31wq1ZtV-nqXfRCGlGreVWT1dQpwEgEog0f8Os2fOoUMM1BN8EEQXJeChq9Sz3M_U3ZU85E3NFsn1Ki9KzQR8BaCWAJcYoh3l6yWQdvD-H8A7wxfTJEmfK-WfoSqjqgVLTM_pQSWKqNwo0rbRP1nN9Vo0Y5szrakXwWU0rGx3OHADKhGAgU5nc8jO7zikAM1ROt9_nYGJ1Znvuxy5jvwjPglkk1E7zOWZMrcT/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -30,6 +30,17 @@
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
         "Origin": "https://taraftarium24-246.top/"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "BeIN Sports 2 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/zwwFDrXgFUTccFkma6Fzia4Y_S5LX6lsVzBLkK9NWGYryJ88fJIE1jLxME72Jgp7A2M7kPpbhF_ZZy2ZGJthwFveRomh0cKg2DjoQBk_5aZ2FlV8Y-G8_AjZFkLlN_OSHPsqyp6GFQxjtE4pvNHtNQ3uaLbUXo3OI9FRSEsjQK7GYsYpWPZStECqPmrH3MHhparyMT62EzUT3fwVtUhtiGRuCBBfFJikKL0_2FTc-B7R5LrnndDDUZV04-tnBdD1/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

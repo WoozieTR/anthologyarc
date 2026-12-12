@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Smart Spor 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.156.74.190:8008/sunshine/-Cbr6QLaEJ9OeDylYWJTgxu5H2XNc6xFcTOXn6I4RGeS4TIRzRGs2S-bM4Im9nLs-IX4bD1XHmLxxxXG_f7vC7EilbuVL0AZqofI6zdq-nigD2daoDpbRTcMbP-A7tXV6Q2-0b5wyg5B5Ja7qSsu3NvTn7-kNnXLopuom_y-m-uwTmNxPM-aL47K1-Vuvy5OoUmnynnyksPhfkQ7STKYUS9rcwFAJNQ1dNlToruL6ynKkZOxM_0LF85OHNLwAS5T/hls/index.m3u8",
+      "url": "http://185.156.74.190:8008/sunshine/nvnMdxwsOxpt34XM29rx9jv89qGSRQpSD3sdLkAZRn7LG0NIcP7Xzgcxokx-tGUJb4lYDdi3DgwgcwZhGH-UkTAK5-SQPOFAst3kHfNNzDb6vwEnkEU9eZ_uWxgZPg7R-dNP77a1qaZHCMBF8uNvk7hbY8XIvWmcEGorm69sMYCgjsUizRAx4LWqE1hLEjok-86G3eN_GHqCp5iQkykWFCWCnhzI-7KdbmwctY6GFT8_Areu60J9Y6f2pTQlNC54/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -17,6 +17,17 @@
       "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivesm1.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Smart Spor 1 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/3_bJR7SCqkh0P65vOB9EetUGej3m5IUz8hSy6ZmyRlbmJn3rzAosbG0TkD-hVxDr75c9QXo2TvvFN0sBFN-A-D7kECg-q6uJmeBHSKNHfNaFRx3yyJftwmwn4GydrBjdxkaXZPpAv5pZ_yYshbfZVxaqBvAT5FtMkeu2CX64edU-tkkJ8_vG-6pL7V4fkd8t0-XKVwKyaaVyqiDI2vUl_ApNJ2kf2gaCjKaf9aWXvbke3R87kTnOFiLie2SyjLJx/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

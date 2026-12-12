@@ -27,7 +27,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "BeIN Sports Max 1 HD [Kool.ws · Sunucu 1 · 1080p FHD]",
-      "url": "http://185.244.37.56:8008/sunshine/e2vgElz2w-R7Ygwn8oPMgKimleZ0kbGfWboG2DLSgFmS_gTmcIQZFs-h7BH40ylnfi04txncMybarhOsCK7G0G3kgQv4dMvkOq8Wrsnn4H7nRDChbAepulyCgNebNfw3BFO6oRaGMyhbTrJ5YRRURPVzDc57MqMntUYLwfkyq-en62KjFQc1DxV9ue_G9bJniM0AWt2Wd0oehP-83nc6HNDgHbOcvfPh0F1NgGHmnIqhbCK8MDuh7XfjPoDcdFDp/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/57LbL-VBBzdBLiePRIa0IqyAdffjNK-M0AdLkW5iGUqr2XqRB8iC0CoAwxz4WJUjH1yqCyrJEHB28WDCefkafrOLBKGOcXAuLTnmjFNqiL-lC65w1M-Lgs2DQ0lqu4x5x2DLGAnt3v9Wq3NmLPgtLbZLO5GOhKXdHysEB_GspcMfb-y4sTEo7Y_rEuNApYc6_F6vnIXbJ-MlBwJxqyo9cc4oypjBrqHNkb0WVsO-sTB9GtZnb5KgNwGVLGcxZVtf/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "BeIN Sports Max 1 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/Xr1vGXt9Ymzze9Z9M-vFmb0EwmjGqrt3hFaRM4QfTzKzbuLpyfBz5J8tVjJVH5me33YNniuO4BrYEd4ZSHuK9FmaSEIi2cKTOgXgBTp-vewFIJ1XmNUEgwJLQrRyip_grJRb8u6lvCNfSbRnBYEXC8qLlB3cOH4Pm5ZX3B-aAuoH3NNZMvR1lrhE89t3TZ4KM6H6XLuVqtWZiySvqaa5FRC1Xt7nnzlxBHtRKt-Z6YldggshZK0fo1B390r12o7g/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

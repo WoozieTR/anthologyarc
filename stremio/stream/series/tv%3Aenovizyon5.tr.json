@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Eno Vizyon 5 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/2flBBrGalo-H7HxBclURSoU0SBryifo758vTatgw264A8GHsjHTXIUEKKIl-J4EpoZO7FQAZ-WNeDwS2-xR1xhate36zgzgIA4fkOHIpQmp4UvfXU-I3-5CVpMluHYrmVYCG_XHQ3MOh-ocEH8x-tHqm1WOAZySSYmP6o-ivANcC5HmOuCwCJVUqi-lpBlwoTHknv2Y5prG7UNXK_b38Sn6pgFSxcfV0uxFKOBIm-t2E2p0xa6_un5DmYYBRp0SL/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "FOX Crime [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.47:8008/sunshine/vK2bhYU_5frZhaYGYjat09ZIIcwcEgYf8f6esFAu9i2hCoT1lfCgQRKLySsTK8sU9pu3pq5DbI5Jm17vf7J6Cb4xiJiCKpMhUtrHJMWfskNWbSZq3mxxQFk9TTAedAfXhSVM33qCWRlY7xAbgFbw_S3ez3GSBL_hrO-MqfFMV1xMCd5klgVVDc0LLXxTDA-oRI2IbzprU9ONvtofxxkBhb5HXM8c9d4F9kGkAlHniQDYJqy54GIuz27jcDP6cn6x/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

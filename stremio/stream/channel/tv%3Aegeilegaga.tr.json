@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Ege İle Gaga [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/JXwfoWZisNd9fvbgQDsG4e5_SkJ2UKBss8ozoknr01WZVyJywO39WuGePCHYwg8-1mQPNFB7JrA_EB0HEiZJG2aYGwzdne1t30a8SzzVblB_NHl1yg0YzoYp5zfAAS3yKc36cIrHF76ceyy4K7wXJe7d-EP7syR-MeLUALXYzbixJzdDa0d-4aa1y9l3QXqgbbs14pBL9b1rmOV1LhMqqnV2qxrprOs_yjp_JfH5MID7fIu5xecEUPmvu8L2j84V/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

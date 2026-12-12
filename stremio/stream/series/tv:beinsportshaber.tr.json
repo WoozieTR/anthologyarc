@@ -1,9 +1,31 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "beIN Sports Haber [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.156.74.195:8008/sunshine/bUGJh6cZkPVsoLL58wNPIkC0mih-N9-RkgFWD1HfuvtNbXLTOzGbv9b-c7r_mBzCo15m4IL62HtGKShBkvGcUM5fg883d38DXMskGxaaddk-4lGwr0xjG4rXO1Pr2cU4ysZ1zbvZ_uSFEa1mWxZS7pfhRpQ7Nvi3NuuopF4at_IwMupPd1Voj8vOBB9e2mA92dn2zUdlv1n1BibpQvhvdyjDZkUeiYGTS6v5PC80UQOmh748tzSg_kKGHzLQDpEv/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S6 ⌟",
       "title": "beIN Sports Haber [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.47:8008/sunshine/0ixwJy13Nxfo6JYGCd4SHESmGbvkUlVOWd6rev6lC8JVwCOpGrFpRef2xRwo5cR1ktHxKzbpcL5nivJr0yrSs39JxSXZ5Vxf3THrOxVQZPxjVIIQy_5WEXIEUgJ5WIN6BJ-oSh3nR3gwaaaSZeOuCtGJarHXo9jCaL6U6TMkpO9PmylvAmgP0phTFiM5yKLYgq6fczPU0vWmz6PE2emYkXGM_xSS400gwKcmbmxVi0095JDnE4ZigofsKQC_QHdo/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/_PhrtMbmkcPQxT8ZZOnUWRTacmqZUzK-KPLYcWkjNTGFIKXeenbQMlhPlZZRTSWouxYZq3LcIfkEghC8LSPgaL1U-7nQ44sGyj5Ml1kjru6WHWXHPm1d7VMsFcFei1QrvA_8LMUwzF0LM7mtMmbvswC8B6l3FDX6m9Zm5GEQSDMAeDcNEZtVHzQtCKHnYVsKKVOjnAints12SSY0_SdxZYca6luoz94whW2Cld4kL11OcAcgWxl_2KAp8cBci-3k/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Sports Haber [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.156.74.195:8008/sunshine/nVXjYncpYIO657AKYDhn2_D2UdEdsvkkvmNJ7Mrx2CNfC4CCbtw6WgnavUWESWXgjJhD6LQajxaggaT1w2L4qBvCkJmIDQpf9NUT1len9pBPtv-aB2f0zBag3ZHdDGR0Kdcm3TzdRU8Eh5_uOKJ7oVCkKoYY2m6RD5hCh1GHgLvIlpoReFQcMxtZu4M8LhZSTEvnYGFxHe2bLuTONy1mWhroelt39u_qYwCuHb-IfG-bntpk_5-NEtv90cy1SJl2/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

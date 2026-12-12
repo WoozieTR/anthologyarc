@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Number 1 Türk HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://138.226.249.33:8008/sunshine/B0ItcvQEVAXdJVekqQSzxoWYVQRZb5qZTHGBb9mu8tDP_nm3WsdOTmB3kQbSU3oeg4fBV-i7yHxgwi-g6xs9fzRWu4fHl3F1gVGsdIy1s5-LXz8Dy2kD6D8WwuQ7KVE2TIalMWeNwywif_TS7YMzpMg3naWVkVI1OYTIYY0I6Qd7P_7WCDT9TrimVsCZ1cZ5Imtq2u5Qyf7XKPYASq1PHIlnnZHjpLOFvZ6L8owKybUpFP9kf0rh2AUQmnqebls0/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

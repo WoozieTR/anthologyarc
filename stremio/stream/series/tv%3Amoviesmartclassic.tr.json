@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Movie Smart Classic [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/9PmC0aYcWsiTRGGao3OFR6elta-VgyyGAFbPDW514Ojh-5REo-IBqSqujl3KmX-oJbagrNz01jqTJkyYWlXuTrff7WKH3JCS8QFMZ1QWrnjatnwEygx7ydXKdUChFINwwgNZbBkLPDJSV4LHP_jBUf1-qG71hH_qSOgDJD-xTONkyIpq5lz5Bfvv7jb5wY8zu8kOs4zjjU0PUWLAWdzIyabWDf2Et5-3CwEnG3Eo09d3WYutIpaWBNGrN97jRffa/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

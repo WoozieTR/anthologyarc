@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Animaux [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/r6L8rX7AXKc94-H9Z0eUgm5Blz_xQh0WSPu7ZureHLgc5xneppCAq6AqmjI_e2qyfouMrSoxtHYprUejA43IyrrVpadSHCI9K9YXC1DQypboFoXFfSueRDS6pX1TKJS5GFLEQkUtAnxPSAxX2yNCoLHbRwlmis0vxjBdVjmRngfO1_EtO-Y2Y22K40FleJeuwTRtT_VVqlWxPikoz-VET6hsfl-rsfyjworEKS_ZLdQXo8eFg1_xR-K-7L5H1fsL/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

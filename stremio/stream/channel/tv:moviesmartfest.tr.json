@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "MovieSmart Fest [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/67o4ebq-T_0m1ao4huFLyrTE-aifkF__DjUPOQlqgYvScZPKUugR244usE4dacCIIv9kCw6hIuk2k3q5IsYgxHrZ6Nb_y3Fko5X9MLPbH6I31oH0gBFRJW7OsIT55PTftXnvgpsyXx96uBic1cDa4ClTZWLG3JCBGrtQzAUkgXVZSQ7VKWMMKAoWFDD9G2M3AhSFgIS7yUt_KbCGaE54KxV4e2pN3Etk1grv3HmF32WBVBRizdaKaqR9wPUr144w/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
