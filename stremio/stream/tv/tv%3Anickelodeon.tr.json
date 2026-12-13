@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Nickelodeon [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.156.74.190:8008/sunshine/cG-MwPiTt8wuOa-57YP7XKqWbwsImyXLcvJbpMKV5x5mMQy6-raWk7NxxxN4o3ZjJs7LbUPzv5P2Qgy9PhBxK7uycJFMNXjX3wcx0zJZcCp8flmIuZZqhUdRnjrFPzM5FwmtB-EIkttbAblMmAcbURv7y66CjZ8PPpaEYSp0T1sKoNNz6ZwebRayLaYzI9ODIxUWsVKtqW3z7DbDhdl_vp5s4GMMVE9wlD0T0W0Cf8_AERawGF1DKulP99nDXFn-/hls/index.m3u8",
+      "url": "http://185.156.74.190:8008/sunshine/jOw4EqbPj7DSCSsIWP2sJLUoFW3WQvCsZZBb6LHuwmEL3nGzSGR35LYhN8-eoKX1gnT-YlsiL24iSb-y0UWW8qCGPrprBgiSkAMTmaC9vs26B2hOSBINBkRl5wKbYGrHIYG9D3O4mjrE9f45f9kqMEOhFjH_5GRaLJNp3MosLGSPPQ39RnvRLPatQK4ngsgRINGxnFk3LD_0O6Bxw3CfJmrVdDXSzf9ohGdQE8QaqyYfi6RXCRDBPZhPhDBW48CLAL6MtdpdT0-iCHlv5Km8_poNUWE1QqUoxDB3ZBonYXgkqRqjPANlgVXlAswMBdt-/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Nickelodeon [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.202:8008/sunshine/qgUllmCU9KlPye3hN_85H6u-7Prr2iUy8bqSv50PjBzPH20AZid5_dzT8VjLN__Z2vqj245iwJQyUR5x2cXaBOj3Vxuo58NzIBhi752BRkH6HBhoYKkp1O2t58WqqrHbVsu09yfMA5UVOLYVSjty4zDA29UPxzYyKwpfOGs1r7QCt85wGvWa1A9HxmngTE7fJU7f9KlGhOl1mRmVQ0YHPwCEzpeO0f393dPeTJ4dEkBntoxNN2g4jFeNOTxSp8iq0iiw84psX7zDikE58HueYbCGJqEs64WgOrvTwkN97bKsqvSm2vXlWAws5pXEAyxz/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

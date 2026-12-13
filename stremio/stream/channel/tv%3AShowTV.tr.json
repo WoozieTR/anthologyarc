@@ -27,7 +27,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Show TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://138.226.249.33:8008/sunshine/37NcnHbD4DWAvg6_pWxtbK6EsidKt2LAxN_rfHuHZB4Z0hy2luNvq85DN5kXjRbNpjVWgmJAGiH3HMXQmuXgqotplPWP0quWDzDAWqSw_d3w5C_Xl_SkqsccFwSqdOQYkyT24Mv1GZE1dXfDEhF8qPDwlfaALcAM89JDgf7ymw3WSUYIwdw21WU7gN67ju_W8U-tePD6QEw2I9P05-8pvNRGZHRrO8vdJeKmEgK_JsJnGWOugyoHZKutHScWnM9f/hls/index.m3u8",
+      "url": "http://31.43.191.165:8008/sunshine/FZ6-pRTEaxB4EpTPhbs07qui-k4GxYCyXuFsCLJF-FktFepeYVZQ7NHeLHLRDf5Z3Cf20uWPN8ijGKAKdv-l41Gm6aR-HhCjS9eb2zrAuyDGuu2a0CJS82NguPWs_Pk-ea6gSqX6xd-ExFvMnd-nvBIy1AXGGNwLCR0nCLeXo0nBDRQTFl3-gwwOa8OKI1TkpbWo6f3cOIaQRTX-yb3pHC57J5BPzsPhUm5SZvxhTqpaOV7kJXbf6RX5rpmhe4C16c3kJkbOO33zw9idpffEmupmaPYg_x7lLnGg-ubBAy7bkBpxK6Jc7cqlt5RYUUJ8/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Show TV HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.156.74.195:8008/sunshine/cNd7UC_2PBVWU851MY5A7LJHge9S9UoFYUkJuVIvE3hZL0-aNt4vCD14En2AgtK1kzDsR_Pftxlf5WAxvMQcanmGTP38_ddvYBczAFq9QJnQ9S_6b4tLAthnuU3Fpckm7jh04cxzGLGPop2xv2Nm3VU5oTjIOSZXM9h5KSfGq9khBkTJuLGHUVcr6RUWX7fKv4m3YojvStjYQdTLhoPzMX3Vr3ntOY8uDu2Laehvll7b6VsbzS4i2l46MO12pl6r_1h6o5b0DxN0xW8AalfziFr6ocq4HwSU-P5MbCyPGw0fJyY9quQw64tFDTWNiyV8/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "BeIN Sports 2 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.156.74.195:8008/sunshine/LYirf7490D5cQcj4xlPs8nR7ZFi31wq1ZtV-nqXfRCGlGreVWT1dQpwEgEog0f8Os2fOoUMM1BN8EEQXJeChq9Sz3M_U3ZU85E3NFsn1Ki9KzQR8BaCWAJcYoh3l6yWQdvD-H8A7wxfTJEmfK-WfoSqjqgVLTM_pQSWKqNwo0rbRP1nN9Vo0Y5szrakXwWU0rGx3OHADKhGAgU5nc8jO7zikAM1ROt9_nYGJ1Znvuxy5jvwjPglkk1E7zOWZMrcT/hls/index.m3u8",
+      "url": "http://185.156.74.195:8008/sunshine/I7NtQPz-73f8p-ZkPJac7MFo3Hn1dA5NSBaBJ6d4RgWaCGdg8CdmH_EvfaTzFZ5SzesUgdxk1Q6zTXSzVqThK03jrO7IJbgQokioBHYsyWq-18pNw1HtvWWWHvd0YrWtdFj9tM2HvJd8mJeQnp7d_uLosvg8c6c0_R5rHpDuSU9eD7qkhDEC0BFR9ZFLHUQEcTjvpQ4Y0LoDMPHj55WA4WPYurGvqH9YxhMMTHD-rs-_mD9d32KNnqQyo3GQN8Phls6WHU8E2vaR2pV20QgnsSLhfmbjcWFNImAA5fUvooixHN2tdzcE82sosLVbuZcX/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -25,22 +25,11 @@
     {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "BeIN Sports 2 HD [1080p FHD]",
-      "url": "https://ds.s6e1tss9e06100.help//b2/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.s4r1tss9e06500.help//b2/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
         "Origin": "https://taraftarium24-246.top/"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "BeIN Sports 2 HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://138.226.249.33:8008/sunshine/zwwFDrXgFUTccFkma6Fzia4Y_S5LX6lsVzBLkK9NWGYryJ88fJIE1jLxME72Jgp7A2M7kPpbhF_ZZy2ZGJthwFveRomh0cKg2DjoQBk_5aZ2FlV8Y-G8_AjZFkLlN_OSHPsqyp6GFQxjtE4pvNHtNQ3uaLbUXo3OI9FRSEsjQK7GYsYpWPZStECqPmrH3MHhparyMT62EzUT3fwVtUhtiGRuCBBfFJikKL0_2FTc-B7R5LrnndDDUZV04-tnBdD1/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

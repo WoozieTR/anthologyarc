@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Sözcü TV [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.202:8008/sunshine/Ita0J_31wG6N698V193kWVTgcDNX_X6MCudp_8OOa5t8lTNApR7JaleSO94OfOfHaJXTEWgOHB81R2V4Hxw3a3Fjj3ZuyCM_N6JC4_ngw7gtG_5r4lbPvV9nV7XgkoZexW3Id9PpKxHzWKWMnapDwsfUVNVA7e4mFlKO-3uNnObV9TFbDbNG6f4jl-X4mO0_DaggfrPm0oHjtd9xJx6FKp5Zc0WWz-JHUJjlGXsfKN_syW4NCJXgsO4lWZKRzeIF/hls/index.m3u8",
+      "url": "http://31.43.191.202:8008/sunshine/nqNygNKZMGA_uSB-a67f2JGrTvADNLqlXaJwP9oBrTG4iXBSEcSLUik04xiO_loPCZGsDSfBff2ECzWVZLHzIdmk2f1KKz3nnIBpJeOuU3JHDnvDLJxfBg9jrBnJSgEpTKUBWGW7jsrLsIuHClZviHvjYWF4JpFwymSo2ZMBesACY3halI7Faal39sHNSTDA5bdFnuulwxXHkLt4cRr460wEpYPftsBSnITxp-TFNn9rm1IbYS83U4yc3Fyqv3011uoCWwoRBvljfL_3MpEVx4UuUoBskK_OQgqqwUU27Eti0YQttI-HsBoVEeYsqIrF/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Sözcü TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/FITO8zBBiBcfpOnB5Q9l1QcI3eC9Y4kDL3bQaWgY0yk4APYnSnlXzCjmaHvfghzBzDAZVKMi7BKS9x2WYH9MFZUxKc28q1dt76STAYXof41OekOoi-pEmmsTvt5rI0ug8DD2dGreHNND3paelGO7f1ZZYvrQmxtyXuUA5DRWyQ1pcXnFVKCFxKnhLmMeTVBQhs4AL1LUMg7Df2cK8qsztAoOV_CgtJQzrW0WTd-ev_WhDdARDFRIaF_QV7d-RAGSBY1EpAXp121Mkbj3OIgPUJX2nQ9JSW-EOrBxQbxweWr6ox5Fu4sdxDAB9a9mtcB5/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

@@ -2,8 +2,19 @@
   "streams": [
     {
       "name": "⌜ Kool S1 ⌟",
-      "title": "Nat Geo Wild [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/EBCICYNqHOmVxjB4TCKQfpji_nBC8GCch2OhLWCWYFLLS7KWot-wNjwx9-PVoxVmfdQb7x8V1ySWL7_i_2V_Yymlc-12GAPg4Z_thRAWe-6ezys4CoW0WgGojM_z9VyqYVUTFD7n1x9zDGFmTr21BqqU2IUXACVZUp2shXvIugCGQ2lmmTmYv0REyxzxMmfK42YwRK6h0tJ7jri21XYbez0tQAQmDGprO-9NA3kwR4Kog4B7RlWjfRQmIaHGPezR/hls/index.m3u8",
+      "title": "Nat Geo Wild [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://31.43.191.165:8008/sunshine/pKlhh489ALHD60A9pPTQKsyYKwpI-BuZBObpCm_0FRW_aAiYIbi13AJEFsISda0a8QS6EKGQ3oMZsJAQelqd1RUd1ZttifAlcdU180CqN5w-AC0g8h5SAaaKteziEr_t6JznIatcRtkQb9b6yjBnM0S861AcKfHF8gJ0s0qAwFS1IGoJum0Qzaxj9SRwxQ2dxvOol9iI01h6veT0BcvwsHiGbL2el0cjdMUnXBvXHN_kstiYxK4id_GkvXJ-j4wXkN7v_MZKIsuZcI0PATaNX-5KTqJCVwNLzqG4M3XBJ--c76ILeRQbtYnnJEg92nSQ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Nat Geo Wild [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.202:8008/sunshine/T-lu2E1zx90sStaJSbIEg7cJboQsJEqVKjfZcKhE82194aU2vTTOwHtO1EWsoqItloDC6rzqTiwC-YhyGLNmREmbqX7WjyyKIeyGap6RPh6hw9jH1ZFIsWcgeoUHKDm5EeMuu7UD22ZN7HAN9WOSP54qo8GwYR4b6L20oaWrtDYmkFxxWnrQenYp_EwKUJoPnPtxBGwIOnd-J1VB6H9AVKS5I1u2i14PrYmX0Y2YxJiY4Vk_Ihl78qI5noCvUFQvgyjM7xvHq65jUdY2j0fUhpiEETQTaS5JCKw1tUAJhCV62efu2tajd3YpY0XMO-vx/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

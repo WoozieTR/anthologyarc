@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "beIN Series 3 [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/zqiIILFIEEZswTXgv8HYpx_ZoYJWCZ0GcmO_5NqixKmMXDvSL7wwEjCU2RsBcDP8wF7EdU0sajhg-m6-1OYZSpWL8y2wia3i30ougyBxpqmDH0a-ZodQtL347TCOR1XGqyuNCBp7ThD9c0e5JIo-wWtgaH2dAoYjVmuC7ELGZWcOStm05GAi4u3tzJKRbv89sTR2MV95R8lx-hV2aFxrBzkJmNpKF_53Ccr95sJGWZa0kwRQyIThOguZwjGYUjIN__UDgCQsy553LUkmDqRHPg1TfGfOMlzJ-ZnyvYy3NCTckMitUWD0ahjde7pu_U9S/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

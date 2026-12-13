@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Fix Cinema Comedy [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/B--QrC1yh_5bGpneL8nLNus6kY98tDiSFmMRVJqxCG31j_4truQ-liFGErCa9dpxpYt1OVC1R8PdsUnIk_Snz9h2A69xv76eTn4nVGKlrIse-zPHyoEsXfM40iYdkQo7pF3loE7rpLg7zXlD2anQGqc9btpkyKyC5Qu6zWhL_hh0tClrKmHKVnZVTDSRCCGVTrDXa-qqm1uW90XnT7lhWkf_bK-OMr0WDE5P_jDtJIzQ7y4UuxCPkdKNJ4tk8n85Qp1JTbw2VI3bAfTK60UsyJZ35-IoHZ-XzXwKHAtJGwqBWktotY91wS4VIOmzzQy4/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
