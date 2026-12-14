@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "beIN Sports Haber [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.156.74.195:8008/sunshine/qGmipR8QeLCwJsPIBaWrTrqutZq0g-CG1ZMNdT_S4DF4Gcqn8BENBDRepyfhCGwcoZwg_q4PfoH-7lfk4NNeUT8dJrmWxN_v3IcyZyfm5BcTB56etwhQmhY_keSQXj1vqIoCKFkLLaWmTXxkPBvC-rOz4oGSb8Feq9knUFir0txuHdHLgU1Ij_oOtNyNHXecqfkNxlVz8iBsF9aSOZO20JXbgImVhFz5gqJlJ0fOIUdVMCasiZlD55liCLzTEF4-oA6SPMBteJX0SfFieqMpAMho2ySqzPkktqQiBlCC0xwI5U7WdQyxrLw_I6LMuJI4/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/7wuyQS16mBsLNOejlzPR-ok9jERDlw-kVIQviP7ZQwAqQriTpS2wmyh9O5C5PLrz7UmsHWhCUsOYI79Vxbw6eYMdiK5sdjCZUGmmusFXiJkJvAA9xHgU_kbbD4m6n3RWMFxk-lw-JHLnGXERdEyP2CGW4-mQX6arOccQcrhTIlCbw3GdJEqxom3X9w5BLDnTfoDmETl0zw7ruCCU7FeouoAN8Z8LDJRWhbAUBk8296PvQ6g_L51wIAq_0-ZGBooaeYzuqAMKN9PxHnLbNZXwKFDnX6N7Nbjnewe8wJiJNxDzOoONuc9dnULqyyv1Q4FZ/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,7 +14,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "beIN Sports Haber [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.47:8008/sunshine/ikXeZMXQCo0lKkah-Trxn5G4PCeVtbiMoKDpU8P2dbCxa6P8-hjYktSaoaqWXFCBmtqwqcv0hMDZFkWFKcOWFAHbNl52zA1mAUlJCOZLj1TsojXpn2T4A7X06un-NlJpyD_QnWtHQH8xQ46vt4STc-VKs36Ep4aiZzLfIqVeuN-MGLAK_VjoLhHmGlL3vM905fxaPmY66glc4qFLM7aNN0D3f2KuHMfCKDYfGfSYv0MsnXUmPRsay4kOy7hfOxb48Pq4AKN-3UKbqwYksJZBWPYjaNbiRSU82SJKYLpTIfiIxiePIkaGpUw9gJfdKjPr/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/A9AJRXd7oGH4Xhbucnd5rto4ei9dXVH4egz80DFknE93VCqZcJ7cWft8qRYNTMis2ozSGN5tQJ6cyplNCCJLUFjjRpvYyo0IKUJAz9Gd4ajG3HEawGHtESyWf3zNqTUtPHNz3Y52bEHDzqB71SarcrmExO1xsU6lAmgWE5FPJfqWre2OSQfqq4gZdKoRtifE7QreiYs1Ott4vAehnKvV2tSRcAquDKUybDY6OfI4TmepS6wH3Gh19ke29DzLyyL0w96sF0yteGxsUW4ySGhhgANmHEj5tlvMnmgsZyIWthPJvyWdfh4ZhXKAo6O93Hw7/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Sports Haber [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/Z_AGE11OvihicccZC9-AtivlK3pMYXKZ6Rkyrfj-NjVDUVpStu5VL_JQW5QwUe7Rvb13JlRHdU88FWw8IQKsG5qdyEppDqSWAnAD2HRWowTNiFKs-8G3ayBl8kpmydNzgpt-lHtHQsfg-s5C2raJ5YEFyQjbbWB2QoWSNJRWRom7JlafSa30AETS9gqmxl2CK-XKO-aLPqYWK-snBjSTznU3ommzkiYCDkruOE4P4U4mqZ7-dogxo6K1MWPcC_NTDXMglGdQz86PRYVRUlN-BCyZOSIWeWBJaUy5oyRJXshI-ZOsDurC6SFxQg7CSAzb/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TGRT EU [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/HKFeHqarCDBzAZs2d7nILhsMVymhiQZ0ldLxtTvhPRrdAi-5KkdW01URKqfK6d9sU9TcTGJuNdMYIlTHZxIFFnEXIwoxqrJOEzNBfRhjEn0isfMaENuACXJjahqaWCbkeLBNutg-jT6Z6NTEsu5TSmES7qjJjWPV-jd6PV8fGT3Skv0uSrrNIoWlZr6_HPu1KEO-Iq-dWJoteX59TijrZggTIHh4cSNwp-dW1426Ub0fGI5q0V_xsTsaj9xOmow5xVYU-JbJRjcKkE-uN2O1JX4XJMl4Hu8vR9VXITNVqDCaU2G4XHsiauUzuJ-PhwbL/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

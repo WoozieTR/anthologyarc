@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Medya Haber [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/T4_op_bxid6-ccIduJJ9Um4tcaCi9IAYGMBoGXdk2akZ_BXdPAhNZC48a1cMsYO0hdUPUZwAWx53Zqep37nAZDgZEagi02Rta04CdN6fch47fMS4Z5Vki_hv7y_4MsxgTECS_JnLyM7BkNyfmQ12-PObPJTZMp3HTxudzFFnwzS-hbpX8YA1wXe_oM083zNCCILCz3mwud9zTQsXYyuKnzOyGfVki9dJHVLXDCirdARS3fcpqAhT_kosa8ifRYj5EXZ-_q62dDFWOpv2sEi9OvGHQRXyIfqGUSbRzogO6k7zYHSKbsNzYb1RRjU--AsH/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "BBC Earth [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.156.74.195:8008/sunshine/Tv4g9RpPwwoKjUqAkdLW-CXRQfewmOLP3cLKEVm8VpDlldWCZpthaRxxA2O0ZBLJ4zaVs0f-JYGEvwdwz44BGOGVOOxQh42v2RNiIutqjX-A7I4VE1WBgzgueZfhf9Pd280gpRO6F9m23lmj941uytzCPbNvGIcFiuWqdAc0iSytTeerGk9XcfjaZpeRZ9M4BG8OSDfTpJkuwNnuzGoEv-DDBFLTnZ92BrPYr-b3CItOitkoc0KxgjT-hachdYDzF86guY40jfK7dtNs5tdmPZAy2MvifTIgnQWAyBt2PWA8mF4wChTbNfj9M93Tcw1B/hls/index.m3u8",
+      "url": "http://31.43.191.140:8008/sunshine/p5ZVq-nvP01cSaoqMyWmG7B2x5llOKxvj3ZsHN9gGfnu-axr1utR3_QuSvS-H0xVp5u5swVKlHFg68kRvRAMrecS00JsirjJKTN5sSiM2hO_UihR73kfKMkvUPAzaq1kYTyO_pEjz6rOykyJxp-YN86BkEhecSAT7_ipo3OUnsxr9NxsbkAcRrPWgK3vrulTAd7eiKVOrhV5Y6cZMSqKwhYPqlN5VFfdYnYa-c6UuyzmbcqZTUw_pX9jwu5tnscTssBKzb_qR5wX9NEn6ciiEbiggZVvqIWYH-hIcIb962HQZQUyFJXVYnjWmiwkoxkw/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "BBC Earth [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/W_gF_4-fJHXE-R_eIidSj6xWeXKhTf6-QrM0Xrrs1XCypQ5GUJDxS02e5_7pSJ-1aTzv2Dl-F4DUFdOdXsMOCyRm5UVoBI8t3v2zerGHLmEUqMmWtkWNw6dNTyjLDnlYEWVp9Ut1jNgQc7HEizO7XR2IDMi-wYDKAna2Ap43HoJ7WQPZjPcPzwDTAE4LdQDHJF5awEgyg0mrBJTUiUIbqmTqkNF3NaLMbywYMJkVM8sISGBiEXe_WzEirhtIZ4R7lDRYdzpmt4ydDynKUVAphEsvj1iRpW9v2iTpbTDKDei19csPw8xqFa7lER6LO1zF/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

@@ -27,7 +27,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "BeIN Sports 5 HD [Kool.ws · Sunucu 1 · 1080p FHD]",
-      "url": "http://185.244.37.56:8008/sunshine/6mVFOFZSMYUeMtVgLX1soc78g-ZrqiCddkVLDss7Gvy4e_Z3Ixrxtnbl1MRcrx2NqwXsICoIVJ7708bdIHcoQcFLJyS0kj3mE9EtsKQVQ2aED_AhgXay9m_JIkZUpK0qxjyuE_1Dn0JPzmrlo9D8_874XCgdvTeEKDR8ZWgj9BckQNotEBfvzR1rrGngcDj0aXywX9tSElFpmpS_g-FxJb7ECwx9mR_w0Pc0SrR-E4PrzEnbdSocgJV-H86DWZNRnZcHvaW8nvDcLKH8dFkYpUAWguTalMP_HA9nJ8L3aBNG_QDo-Z-YY_abWWt1FMIR/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/ktvOi6Jd0LSNnDlDWiQQKW9G5HKKsBg02wNWORuioV6C-x-M4-ATRR4gamrJiAIG2N8AFvpKYmL_jii0MR5CmIKGXv23X-L3iavJnJt_S4tRhIzTIwNW0IGfA9K3KQ-1AA6fmRwnKiZ3_9weTlYIhnGDsmI3BEpwfXRyABfVQshH83pcLTw8wJY-VFmCMcHZO0_aA0SlQ_1gVaxJNvt6_aF9lnoDqK-ZhK-Wgg4yQXUwseX6DNxPqFR6m208qL4aNIob_iqeUtNae6CrcXe3Lbv18hq3C2IOAPsEW_tFtny6058VyrJcCS0qk_2haJw-/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -38,7 +38,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "BeIN Sports 5 HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.156.74.190:8008/sunshine/Ujxqp8sBN6Qie0eBBBsrKKK2Co5AaGbtiaOazZuRS9rS8UcCtoqj4C8Is6qEGe4ddZQw3k-W-qS6TAaSbMXET-tpwZ5G8DsFMTxYpeEPAkG4PNfT-A5kDO9LdshjrqsS7pTyneP0tn-C1bJtWMZpp04ig0eO1PxLNcr_uO4MW8MHSqCR_re4ELdAJ89avX9bW_NEiXnE9yRMwct_W8Bie2gtLZrT7JkUcWrYnqTvZVHv9SF_b0KD71QkprQqGk3MnSlZayNLrZ8gRhZNfRVvKIH9XT_hvpnlSPgKWddKnm3Ww1JQH0cDwMaw11-t_Wnl/hls/index.m3u8",
+      "url": "http://185.156.74.190:8008/sunshine/xmpxNmj0JDGbjA0BuYkjl3wr-_aQlkR5y_XMkEvRB-WMoeedpMW6RA0z5CLIY9sC1DNi-y-WRDBYhVfFC5Hg5RHrBvAodShtSWxASom9DsXHxR85nTu41DILvroTkfaouLIDtiNRYgNhi1GwZqBbQnpKJ4nNtxcLE4g2ksagwSjPqP5YK6a9Dk9tzbVRgPX9J6yccKnEiwDzalxRhE1jBIEsKz3B-XCfVqlH3QnXnl1_SgB-I3aUeNqxI7wvak1njUX2Q1vxyqSX6_ryTu4KouftLsr9A8PON4IueJia_BPl7ozTqErD3sWzpt497YB7/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "BeIN Sports 5 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.156.74.190:8008/sunshine/w2U6OZ-kKgFQAh8txNYDL6GjLLhHEFHrvZUtCBXxltUVwiOJ4VGxTew2SUO0Qdyz-N2Cz2qpHNdt4_Co7QdqcrhjUbzhRhqQYuOVRyc0iPmKB2HPUCaWHqQGY3d01zXEUR2m-ydulKrIwMkD3M3CMJhJ6XMYHIPAFc0NHk8MeRualhDrFY0HwCvAOpDZoFOYrocxJPIJ0yOnTeOiFIOILTGr9xCd75N3Ws14srcz6w-zgGf77RXs7mwLhC5XHpqfu-uTNHPuiSlHdd7O8Ik2FzsZigAXRZ4tBaf36dZKgbyPr5cg_8dx1bfksRRkO9YR/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

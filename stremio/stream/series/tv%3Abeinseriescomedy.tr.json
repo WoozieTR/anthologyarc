@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Series Comedy [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/gPIJxcl0FEebMx7DX17KCOPIE-1yc-SdGJJdCheeWRTQPAkXuHhuMMybITkrVFvCT9hRAbTTllU7NUHXmwO1n5Lej5FdU3Fn60OPnpVPVHnFjsW04RHyQJh4iycpTvaaP5nqoN957OtQFh4f8wnhfOsUU3pOlCnWWfcFBvcd9_RfbZ6uSpS_0V5RkqGfPRgPss-qnKwth6slq_ZeGEbql0V72uEfvGJac9mdLEBqhuEF7y85hkfBdxfxVNPmt8pMZB-4ynkIeNflNoLh8mgmnZE36GY-5ZO5sdMxdwkJ6COwiyXkNwu7czyqyY7tEYe2/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

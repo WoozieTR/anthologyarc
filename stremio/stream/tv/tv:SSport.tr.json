@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "S Sport HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.140:8008/sunshine/cB9vhWrPRRFAQkXuMtJ32lHbGoWqDtwic2YNezBCdBDoV5KtHFgbPvS1Ft10U0aEESVHLq7VVcST4kOUCWX18xVvP14pKe7d54udzhtA46eNH3RfnLNxWTQVj9Pg58Jvj7bHKJVoocWV3VzhGA_2WaWKg7JxzyI--D7BQrMuHJb58BRdx04B-JL7YqWbGMLnJZcLZJpP6ZgNNr0pgoQzKig8gK4W3lakz0DxgdlsXVp68BHJlDEaLD5nHs0bghmOu3wGgbzYeJQsASKhSiikIAoG8dPuLCQe3Fv90zhblA_d-mvoVTO-pN-XVB-cju91/hls/index.m3u8",
+      "url": "http://31.43.191.140:8008/sunshine/mgnhQ-_8gubHiqvBzr4Oh6sNR3eE8K7ukMyXNPXP3c4dzqvu2OgAMkt1Qsr1MWHfiex78OoAPl0TDmA2RZFgFljYwb2UMgsdlFYgzReHIDoG1f6uC-ivR1CwYQJPHyeqSwOuzkcCm_uofxxvCbUDL-tZOOF0L_sZ50DrwCegkCLpnjo6pnoM9IzzHNA9sWSD5aTp1MvXsNbyCPKVKFWjNh5pv-PXwZp0ztyqZ7I_ugyvtmLFAvgXUOdSSqC0uud2ijcK6bWC85EwHm6y8WG1SeIBMjLDgUpWOT3JmuN_t91eyTQQZCyApCpdnuyKnqsV/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -38,7 +38,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "S Sport HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.156.74.195:8008/sunshine/Crq7AQ3Dwk3v9T6JvVotq78d78XiUkpIxj0LdWrm7derHaWwjqE-NYvCyQ8DfD1VMHOaxovNsgRkMcgwYsSiN1qE03clpcNALOiZZdHC5d0mTFvWWVNzMXXKkSWQehRt0w3Tt4COD-HrKN7vnUQajtIyeYCRpVq8ZZwGpEO3hCUPkxM1HJtFbYSiLWNAcro3ieVm-sJnNdoUwPKKKpeir9ILBR_bm3_XmHWe71PdKAttVxJ488s7ZCnIDNQbx0CbTjENAyNqlVUThsD9CphFA391oX73I77MgzwaV0CxM2BAOsV0bzkIxXiuuzicI0DM/hls/index.m3u8",
+      "url": "http://185.156.74.190:8008/sunshine/oUMrwBkvlNqeSS82-MsSuvMgvSHirTUlPpT5KjB7aAmQpUw2pskDtEucvBMV3jtKcMYQypp523KlHmDQ4-J24lPPrPckTZtO5gBAE3SK4jFPOiCom5C57tVK_ZuiY9IWy4adscFs3XcF82QQM3kofhl3OIJUsE8YWD9PbMj1zeJRXBLTH-IN99eDBokRqVDmisLpbhWuzXfYDXmRP6j0VuFAGr48gdt98-SxR-1zolZb3NmvQXM0vKCXzefSzUESl5udHXOQw4ZMyh4ZxGAMUeNPOEjUgEM9RZMBiD_qlrEEu61SaESGDtCXJi8wSeyB/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "S Sport HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.47:8008/sunshine/49LoTCTgQM1H4EaxEN0ruIq-oAQ6-0jNalAI-DRv_TfuaXHPegS9R5v4De7buYaX0DCncgvv8zX5CHH41ZcmhIJkh_QlUW0nLpTpLsnZtSLj1SoehxO2yOLCR2ANYBDwvZ7s9FLSgX3EYwmbTGwxAbCmvjqf_1o4tzCCi4qakfvB_OouLHFYkQimUjauuKS3J9C90Ji-8PF6hn-aMlG9GGX8bR8UfufeilfMeKf5KCUzJbT1ubqkveOAukSlTZwJLMHKJ0w5VKEL49ayXOnU5KefNMYcYoJ9B5rUygLn1Tp9tByIwiG80n8kN44qsaNp/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

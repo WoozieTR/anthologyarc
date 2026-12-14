@@ -15,7 +15,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Kanal D HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/uItfZx7w8IE9HWxv_tH-DEK2e5ff7KoYJYQEJT1wz6NWzXbj-ID4C0gXU3_yABWbmPYzEvwfe_8kplAGDkyh8SEkydmtfLO15-E8zVYkzzn-QHvgFvtb_VjzfDVWXf1ovglrMJgEGrCdvzOVVcoa0EiYtFDuPImQiw7X9ifxYXfGyoZI7lo4x7U_uvZzU_1HTUHFEMTyOXWiPPdc6KLr9CtnJWlXHOW67oz4aPhdxAJ7SMNTr9Gm39VnhxFJMiohCfrGqr5n_1tvSeEV9A2HmYdbs8lvtFWPG2fk0z8pDuA88K7JhbSykVCNvRONMXWa/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/qSKrkXVQ21SNrvW2k7rNJ7a24_mUb1VCZclU2eFkDwGQ_9Fp8621GD2dpwsWm49RJyWhxYnRh5t1FQZNuNxXK46e5YUoXY0IKsXGDvmWd6ykNLWzzQnD9aREOxSLu5lWdSKs6hb17OuoBpzSJr6l2-tOBeh7_AVuf7RKMN2fZmDvVYeuOM6Jg1-2qn07ShxfFAly2_G4wAbAJ2tMMfqnG0_2aFa0n6BaDDZd9kg1GAmHJJBU9TAGcMLX_wrYZP_flMparR4ptLOvZE3v3UMo-6vGye8wyUrf4_xcTmU2TH_vw9UdYXfj3ttQOCcouHZT/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -26,7 +26,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Kanal D HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.165:8008/sunshine/StSv4eee6C8J9JevH2qhzk6bdN5DcfyfVJvIPeHRdjhNCmn5YckeuRQ5jPdDzQTFSV7qCRK-CEpQ7UPcOPLr78yiOgDEvukj_XYzh7Wl_1aWuTecoCtYdIbo-0O5QAQe1RV2ZshewjInRkSd-m8_1HJz7F5IlPtXy35baLhSvixe66DE08B0jyXfJ6y23k_FJOVxeGdC_VU8xO3GWZS-ZoxERxfBaJCpnFn52ADYFrepUafTeN_9BwAfZh6bXNGe3rWXmxUnDBpVOjll_RBHX_R1iGtP3XoUVYMvwchyOupOX5UFCCMcDvmZLnwYxwPo/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/eKLmlTbT1EzRhUWoHkv8pDosS4peCKZPmdhvjOlzargsfyJIT31AV91z5GhDnpZ6cEZJlQxOz-F_yaM5zg9GMFsKg21fwFCgumXUv0OTr685QMa79dvkf8UG_r-dJuZoS_gudnU-dVkojyOZWAmMGlFV_Iy-lbwAjAxoIlwAmS7b9_GiATWACyFyKkLF_MquDCDXgfZTuosNDJrcIM5DLs724Xjf9Qirj_VDAm23XsNBOh16XMbWEpZ8Ug4QoIvO_nl2v3l4KVjuQBbb8YxfEOto40LJY1KA5AgIIyC8xKQyQ94QOaDIKwVivkUJphsh/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Kanal D HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/kXqTRMxYlgY4hlwKl4DiIiT-0AugYjlyqiuzojA8iLmx3_2CScpMHZuwBYbMQaP-pFSDzGpWMh3Y7TVI2YIGOum365JObtjRmzkOv_MS4OZrFds1Xl2OKjm85qEJJQ6WWhEkqje8CN-hIH9uN1fOFGRwtgflMdGajzN8cQyyZWjvN2omTjNTfz8Y6kBTc2du9HhyznIlZIRXT0nXcaEOjmFM5yTMUjbQ53GseRrehvvCjcHIJDFzcAgdSFJ-CUeBo69ARB4HaZCoXRYAHmahQ5BscZNbtFY20dvGA331ETT44MKu8AxWPSgmEAGLQD6n/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

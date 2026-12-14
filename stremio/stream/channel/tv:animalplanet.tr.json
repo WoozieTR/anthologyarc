@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Animal Planet [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.47:8008/sunshine/qZU6V1AVA4xZt6wkl1KlbLhZ9DKq7fUMy6mzNty4uLPuaNfJ4PWshP7G9Jzwd0DYdyspd7Jpm1l_ve8SQDgPFZFe_VjmdOGl2IN-qk2EcJjGZ78kFfTcQXi6d7ksXyh9QgEj5743dzMRV2lWOcy4MozTBdGZTC9cILlapHDmimsqxs90GVT3HhbJcuU06ML75vHCRcl093czFod-iJkqLk5qR0J-pNZ2ZkWYIDjYlBjaZ154Ub5D92Fx_wGrPZr-Y7BJlb8zyOOqO10OOsA2lm30RfHR9ENWKDJmEn2iJiB237fgQjbfJgbhL7CBV0ST/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

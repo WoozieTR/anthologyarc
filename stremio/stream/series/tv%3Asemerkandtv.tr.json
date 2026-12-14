@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Semerkand TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/B_IGm4qWltWj98olnkz1n5TX1MHi_OEcT4skl19RfGym2EDhExlCV4QkX9a0CA9wywa03UTnJmPZV9jhFfSaJM_6LGbBmzsFbpBrUN96x5NoHPcuWMBTXwz8NE6mqILhHBcxRIYskuQ39xnxObambRqHX8uuGmqF-7PMAiwrCKr4h5k6zpAx1lp8xgRjqN4FkaZvQsiow7NTvypSaPIbIuW1D6oiTdbviLaf2wizzVlWXVh4_F7X0Sbw4vPdHkfG7vxm1MOSVcTjB5PjlvoEkZxRuqMJ_SUNscshhG0ih8uvJ857W-kSdoBI5PG4U4N4/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

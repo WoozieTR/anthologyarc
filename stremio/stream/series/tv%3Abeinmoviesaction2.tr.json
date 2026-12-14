@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Movies Action 2 [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/RobCMuvBMsn8Db_2yiv5dw9uy8KYkt4lWBfujezhGq8uW0vIrqQTgsoqj7iFQ_ncwhdtfI4zp4krZcyDnahxPtfa8C4KxDIDue5IlbXLkYGE686eJgPsz281VNc_AYOMOQY-6dril96dyiuOKR8Q3qZJ3y5Vb2fP-V1yAYLd4IIaknWO5nn7Ffik0w_nHTuSk4I24vIg1nbNAn1xh7eWfKrvS-9ZpmCQsqGBkfC4s9fJWVwXZXAd41IAxHW1aagfvvJ-gr3bJ4qKhuoSr7CJQlEKmEx7bPxiaRh4dXuKth1ug7KR4ygevhTh2furGptQ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

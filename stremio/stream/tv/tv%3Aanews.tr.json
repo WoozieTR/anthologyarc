@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "A News [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/VHvHXoKp3zIcTVkOaW5UYMPyz_RHjIPbgbb0QFF4lJ2622smRXQ1UQiajY6mtazVR8hli-uS4zr3AqxAutFd4TNg9YxXa88ZJ96JwrtiWUPiQ1vm3bwJC9lgWgKxO4mbCRxDvqwkiq5O1bKhLlXdbOjUncjczEBb5se4RhH5lUphVJkqlE5Dbl7DZFUa1Y0zs3CJaHyk8Bgpjdp5rpVp_pL1zdv3XBkwzhKT0KzlpWtAprEOXybkNhrIdUJsnT3p6bKjOyX7YdOwrQ9D5yzc8UxNe-fXpvMdZ7GnxSCDIojVyJA5iP3M1gqq6mLBwo1r/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/v6Lby-9RDcVK_3_BvbA7vfMmAEqAgb1f2MbyiLzwwL-6iCxxa71oQcTT7_8MMnGVANv_Onr1xUcLXEdb2JG8qJQO10eZbRey3sdRdIY1MHB_FXKdzzFTYlsBLLB1W4KyBd3fSDF-uHA7JcLhQs3RCEmMF0hKYq3wq-BbW7F53k4wbRqLKsA_y1qZ5mvkpq0e13mTzpGdlBsFCelPWth1QmlVidEbrL3A27yJnIrVWfTamcEoDh2CTwdQICNScS5ClQsGAoEsTkWXX4eIvRBvpjdOAJvOeojsI5a1QbgdAc_pjcqTxvd0OkLWWlFE6G_6/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,7 +14,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "A News [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.156.74.195:8008/sunshine/klFcveNIZuwW1mib4ixscrh5gzSbdoctMihknh2YVOJiwlld_dzCGJe5GmCl3a44qk78KA8ipI2z64_GSJs-wu1gD6_J5UtnUdfVHXLPdBh_doxGb8sYC-kMZgb0Jx0RA--g8-znRyonGi4N0KfgE08smBSeF7zUVEPruN7ZjN0YRprIaXrw8PQDXbbGK6O1ija8Wv5PFFclakyNGTrMHhkFba_sONH0xW66ad1Z6gca3S_YrecXNmU8L5s74_xuVe1cPEQ_zI7L4t-rwXWs1uZaRJQiXG0_AlHp2DbnRSbU2SVBXjq7ZJhgWIdMWRIE/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/Lwvj_9MaXXj0hTNl8qJH2jBB_-If71uQ4-v4rRnHseRye6DXiFLhPCkwrnEtpEr7nr8z1yKijxlbCidJlixspm-n0thzTaby3e2FMNjec8QXtS_RRjoWFLAV20bOnC2cD8V7Kiv7hIVdsK2ZIg-sshzKxuuO8kJj-7wzFPOGI56A081BHWCQGcYnHmGb_P_mdbflAkgUxpVRHpw0MFzH9NeV6QFJ5SArVbGsxg5Rj9df9WL-oz--zlxQlTRsLJPREQM9LQ6r1hVSaEXBdyVeIfFHcq9-y5Op8E1JZPhc_R3prTj-R_qPxBGN7SmD2kP7/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "A News [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/YFr5WMW9NPCtFMg1jxeIUSLj5HIZV42vdxdlYZzxLJ4y2JbWrkZF1qee2MGuBBk73hOWwJLp0qF0t6AxLlVWHxPxawxe7L6MhrG3t3-xtTK5Etxw7lHiYPWFbDrBBWROmHojTcpR0zaAIhLUYK5Z_DrkHYMZlkQomNCFrFTKqaHMuFUM-cBIjBWgGrGWrkCJsJAgprFhNJDNIqZCLA2ug6d52cEx3z-5Mu6le_fnWgxXk67QrmNrsn3AHihsmmtk5LANfk5g3rpNk1zeKrWCgURuvwGvLAWVSRx3Yh4ki5zM96L0tjc4Nv1JmUuvupCI/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

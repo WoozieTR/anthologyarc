@@ -15,7 +15,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Star TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zSxq7Jpo-qZdJNkni0JaucPnWKsM0JC931RmJUeMhlqXiaiSYJEDYD4Tyh-gk7hS9iOE3Mkw0dcM_w2_UURp4BTZk6nBvz1Az-P60Wnx7HmJbAJXlO1208BTPk3vekUIp-3L4mt3F6fASCunZqVxF87NHTy_kOSuWuDvzJ56zlPIleGRn9RxEwJNQQg4u8tegTWMdX_KP8JOInks0HscKgeRDFd4FUjijBHbHnRcQbpjlQyuKtkpBo3IC2oY3jIckneP_UV08cP68UCBSieGzDllCTjuBso4lxc5HDsAvNmNJ8jekCasklq3n7PsdGvu/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/30d_D1dHNvyFDW_Ub3SvArnKPqtxKdCMLCvEPa5rmsjaNuDIi8WnZsXF7aoLTpBYkBKiNa03Ilb2TCTdoFKKBiGqF-jDcakLbsM5lRkpwaIhgvzNypGaCaFmYHQbYI5qcqyrpM-XgnxPD1uS4PlX2j4ErluZeTCLykUIla4oL9qyNSLeAdBTkEnlGiALCZ7i507Fb-sOLaYoS5e4ZplJHk-sNqOWEhNoeoqsf8X2zDASS8dO65RjxYCog1G_W68ASRaEMrT35C-iluXCK05ny6Rix_cxjhgqYqXrz8WzjQTPPKcQb8TQ-g5bIXFtcqrL/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -26,7 +26,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Star TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/hl6AB3K-LyMW6YAjbAvxORV2rOOF3oYPewrbtc-7pPjqbL6h882DhUDXUpietsRTuPZqLfEgkIWrtScVaLvdCGtjN0RqofMH6ElSyfX_y0-HxZMGuS51vUoON6KbuHTxXkei4RMrqCQUvsfSnPdfy6iMnpyIIEYsiM58718N7xrfMlsNqTtOWCdXrdRgpttViDpMi68XUrSp089K6mDoF7irshZVbmKkmQX9pViS2oILPkRJyZkyOQqDeEcLHtJtjdWZPs0eNY0pXStyeSVhowOy3mmYIVErdoLVK5J-SkVNZTJ_qUOQQUvHa-iMH5jB/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/9IMXHzrrlmY5dkJUrsWJsXthfqBCBJa1uiHX1LGFklT7ANTlyKeG9kbsaebBXRe7VNuPzhM-ujG8Y4wS2bzlYSm8EzsWI7Of08UYuVslvP_BTvxWSgAecwKL4Nc9Hh6Vu39X6DmJCbsmcKrqhjz1lqEr-LUCcWtk2ZmsHuY1Wx5p4OGEoqU-5PoylajUwrNtqReaZHotoR2e0L7ekrD249GqyWW-TrTDd2vNd72ucCzJqENz93UHSGh2iw6ZzmtfzrjjbNtVgnH_0NEgj-JN1OFtmWJP-5wVAEQ9kYtm_LpTzT9NVNDQ8OuJTrrNrNz0/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Star TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0uXl7cAjxhpFKEg7S7-hQMc1YoF2oThII8LGk0WrOds9Wr4EZM-m7MOjWtoe4KzFdSixNBIqTNDSr5qBDY8I6vfwdHFUaaUMffFAzm5HSFY4OXDMLEdekuqngnVB-t2Vg0sdz7lzm_jGjuONEeTlrEFd5JwkoxhHnu89uYIpGuU6PDext8VfFr8NVaWGDDRtiSef5YCmhVYbMSlLi0M8PU4E-L80wfiRULYLL2e9c2rkkQlo-lSbC3LF-0wDy0AXYxpM8PP4eDTZwShDRH64gRQpRMbZulgimravtK_C0iqT-XAKkwW3xOrLyLK-Uqmy/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

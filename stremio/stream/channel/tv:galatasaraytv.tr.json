@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Galatasaray TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/GNuZV97fZWCC9MziJAsXrF7CXw_7uCoDqwb8ymgFXSUaRd5zTExLFnyXhOFEg784T6FriowiSXPuvecc1tIlT6y610z9GFqxP4qmknd1rFkJ69uTwtXleZOHuUwmWEKhffkPVkWkXlAU7s3KZ25KS_5Yu7FvUG7icA2T_ixlVjdTKO_dqhgaZa_MPfPpkmy2NphwEq10xLLtzRRIYYvqO40TD9VcqAAC2DkdYAnLwMuQRzireXcOqYA1SuJmJ6mEd0Xo7k4LtWlsx7NF8niA8QSVtKdQIq18G8bVSERL-BRC5sXOY5T0J-N55aWM-q77/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

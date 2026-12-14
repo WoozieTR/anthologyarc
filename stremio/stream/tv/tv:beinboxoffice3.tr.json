@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "beIN Box Office 3 [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.156.74.190:8008/sunshine/SfaclsrL6D5a5si2WlUKm3YU8mvbl1c2IYqA5d4JK3lGY7nzV-KUw0Zc4x45GE26wdrkNl598tebjKsnmATLtKKzda6iYKxYCTl-OkVFoGG9tl91BSfNCmzU8rhyPClUdn5jViT_JXSqCHg03Sf13ImC7pPQpmF8txjnrmYQyJVTgoOdKlZqTOYAozVSch1BGcVK81Hn9Llz2e6VZki7XyeR5jjg1ku6LGiHww81Ez9Jb-BPnelXbpQHv_HJk_Wb2cWcXFbRJPSmcYyAL_nBzXgRU2B6iyzMNTT8hRUItOKFKPcZsxLQxWT2Go22FMb9/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

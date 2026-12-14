@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Cartoon Network [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.68:8008/sunshine/NwJVUXxClfbJgKNgD65y66Dsn8KdB8oyWWQHPYGuhDDxxpXREksVVJjP3MFOxmssVfna5NP0CTbF86Ezpek8WKP9UAD8ULGeRdvko5mDCkSIMwn6WKMjn4be54NVObz7FiVNAZDTiSztyZaUjrLDMowpSOL73YTUtePIghBMbFF1mDyBdxGe7yl4_yOq_6ajRqeMFdpQK717htHQigqEPSQyLFkEBRP2kvMVwcpjulpKK7ZUQ94lNY22MdcDm9HLKM7rAkA1EFqwKlr43LmWt1S7nSLXAzDW0HbsxDpTmr_i6v2JMjJ4Nep7Z-rQ2GyV/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/GASpNXvytGI47gWzcC22vKBC-cafXRi9oMdE-RAhOlKkywK73PO8PzHt917Z_2_XkDHyyLpiAeGZEwn0YzfU-A0-nEUgqBY13bLijFroEMK7EgyBF80IBYYAYjYewrdXKwvu4vq8sfVu1z6VLUcNpNuE5eadXLBrBsqo-xwhQr7xk74LQMYPfyuXCM8uIFSXx_JpQQos5PxG2DdVE4JmNISk3et1_9JKVnGQdLb83XnF1EG5y2ryAG9d_5PRIeWQeNpT-SHp5QHef5DZNg5-f9TsejuU7JvtCRjb_VQgb2UPLElHt2ZdM6fjCbESvLQm/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,7 +14,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Cartoon Network [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/Sh0jIPQ3IXiRm8psW1D397onPuCCRhOZ0Ht0wSZ9mUWJiW9e1WX_h071F_SDLUdX66o64HGzuYSTPUYaPQHJ47HomyTmSpWbQ_liEXuY-SC5HIndYMucvO8Bo2Q-ZCWnsmGWU4gIs5srMDuRBI0xkpMaRYWH8hGQuL2YTF2eF4xcJ60iyj5z6r5zmy4WjN09iaRUajZOTpI9dmDRoJ1cztykOSEVAnDMiGc2UL3Vmp5cuJpyfAVzd7LBfMLe07_A7HZdizrfFQT7IB7jskWH4dlMFXyeYsG4WiXrWyh_DTgPrykC0reklP3zseUebIt6/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/u3jzZYwVMcUjCaNZIaMk03lTEED-FsdFy1v9uQdB8l75T4IkASu5K5VA7Q_HYkFrVvI1kkZ-UFFdkyVNH8DUNg4cls-GhPUPyzYobf9e5VI-C3As87MtaYiqNLLyrkBNks1Nc1mlodDAj_iMnIL5ydoljpNZldpfmwHMaHfjFSRIS-hUgB5eBNMtQkVNIL8cmzw60EWubKonqlL-4wQgNXRI27lLuQQ6_IyzUH90MdJlQ2TYLnJPYga-undoCxoOfLfTxcrdP8RJszselhopr6oQWPUWIN3c_C7yYdFx62BPvytMvkuzqNhtzp2LEm5i/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Cartoon Network [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://138.226.249.33:8008/sunshine/nIuk1DrwboGBLv98juIHTmgiGQib7cgufPqJmHbQuUyl4fGeUEdwqf8XRPWtPvt-gLe65ZUjvBHJrEuxs3VvBCnJMlFjm_iMd2zeCTQhJT5-2PA3QlGKMo0Y9NceIzMjNlprMt8XOVTPYVtUSeQl-s5OEszxGJGpiEPEjSUUDsf4VCn8JD_obKTl8XVI1JYQTS_v19oY-bS_QvOS6eIdUj7_coDSE_yklrf7kjWBPKbtpMm7zCrWVqcPoWhb6h1TCZkxTDzlP0iKIBqmmy90u1iyqsapDWJgNBL6A4LlA2ZbDglcyGABp8g8Ab8JKwWA/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

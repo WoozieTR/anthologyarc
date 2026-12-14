@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "A Spor HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://138.226.249.33:8008/sunshine/eTP0hx9_VxDv-agzb36aLKUG3aBgdrlbkjgAU7kRF_adaskDZ-nAIPRJhzsk-rb0wHKNkNdusEsckIGPQuSlfhWIqrOcb-f-h4dzFHOKLkms-3jtVZpmhAUjVaprscZWGfViwYHqRaJF3zFHHISZyeiFG5TPc1q6H6bavtTLHIfIgVSpdyfP_rXJfb6r50MmsDiigmp6nG_fGI12WXRejLG1Ku8FbnwGYQVJxrorw2XZUVJHseeob-JsCSANTYOENu46gDW-FEwZTBH9l5Lvz33pTv4FjkRAbsPnju0WMzG4bRU1XS8Nur6168_uTzgL/hls/index.m3u8",
+      "url": "http://138.226.249.33:8008/sunshine/9k1ADNrg49wlFe03DeQ_ER8H6Kj43VlrwpSRyGCwSJNxfjFkh72Ezkqdw14tnysCPB1Zzhbvh0YATCWV_OCppfcDCnNRHBDhPgdYGTl3zIdQ4cLERJacmxaJ6O-Vgy5qUpkVwMwFEdJfqbYWcYpy4U4zyv3FYkk-lnz5hd5BIltJtneggcUc3KaxP8JZ-Fty_zKzsfy2G90iukLNCe6LOPrfOIMuO8Lcfs7QM5zM9e8SusGT6Uqzcc7syeEv9Do61rGKLV2osEj7fgRIzBhjT2JIsQiBRtf61DN5hHU9CiHGCSPkV6Nr3RKDEQ7QrZeZ/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -27,7 +27,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "A Spor HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.156.74.190:8008/sunshine/RAWF8Fd17BEW5wn5W9hfxCiL2V4nXCJuUZNWmGY8c_iw2ngFtenzCn9AfYpipakAmhQBSX-y2XFFUbyW8NCvBS9oLArPZIPkqSoaf1dosqHefoxbsgTqS0re7iIRGDTh4gaBIMqIHK3cuX1IRKiRNbzt22Sdw3onRqq7gUgqNkP9gOvjjApK_iEE5-Cnp4DL6zlegCvH0AQmG4DMUS8oyPMzQt-GJQgdpjQU7_i_VvQu8yEUBCObY_m7HQ-mw1o6CGK9yvbGlYn2jFXUcOj30c4VBG7QlzSbuxHvWp-DjIC-zzR_gEUNmh6GtaYxkiK9/hls/index.m3u8",
+      "url": "http://185.156.74.190:8008/sunshine/OnCYFzBdvJAuyd4gINlBxOUjS4SSSAQ1KJEuIqTIF-_kDo_vcgkBqwpUB4jLHxQCFpPIyMhg1EOq__1G5zQ7qBFSbcMWrsMPjNZHVwrgPoEVkDQay07Es3XYAq9jq-rF-_cnlCBGAQ3DQcmqy9K3YiuTuHz5MRc2gBcREHyqM9AGHAq9wICX2UQ5M-j2k0xgV6ZNexJdK8gr7Bx9WDMuY9-cPSrok7scwT-cPom3Xn-FvVd8Y1xsuXdYTDc3pvy0WdiejOCwtGpP4vLmEyqixnS5hj3xpEjXaODwv1xBF9GTo_mL2x6t1QWNWoxIyF7W/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "A Spor HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/hkxc9fIdTDx3CV0zA-UPMMpcpMGNKnh-DKM1Mps-E3ysdevDAW9d1Gna3ytZXYTd0OzqlbMA9DnSbxHq8413e0AHMc-N8dzb0RsQtJr-r0SuN4ESvwJYYj0ui7Gl2eiGiztFgLdPmDx6I5uBnUkdZqJtdItZuHYxOmRDmKYO-CJqemZqJzMfjQxDG3P3HsxSP2ZgEfG_j0svdE39PO--Mc5fXrUYL5WWxsmUlUTjcUtUxs1ZSUTddSuIKpiCgCh_lA1L4w3niAB42WH9oxSbpQkk40b8rTHKKREyXLFterL8OyuGHH0ppzmAx8ocClGh/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

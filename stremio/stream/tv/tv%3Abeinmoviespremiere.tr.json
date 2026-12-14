@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "beIN Movies Premiere [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.47:8008/sunshine/wDsw3il3sW93PPmRu0MxcoXD-kRvAe-zKwx3dsZPByeICl-X2qjI_Jetc-xKOMeCLN3ydBhUcR4KGuzxg01u9KTfiFbso03Zov76jLtkwEdeCwEXohqbLskwAsUuKBjQK8m8Uj7qhLkqcM5vQKGAzasFfuAYbsVeIsQ-q1BATp9BLOh8E2jM77hhoP3txf0KJKkhSlXvmAMtJJGurh-ERHieD-PJzXia5uMYrJDEPblt5RoXDWL01PSYQwki_-XKkAkZ1pXuIFGMwL9_17geKZbCRXXrdRaI_AYRHwVvF_R3KnhBx4IoJm6QsGdP3Tgq/hls/index.m3u8",
+      "url": "http://109.205.187.47:8008/sunshine/fQlDb5EmH1MbIPJBRY0xHy-aPwH0aDb9JQh9Hlkc21d1eUp6kqgyRRlwS5vxPSHqrymAy4sZdUJlR3vGofZkm1WkdW1AvbLSWT3dtC4y3nI_RqxZ-HzIGj0aKmf9SxE-54bTwnOPNkOfwBP-D9F8T8xVqQDTHNtC4oVGeTYwi2zdLhySP7XrL2fterzHwnXnMokzLdyqmTWrCm_i_DKjrLqQ9c04mY4d6hK9OnRL83UcNA-aLFu3Xej3ydW_4_QBfHdo-j7-XmBXyTO8Yi6NqFbZb-yEmeQhNKfzxs5F15LnfW17WqzieeDkaovIgnPq/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Movies Premiere [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/e0nqjua4XA9I6EjdXeZMzusJf0bht5ZXrZn417OSAxpxbZn8My_sxJqgBKVHJhN0veyvKUJ0dTTXKh0RkoFgiGtjn-3Pt_t7cBxoDonM3RWBKsALBAMHL6cJmmu_hP7egG1vT56Hab8i3HSjXUK3HnfzwpbA9g9dTv5A4Qub_QtlJNjY8wC2dlUFIh9vo3rTbS-aYcX7osDQKQRTedSIDULLmDe8WywQh-3U9ikUXcbAQWD5xxiXZ9rSgr-BC9U1VgBC5zwx2IgPFZ0ZQttnSKvlbFQGuld2wqiHTKe1DpLmWMgQF6udeEVnj8rEaq1j/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
