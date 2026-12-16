@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Proturk Fantastic [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/bSzPJm1Wn89BZuqKNFKByLNSV30NcInVFAZOu49J5yYqj_gfX9y9tGB9JuteHxEYvcmSKwwH-RDUUFsBvKh1yKM50yFFSFKYewQbwnOOVwsQGRk-oHNa3awfO27TF7OaawGE1w6oHY32gy5u0F7KTRIptCMSNbMJ77ltDot4Dkhp-P-sc0rNmyQnJ80p8VdJLXiBymJu-m4dRGK35rPFgmsGhwCXipIH_cqUGfNP9_GUmwUifMSIyUEHpnvRPzpf1G9DnUp7S_nKiS22dHaZLrH_6bagKz58IRMsYEnfSOMMDglpVee4Q8M-LrZYPA25/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

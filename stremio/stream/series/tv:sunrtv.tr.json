@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Sun TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/L8sp_qPHXlZ-XwEVTTyTf90Oz3a-71p_LOn0VTgpqRvg1dMELtDWjTVaakMPfWbtr3odVIzW-i19kV5SegDO2bTRZ9VKpYhbKEe4tC-8_6AGTbXdm1jsOi7ALVzWqxWvvZsTW_XKXgEl-0hPL4Jy0kZUnF3v3SKtCf4Y5dw6Oh-QEMp_--Us_3Lvbt0lrKpN2_HVygKf41b0J9sabysKzhd1wwSCeu22MKwm0bwJBJAwqglwAvaMiInCSvaoQWFqpztQIq1MKY_857zLeiFWYNURWWOwNbFT-E15N6mszH9nbenqz9w6x9nPE2mUoZNY/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

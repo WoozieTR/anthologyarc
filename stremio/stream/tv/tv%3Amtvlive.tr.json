@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "MTV Live [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/ToE14PbyXmnP6Gh7Q3mUKzX8byO03n0dGaNNMxHqYRe8mQe_OLY8Br18jpEBgoQu-9Rco8CKhfVmjw36_NLtskXNVAoI5D57A2-6gsOXleqZkSyBpTjq8NnZQ6wXcbxZfgQ7usSHTqWrXLnufTwQqyyMv1N4jZxIKvp3JLDT-oEG26mjCX0h0rEax8TBbJYtcYcP7eX5QIu5gA7ooeriQYL8FttD333v5HPyAkN3M5sxpgGum89CDZxwLOsmX0uL-y7yVT2GtBnBicHzyT_mBgNBOxIFJwmmzv8bu6xnnjR9IYVfmfI4uEU0_-t47xl-/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

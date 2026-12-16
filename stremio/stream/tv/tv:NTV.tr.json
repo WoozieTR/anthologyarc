@@ -15,18 +15,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "NTV Haber HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.47:8008/sunshine/hXx3cK4_nTwNF0edV5RsoQbGtstehGKCuHli8GFLdjW8KCAfhtA6rPaMCUWAAvwtEFMiyQKVfdjFdWNTarkwLquAFwCXr8GiK3D63kohST_Qi-Q_-knVGtusebjpfKRqrh1pZG4MyIEtYP3kDLXbYjsoclBcnUmdrEZmu09kzJycQLqaXQ82gyYeGul7C4nNiCsL3-O-UL_HbxWs0Jl5CUICRxcKB6K__9lJpdBQDshYeANLr0Fgvo9i6QmY_6OKQHNELKc5FoTVJWI7-9rhzM3PrT2jIYpRiQIzbF87Lj6if7iN5ctsNPmuBX6nwey7/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "NTV Haber HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.47:8008/sunshine/IolboUi6eDQba_cLFqjvsl9qy-OaOTB0Y-4RawJa7t14jz4iuPQKg2rBAQjLIGcbkvYgU5Qdibj1L0Mh2rFiAoXXy0ZN3k4y0kQOhyzxSg9cxQ1QkRWmKHWtHIycHb7-nN1yhRUeAmHIJvVmfHxRYh3l4QHDoC-4vcXfpFMHIpF4cMBXNUxueIgyYU27a6rSlWEfMZrR7zrewvMFuYs0YjJjGGFT7JBFIwRgDC4dkPR6h51orsmqIX5ZOvThEpr857hgc7eBqFgW0UNvFofaLeolOA2zD0Eert9wtthuj8qg41t_bWkOdXf2x66OT9KK/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/lhusgc_9wrKGH_JkbMM-crngSNISTdEb6jYe275pHyCw7MbPfAv8P-RQdFOF3scqhBd6SG0ne4f0gURh1aRop5zdRQbE1pD3UULQfmdFjtnJ2ZoTiHl1RYF43ak2vATedZD6KgJzLNueOKKK8Ndx35EA0bEairD86OoubwvmNv6KtgXfN96z-yaieAUZr-rbfW82EcjpJrpEYgWdwkn7P4K4Rbr9lBCrsGOnV6nPfwPbo-LdwjdsOEpzAQJwA_Teu1Wtx4AIvPfdbmCac7PTYPwgCkH8kwW5GCh5avkKDLD8qibP9aMcmN4w7Ag1w8LF/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

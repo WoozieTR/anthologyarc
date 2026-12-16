@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Ferdi Tayfur [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/GIP93sbgV3be59x8GGY1YTfUZ8tSJ3vQM6aw5naTAQ3M2hFe2_-xIS1XcrBeqL9xK5G87Q1MkYakR-e3KUPGQ1Ihm_j5j9CdqoVBLNTwRg3F-tROUn69rS3i5WZ05ACg3xvac22k3ixEi55-vLTT5UFKlh83Uj7Jvk2AAKPpQNTxSkc7FG2a-Ckjubi3IyDfmG_2kYNMn8O0sOX3763Kj5xeopfHaRuf0LifV7unRzUpMby16QeWm3SgLnf-ed2Ca60uy5ovqvmasHbUaN3hCC8OKMfs-3T9_QL4AHxjwE6HoMVL1ZePT_uPEECobWTP/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

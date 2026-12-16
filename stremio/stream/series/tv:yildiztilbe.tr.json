@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Yıldız Tilbe [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/xYNvQ9tu_-T11Zw_EO5qm0cZOQLOFxUOlME0XngAZkx-qi_XkGEMnIZrfoKdcVIp61C0e2l4SgorGCzgsxi3beW03vesKhrn6pWv4dZH3mCdNpa2uHAouiKxhbyiOY8BD5t4DsvAJ_mr8YUY-V2T0kuidN5al6xOhISC4Ay6WncUdR7Xec6q76PpCvBJ-ykPcNl53q49n8YlZFINtKrpcQISTV3Oxs5VggFvY9Pliq2toC429lB8WAjdFm31PRcjBlWKTKxmiG4nEz3N316eYuHSAomS1nKYw4Rtu-PPUXyI70aGhX2rMmXoo589pXYa/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

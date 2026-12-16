@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Movie Smart Türk [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/rnYdu7ky_sNETJ7izwCaXK3QyUTeg26RvjRgrUrwaxQAMVfjW5h76QSt09bQWAs8kklIWRo-6Nege6HEmaTkyuXv51SHxS7CmhJamDU2A5wnfKVo2SjXruXhIpPCZxB-bvWhB-J47_RLKJ6KK3FmWUlIoGHJNJkISG0KW-1ZKq_fB10N3HxPORusra9X-T3VPX0DHYluRWbZtY18y0cpas4VNsAvlSRLuarrJ4-Uh8_SW7TBu0FPBrTa-kmtNFEDNOmzDmuUe5gu65a20g8gL6JKazzTHFFEUDeeqLjArgfD7RA-uTyOAof5m294IdVM/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

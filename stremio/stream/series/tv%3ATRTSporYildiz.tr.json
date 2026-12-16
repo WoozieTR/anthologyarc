@@ -1,28 +1,6 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "TRT Spor Yıldız HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Lzfd3hA7ttsS8f3IDkZVM0W2Csm7wWrDtqwtFoj83z9rxOshHG8OlE7ugzLKVJ3Ywob59_wXwEJ26l2DMPhBtVtlaal319F3fRbidiTmtlpc0Q9RFKHFsS6hk1wiB90Av1Pj7cBrnaHQzENLHi8H09oVwVsJyy-OMzxS_IYEN8WLMWHNu5Wbd8h-SXcAIZR60v3dUBc4WR2Vg3CKKy5pXaA8d1Awi2IQzFxsl95Nm24VHCcSP8EAxnkww0WV-PaJy-6gBgp5viQ6EuntJ6yRFr26ar4edcIjsX2Mw1YXuWVDBBywa9pHwwLZObo-N252/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "TRT Spor Yıldız HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://138.226.249.33:8008/sunshine/oLxHGXWdIimo2B06XvTEuwCwsZ9zi_yXpJ9wCY7eWBlSWVBXQ4N9YJGeHqWfsElavBo9rU5WVFmgnJXuqPk6dU0fnaZvQB29sQbu1K9WOr6xHHKTOBGAzfqXPnT_pHtBQx-HjPk2HEATaif84H1D1dCnChN59z587t-oJLwpcMlqtIQYOwoXm0XPprWKGC7vfmc2uvsfFVDEBQKo4fkO5QbjS_-h9vEBWCCSu8v9rpP3fGPm_DCcjM7FlT7pnv0niWbgzf7YQ18q9hDEeNHw9pMnnrcyNL9zmdgt-FaPB73WX1P2OI_tEP0ro6pggwET/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "TRT Spor Yıldız HD [Canlı]",
       "url": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor",
