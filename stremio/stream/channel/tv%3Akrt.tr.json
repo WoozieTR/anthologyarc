@@ -3,18 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "KRT TV [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/IukvjVdz0ibHdlZQsX7UbklYKUWHXvI5vYvSCACtY-MaTGB5c1naj8Vj-jsrW40L5MmOIea0bDo4COJUoeloTjL4cf4xcSQwXSBdoKjt6mIcJ3JDxcH61EeT9kGwkxL2SIWIdGHDxrcocwuuvkNFddcFQYQFW2Snpj9u1T6pLHVG3Txrhf1Cpj8lxUbOru8MgZoWGQUD-rtXMRGZbaIBFCi7jceW-dpZ-VFRRP0ZVDpHT2zYMnykNg50ySI5tVy50Nyflw-t4wQUV0R5nU0gUuKInlr77NFbCNOJoAVDqS5CrWjBqJHCaIQ-kcW17FQM/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "KRT TV [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/rOg3JvPk_dmHOvioxEKvT-Q3Jr8BLK0J6U0XzLu8DMOABXZ8YgL0qwzBPYif-BM2lPHjfLWrHDuxUJ-WOJbxte_ld-LrLP07AdDDu2Pl9dgBtPk_gRhXjA9b04mk-u1Mxf57d3oPf8LasOzx694nqDekCdZ6xVDsP5rI_GUBLDT5HwUMm4f1hV80ANcRIjTb28IdAADF624kylKWOgtLiwSaBtMW-kvxpasOS9hwoJrFXI_f3knDAC3ZZcidMxWJmMpOKPs2rpDS8j0d9BmFBKk9SGKw9yoKxio_gRZ0dg-T6sadxWlL7staunw7tmOl/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/TeLZVRKMMqcmbgmm3AIPvT_DqEl07eJANfa7KFStBj85v-VixDSwJ3dDjVcjQhaKyQG8X9Q3aHPNMl9LCjLvdqIFNYjUozJzm2M-FoWUJ2GY3RTAybNNivnXU4zMerge8tcwWXCkw4o5GKRsjSEFqfArDCsfG0TFhbo3M4kjLZeyj9FHv-pY2cZsjdrzO609cefXytrEbLSNXttDGQlpt6hRDjjaUIqq04PbgFzSMrQnF7ChRTtCgNNWE8z8Qq12cqtSOXq7MnhHMcQOANcdvtmA2sPsBzZQXUOfrwKu7wxAIeDGlSI6YovPj4rh2nlZ/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

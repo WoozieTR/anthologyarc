@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Sinema Komedi [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://109.205.187.150:8008/sunshine/-_fpIrkKPZp4IsJL3g0sY8jzappka-gRq336gZqQKIVblWTLUqJ2pT0vL0lZa84nJPFOXZBjxtoo0MZhxMF3e-Vz2fxLoc1dsnCn0-mZ4uqD2Di-xODR5n24gjxl8giEU7QOhnVJT2wzsINhYgCUwGacdefLZPKAn73APyif-gLNZW7If49dWar1IImsn5Z2D8uGNxQ-r3OVN5xC3vJJ5EfEblbUT9fB36bXRoY7I-ka1aGcneec8MdB8A7BYuubM3zSyqTT-bmTDCebsL4Rjik23G3IwDU-T6wB_wPycIxv_GufWp7KZFS0oPzL7w0W/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

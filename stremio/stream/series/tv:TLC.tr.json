@@ -23,6 +23,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TLC HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/gid9X7gCJJWtVf4yXM-L3wpOUHgFlr9gkIQOgSlPsUnm-zvzJs4jEncVmp0ebqKKGdmCCtugYVSDao2JCQmWxAeYL3bcmw5b4jNg1y6zPR8YzhOmEbMWSrVTQ_Wb3BTP95bNG-ib8deAOb4lU7GDQYsGZXKdhTwht2leM7W4_Q_6uBHtYMZUXSugVbX-0chAoZja-LMxSAbXDVFeinyCKVqDlGteDRW1ikUmYHyORhYkF_qRJYTWfwnnVSpoA3jwj0GqumZJBRIxptKeGIbY-BuvkCcC5kh1jOtthp5zV0XdDE2lUxmhRUM73O35YatB/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

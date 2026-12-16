@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Series Sci-fi [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/fO_x4C5adLaIx0M3SHSNpM6XxAzXqfbl5cbutfBH71g6cWss6mYyeEv9iRcUtz0P-sBqNjwdNFRK0XoYGT8UNjkUZF-iDp7gF5pH_t6yq7KuGS1dWgiLb7z5x6PsYkh40ezOm-eDIsFXlt98prTqbGfmY-vWtL-Yk3S1S8QYhpvrobxVvNjXYXC7bj6MV796Hk9PK8XGmnnuqKu4dwZE8cu_m0MhXVNfS5DpR8_A92a7gMNpmIufj2OufR61K1OtNa3ZwOyvzedHK9CmqX76d_bpUDmvTSpBpaGvOyTdxnwJ9DiSQwO8fjwfiaOD_m3q/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

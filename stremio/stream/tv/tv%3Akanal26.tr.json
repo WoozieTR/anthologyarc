@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Kanal 26 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/qKVF4Omg6FspIZ9PJcs0ZC6njyDuYsDNfU0yZcJElbjdrRrGAYkmkaYAnETxasUj2UpZVmiALnhYtEf9nlh4YNJlMG_1rfgWaoZgOGggq8lyx7hQum4rhljUzrT3Z-bLbFOPiltwSTDZRvHIDWgT4R7zP0i7meKDEGJ7MYCrWPwKT5VRTDiW5uXaMj0grtQZjA17iD_ML23Xbf4bPQVZl2VYXBXLxBbEEoQMz9u5Fz08kIFAtshEANYass9DjMY_z8Gi5z0naeWNXqbqYeoHqwjNApVgN6NgscrGmWlqmI_Qcz2XKCGbQApnH9z0ibe1/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

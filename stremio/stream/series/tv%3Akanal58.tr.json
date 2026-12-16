@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Kanal 58 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/rEcJFUF1Yo_S5xy1ALa4VEfx9_l9a3Nj0HKKsrec-AQnvO7nafejV7dxdO1dXT043aB7QxZ6R8eynDrqIzzZhLqc_LbbbSy1_9rw9jHhbIdcabd7Cvzy5kEHK3zDdiXt0tr7bI_h4xPt2EqJX1YYA6khwK_0LUCicNM_i4072D-1CAliUItHf27b8QtXePPIlg1CnnlkFOFk2NJmJidU5T8L6z-2DyCX0lSxelwvcMsa44lg39TXw7VKBIMY2ph7hUKGLpmF4-0jRX-ndhJnpaA9QLDPDstN6sdmcDWeiJXAPK_eYtwZj6k-UJQssVyY/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
