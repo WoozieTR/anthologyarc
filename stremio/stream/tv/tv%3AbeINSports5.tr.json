@@ -14,11 +14,22 @@
     {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "BeIN Sports 5 HD [1080p FHD]",
-      "url": "https://ds.s4r1tss9e06500.help//b5/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.s4r1tss2e06500.help//b5/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
         "Origin": "https://taraftarium24-246.top/"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "BeIN Sports 5 HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/1I-X39ezAy2_vD8lxkarKboOgW5bXyyLHjn-Wud4pV6tblPqh3QioekF4x4AdbSRRaZLt26Xhi84SxRm-bG-gqrr7yH3tEVU20KiwpdwLCBlIYXGTkbuFeEFDMCJqxrZdeSgtGWxMVQyMq80N0CSC-XosTL0i8vb5ntD-47gStnku5E7SfFxo_xkc3GOhN6nfGaj612gXBX8N4JcdPy4LT-JcmUYuvd2t6LJOzU6X6c8cyAs8ApQTM0vkx99eTB8do4h3zsE7oiOjbv5pNo5Mjf_8J-8SzZfgYEZtBsSN7X0EMPCVpN-DBElSiYsLxEC/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

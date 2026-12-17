@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "CNN Türk [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.140:8008/sunshine/kjWDc7nP4iQbvf_reP8CjY-SrdHnyX84YAXAFPWnVPVWpiFnKsIfVnwkuE4Ho0mUp5PAWEDdn2DT79_mv_fSexnXgxACTvRSoxkSjahqkYJAP2eXB81wntKxiceUcSR9R27xBtoZ6cUpDjmrL3btZk4UB2gQ1IfhVAXOyksV_BudNiq0uP7tqLukiZkl2wpt8Sb3aXc4l60lT6Yrrq1GCAvFUZY4RNmGD-Ks_zdaDQS_YyPCRxUInJWonLoJAWe1O_rd1lRPeYs7yRXBxQ_RQiVTC5Ed9C3UFh--WLNTHQlWHmBte8cQiKT5_7wvwbXR/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/XBp3BHnSphVd6D6AN97lYvukhuILl58MjUSxQTIvU52OlBBKmsdlALSBcbRzaVJP06WOsuMiNQow2pZXRqKl-VWqAAkVcc081yepvlzfHCSM4MIVy7GEa_LBj6MoBupglLx0z-E3De8rufdynjk0FZZgxey3-MfT2CarxQ-XQeZbUn2FP5Wmv5PJWoW-ws59fxez8BS5mqCZeoqUCLv-niwTkhEp_cnSy3CaBaw44nk3wDWaVnvRjzjtclGcpIxiuzWQOvu2iujuKRdVDYl2vA2-E0fEfn_tkezTEbzF4n5k8PR55GdHtH-VFTmW1bwX/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "CNN Türk [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/GKDhao39k_YV2xAxbMlq4fZIUukJWuywszoNWEbWY893HFNk0ApO-sp08Y9A3o8KCvxrfAXPT6p73-t01loev2fHSaUqsLtJpi2ZAbPzdaSOU9RH_MJjjujMYai6geWkXm_cjtOhHJ3JRGhFTwfpSPo2F-QjBNCvMe9gJ1GI8rB0Z9VKpPU8QgQnVbe1Z33PUuNf8LxeF7sG6HZsT-r-b4BqhckPFH06bOL2gwFj9vDonmiKsb3AijhsfJ8iu5JitOTZxQX-7LURKVbSPlwdAdYOOOYRaM9tJsEoaOtknUcOd96ILSh4DozWLVFVMqwj/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

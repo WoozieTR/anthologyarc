@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Rehber TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/QWC0nFiO3_Kb9fvnW0XNaIkQmy2xj--g-2cLjF9rQu3DeiLOOKiM84EquXPEWFpX625G97C0kXHRvwGxeg0Fs2VnA_aKcHogk93-7aIQObnPQWG2ZTtMcOK7O9Fin3Coc8V6NhDjJVbHobdoEyFIP5AtZaHtv3AGwDLw0WQWnEvfZ6erOilN2YhX5cWXiEkIavyC03L-YV87BTTLf-wGdPsN4ffJLQfopq-k7kAQnh22mu1rxssgTsJ_XpV-_2DmFxCvKemHPzh5u0wu0AAxUuf2Q9Ii2AiFXGgiHygha_fEVTtONos5LE6LKRTsMHUm/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

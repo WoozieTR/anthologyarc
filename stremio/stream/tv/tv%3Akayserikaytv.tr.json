@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Kayseri Kay TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/QwW9SRdGJmcGpQm8vW8ILmdyPkxNMhoe0x3iPEtZKttqBwDeHlRcQv2QPJ0uhZ41Xks6kDi4ygJxtObanI42vlq33pl9rgA2sZ4gRz3WD02zZt49RNP-eE0tvAm_pPFDWaqKURN4zSu_x-Uh8TlgSi14jwjGc3_LZC7xSpR1a7wx7imPN_ymp1CXLclZc3GZuIbTDUon04LjsAOG5Qt-jxlRjc-AckFrvf_GanEQNPFLlpXlnz-7sDiCOkC6nVNX1f9a3-nxqX53LYABI6ScTDHUBx1sIUwhBkmjsPNotE4e-vq9TKIdlAC_Mpud9KMA/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

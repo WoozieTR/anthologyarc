@@ -11,28 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Minika Çocuk HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/PCrmLZFUlBFAp8JD4QxZohfxuFx1xuLFGio6tYg7R__31ljNbThOpT8-VF3nla6JBev251Es26DmK8NvCrhx5zaiWJkCRmY7ad55MxhQ59tw1F2FyEokKcvH0p5DlwJroy3Jw3yaw3WBgPcMgAuKKezXMIo31x8F_Ch-8s1UOu3AaLfqQedOMD6Oe0YoZrq4dJ3rGaLUHHnSrxIbqeUZ_v03xkpNtUOpH3ckRMex-woRGDsaxz_M1hPhpaM04aJ6efYJ97z3VShmial3xOFEEm_GEGBBVTEa_sjcHMfVdN4k06LpRdnAFaO_JZZodr8j/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Minika Çocuk HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/WDxAbK8IigL7L-TscFCDXC8-vAlyXo2ccs5Ka8B84jCboHnfN4tLYDYScK8TMEZzp0T-vCKOImjj6ip9o5nrcvnI83dPVCcu9Xj6JmCnSj4H6bK3uRzo_SOgYYYlIRHJBMb0_DZyVHE63s4DX9sZRL6hKNPUPb_L1sVEaVwjxrlvWSAm0bcRM3SbW1HWDRp8kWnTlED8ZaF4yan3TDkrmUn1FceB5FquHSrgbkEITDNtjc68l4xY93f48mNny_CiotFJLj9YaCARD9t3Bwkdy-WzmFdIKdwyd_b5B4wvd6CckNPDvzpM819sk_-KLJkv/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

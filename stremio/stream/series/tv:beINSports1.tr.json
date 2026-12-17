@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "BeIN Sports 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/jfL0r__cRoJgt__qLuCcqXh1h-sO0nTYxVCIbR6e_CXjPaCrNElZI6EUGlm_2vW4_Ie7XG4dx_aKoxUEY8lE9IAB5nXjJypd_aiN1iuwO1mSQX_TXU_mf042KRrfUpjGM6n1wLjvE-wp86TifoU-YgSGd0PNRU9Sr0wDZgNL6fep_BCikWDH6wmuzTch4zJrTaTNxSMLF0g8zacaV2dT-1960GbJbwh50nTwCUp9QITxy3_vzQntZiiwnSBlZ0Kuwz_0HDfBUE-ZZHP3Z1RgYtxtoTW0kE8dNPBu3PtdXb6ms0Kw4lqSva7CDJHOilAI/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/VZ868SX640OPmxwmyrW55UH3oTBPzz4o8KNOE7RtqA9tTsyn3tHK8ql1iPdkCWMMmBhUb30Wy0rax_Ge-xR2rTz90CfcbdmO3V_JA7ZVJUbp4jLI5iIf0s1FXdcva8zR8U569IcZpfjYPCnNUTUUxoY5Y8aC_dfd1Fra1TAhMyYhFaJju657Vz4aPsldPkrnp4b9SqCdpnA5SLWJshex_atfk9G8RHGlZRcpvYlOi0ikDUUubyJbNyXp4S4X5ZOIUUfePLZFixeXZZFBLXn0JGMQcCb0Acuj7FjlKj4LKhezFhbiWeUDlsjmMRh1zwpM/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -25,7 +25,7 @@
     {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "BeIN Sports 1 HD [1080p FHD]",
-      "url": "https://ds.s4r1tss9e06500.help//beyin1/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.s4r1tss2e06500.help//beyin1/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
@@ -36,20 +36,9 @@
       }
     },
     {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "BeIN Sports 1 HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/PQ30EptHVhJU8hKNfS3RYNWoqAdlXGGkUiLZrb2VVIfRjEh2gXwZ-1ncFOituHGB2v54wx7u_CY-ty1HXRT0Zfw3fAWmM_MfHzYY-P6Gqrr6A2MGEegXR7vPpQ6EgE0mKNq3xe5dhS_QU6rfa5SwKaoei3c_L59Pz59jR8Nnxsu0cY0yr3KIanI_gf1s4ThI9YKuHzLWNuiRY-6lAQT0ae26UyH9zvyCdS7s156I0WyxbXWwBLszubMtBgfQwIUixY8FUf0GtQL6_7SGKvdks8QQ_HHUa1C0OgY4KoBZH4lIUjZXkT2FouEgFwW-c1Y2/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "BeIN Sports 1 HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/XXdawI1ct2OBGVzclK6CuS9ZLOSehTstkqcRYUCLDRWOHXjFrX9PHGAdBbwSx9DCjFUT7r6RIzSmtNGXasGzw8JNj58U29M92GCAh9dBIVBgtJlz2215VVzeiHtMG_gMcm8BPDg1KKKmq4ENPTk2MScYmeDjMItZyUosUn1RhTSF6f-PwDvs3nhyXXVgxcedeIfahIQ0iF46da14RNWhcvV72S8q6YOsP1UKcXNDI_gUksXFPZ4JomJxfn-ncsssyPr9N5IcoVsDijGBFd3oFfbpzpiz7mKhTFOtO07diOpWy2wPKX17hxEHAOy2_m2r/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/p3au8cdMxtXFIiIFwg-pGCPYggKJf6wiQmjHcWmQnSX2t5JmtUF4iGyUckCYFujIV1S-ZI9Ky_DanJGdLlbevop6CNPsoZnZtWOj8G5G1i8vbZralPkQLkogsrEepMw4pNdEQTCjYMDxcYr6Rq-gmyhrJYuSBQm9bMNfb1UffGnmmHKdC4fVCKI4mxBlMOpVxRvqNQG6fly-JOPL4cN0ztD8V91U3Yc95YBNp3yZ3LjPvUkQeeWATJuQmdY2jhNz3DPJFB8xqMLzLhe_xSz3oxUrk9bwq35gXky8JjRQwiSM9-TI9Nn8qK3-5WxSajwv/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

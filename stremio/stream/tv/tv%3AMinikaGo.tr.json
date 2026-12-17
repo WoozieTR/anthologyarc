@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Minika GO HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/RoQ3ms-VUs0le4ib380krxuxfHb5C8-S84kMp0MaVJbgj4C6NVIrxQTMyTmG839Zr6xNhNbNxYP_4GrUnE6HPYzaciLaYLHMgVo7g8sixPgAgHofsRyHCrjt4ykgrJU_MT6mRx0z5-BhOisUpTzdmls2IiyKErR2xOtVG5FJpaCW1-EY1jWmfX69jJxtlYEJpKhpmpDXsYbvUHJSz69TWyAZQbtOduFwbcnlcBHiTZMh_GueYj8X3EhkdEf9FQtx2Y0GPnC2wuhs5nrDK7GAfEfObQgPyxKgIx9XDQyTsphXxY7dKv6buk9HcpL6LW1r/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Lalegül TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/14bq8DmeLXUEC7DOsy6ZAnHfZBiwu2uWZDJiIrI9LULRzffZIPYruZUjYm3wQESyINi4898umKOhGP_Uq6A5Kq6o4mUSDW7oPndoROTVvLmIc9I8ICFfLL5RNsigLQD5rQ3QATff7qlGELWqD4WLsFzKPK0cQrayAVt3wTVyFNLFoPnT5M3nu93YBzt6Bc7jZQ7wXwwak0GT7dw6dYvugP2XiXY3NWQNaJxURzmrANvTUYGUH8-mHxDKirBH3E26zP57f3_vq8JbQPxbZdvCmaBKVgtr-hGTGnMPG4JPkr_p2elvWGIXz2gYOFYPuokL/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

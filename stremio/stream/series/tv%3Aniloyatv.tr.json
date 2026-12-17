@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Niloya TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Fz4X857XXc-rJwCQIiqyi8fHNSLQqiG350D3vPlkd5_qMOUjktQIF3LLDAP4AGmR8DaiDDpT9S5CcGJT3wU1VLz9i0qUUg6i0qXE7evlu1LA7cPf1SSjYTGHq8UwakDath315LysD4yVtTMhu-68NMlPLOwf8TnydCPVJi-OWKRX7QG5jKuw286CyPFk-m9psu0Ti_NztW_1xdNOLsxXuIrkKTuKq9GRZnykYLjoVTR_iuBSZemC3ufj-bgfxvPgvCngWgz5Kz5eQ4fGMy2pablOh1UZChNESjQGt4xi5BhXyuKpxDekmfSoxPdAJe00/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Niloya TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/t-2PjX8cKTbQIzszwpDorFEYfZC3CCXkMtxIB0aeRvwCE-14sTwsY5WzkH5xTrDbuEFKd9tUp3nTgFqnQlPs_cgmHv6wxmhQ_ooWSIkEAodPwg482QWsY3IeoJJgEOW55sU-vYR98v5_nKL4reQL8r7QCsfblly9Zg9BwpYn4pX_AyR0WuUy5TbuVNmz1ihGT2gJVKVGXtGs58qty2Di4ouSmzYnCS5Dc9RbECvUImINj8Hjajvs_AkxEu2kPfRibucEkgNS4UprMqNZiNO602l0sdsQgxv8lqOiNA0jhAY6eZYJvMU5GSeYYbnL08oQ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

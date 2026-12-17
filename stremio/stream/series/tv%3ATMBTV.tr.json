@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "TMB TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/XrfwQmBbjYW0W0dkQI_sIDv2mptbK6vpR40lHpQymAAUGHLPeypUt6EWSGWhCJ8CpCxL98GE8z22gEQpFF7-fhhhJLDnpmukk0c5jntqei8-nUMIt80snrXpdwLDJ9EIBxZ1H_lXHmk_n_EKY9T75O_UKe2P4LveSPAHVZzgYJPkBmk1Jn5lxiqcKyaikUbqF7dCQlvMNiBBqL2jj5Pdv8TPrMCn6hTcQWXvEK5TqUr5cFRUVIQmWrqMEgOmlZTWWjLLymK2cIa4FSJC18fxfQPepEV-lR_Xv8a7seIjEl7aUWv9VvEinfHwy3-XKvNV/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }
