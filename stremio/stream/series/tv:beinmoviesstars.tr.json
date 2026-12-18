@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Movies Stars [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/GjDQkTug_bppRYeAhbzXHJLkTeBuW6XitxQzYatU-IpJdmOtVSqyBExRUxql_u9UzOYKrwjGH45PcTzeqJ0p731PSSgExWYDy2Ig7MJS7q9QgCeMp6jkLj2qbAqbxAIC3yKCa1kYOgyN38oMhvAjUp39_oQkOKJLsfdQg52qhJ-geZaxjaay1nzzYSFcQb_CVu8tmazfH3EzyhV1HBRBlVIWI4XWoiomkTuhRsaQNdPB0OBbMkY37j3EUYQhXc5obLQyLSAxYnDkLFqg61DKKUzIOTji_3cWfUqnaw1rKp4IDuzL-HfXkPS6bOmHKO3-/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

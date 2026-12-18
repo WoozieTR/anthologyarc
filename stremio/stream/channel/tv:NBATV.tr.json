@@ -2,19 +2,8 @@
   "streams": [
     {
       "name": "⌜ Kool S1 ⌟",
-      "title": "NBA TV HD [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/q-fNEBpORHtqWWFeY9DXQ0BJYzRpB3uRPD0IQUVUvGQMnvuOMfxmIKHu6vBv3smosWn0O-tgGmp7TdR18aBSDLNxdv-vGhabyTO4y6LhuFowVZN8PKFvwy3wlIXEdzprMHx13dJlFNdeneupc9bRFCA4HxlJb_zCJaU7S5zg2OVhhEB1vywtUZEDOcCtOPjJwVyDedVmoqzYZdO0t9yGHifNgkd5UhIF0rWbIPOJU7Vtnm0OgJA2Wc8na_MUIB7eSjfL7tnIaarZj40O559YXZYWuTKCuZnrVMZTj6nuuFjNK5ZL1YDy3NsJ3DKoDG79/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "NBA TV HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/8zd-V7r_l__j73k9xH7QJBGQC8zsI2caPGb5GmFoyZtm0rGT3Hadmd1iiWzHVeTKvPUK7uDNalkm1voOCmJ-HfJKXhIeMzBepRHDQhY7wNPJyL9V-SdtQKUtFdHAq3pZKqAJQXmoOYIN6pOndo5-UkLMmA3t4f40A-1TUa7UiVgmRXV9sWiHd0TyUCXG5msXsK7knd1aD_n9S6H7P8fulyCwKJqNCk88arFh0xO2Du4HGF1vUh1NI2YwCdOCNEJbYduT5azG17lXcNxMi1XsNpEFLNrqFEaLpUOMlJ317lgtRdGpag3-eEp7EvBhtEmK/hls/index.m3u8",
+      "title": "NBA TV HD [Kool.ws · Sunucu 1 · 1080p FHD]",
+      "url": "http://109.205.187.150:8008/sunshine/K87eQnI6OkExKIT1uV8K1N8ESVoXN-jGf6WSZKUsG33r_9cBiuV7BYHGNXH2ysxiWPSseatVIEBYXVhL1Z5Rxv_BpJO7u8e57S3SQc_Mv_OkCnQCRPahviLhJHgQP6mBBh4K49pvD-8nqOiwJGNRDH3qLrtoAoSmWkWGCITGWR9mtfJ897__BXb84nzJ5RwJKt3mswh_G30lbpbC7nBZhd5SjCKzwgww6_vcMhj3iDKj10chYglmJ2IFjdB6xrNjwKA-tQpcdxFMF2ciCFJgoOm7UmTYbtMhpjsrnC5X7BHanoon7_rp72xwrgjAFjWz/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

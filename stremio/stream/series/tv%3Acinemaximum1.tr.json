@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Cinemaximum 1 [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/HIKWZ66agTr4CDGwiuizOVxjlViitJVEcI_f7DWRDOHn3143Bq5fWKZ0DXBzRBMHyHZFdQ3P6_fDRlG0_kmy3owanRf7JqzaccatLK-XVZQ4YUoX1jqq6EUz1KGy_oAs3vODnaAta5tACy65Kfgj1pSpC-gB4PyFAWun4SbJwvXLeeRO0PXIFeXAU-Rs9UYXms3i7jtGt-PEavvudnIBpmfWNgjNKyt3NVvgz2Mo-xodIo9ahdr8C56oroKY0TwXGyIqxRM30HvGykPg8K5k8ftxtj2PF-FvWvtdGrXUakwFQfPZqb2Q-Z-sue8XujAI/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

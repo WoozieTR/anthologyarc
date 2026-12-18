@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "İZ TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/iuounu4jLFUEzlcY4ZdRiDe-_cyjmMECGGtp2Nb6O1z50MeDRPC_rEwudW2uHUGSz1cF8bwFSFL6nwjUYHlkk-ae_j52hUmE2CmiOg15oOB5SDIgBnrg6BcZPXTZMDLgeMZMuvkbsNZ_BM7U7vl8TXJA1GRp-S-9FWAmpJnmVUts-OnIJ7NGEGCMme6suh-R_KxbgbL1KW1E9jDQYx_W78Ev_L_z7D-GoupXAvnOTlzw-2f7kSUZa90HDv6QxHbIiMm97Ie6nDl6c7NI3bqyH5pB_DkffCSL_brCMvC_ATnZJOPZ68kEXY8TfMijJwA0/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

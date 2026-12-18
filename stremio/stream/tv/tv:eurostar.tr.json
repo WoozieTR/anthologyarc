@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Euro Star [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/v3lb2YxwR7L3KU80XjXS5ZO4AORUG0BkqcS3tUS0rVnTXljuPaYaTSJkaz2tH0_Tj33KfeQjTTJlipT5vJEwuMqO1VKF0Hm_zG9MGjJDYkJQLChR1qaj_WuhNSNuXPOP4KSd1PyKbOTABsJBDmHI5gEVG4WyYn-GHULBW9byV2O10G_FP0GdaMROg6hriJCLW-gnaM8zv0LuQJyvPTFT4_g3dBmUIrYZ35slbfnngSPpjpQf2dwXR5b6fnrikmTUy-I6PDBdBA8r4bnZklPi1TDb77FIkP0SYlORUXRbGK-j1eTe-68dTP7cSMu3dIPt/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/hAG994hZDdS5cV-Kvx26ymFOBJ7-0tT8UGis2IHK-Cjom3CgIlYLSsktdZhEPX0lM7UC3jxB_aUtdDyxcGyiHeU71Iq-fHYw6fDwYqu2oDLrZNC4GPtAaLu_Y11I55X-63a9SKbty1Dy8A-JPM29PYWg2KRTNYA5v4Q5eyuo7SOhlLPStbWX7n3jw6tlQLeZU5Bfn_u8USjOmD9QstDhL2G_x4Z6XFwCbfLz6cNnnC03tmpP9oL3LyTFrGIp99tckZaAmpR7RtXZtMOBxzY50MQ9uKS48-OWLeZhHGDwLzI6nIwHUMN03VzNqVB66Xgp/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Euro Star [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/fKUYC8dwqXR0nhIH3H98RUPzAYcZ3Gy-YKbB-SpVOuWYDOvUKti51Tg4lfs1gBrglsitwTdWS2Zs1WKLzzqOTMydP5_o2eFXCQOduLIcyU3xPjiBUM9Bj0GtorQLQrm2wYdWGZXKjXyaCX4xpUIvBcOL0DoZ30VfbUDvC1AkhdIUSHp95i1yQPtTri8K3x4nIXmw82X8i1Sjsr9LFvOHmabmD8Isk9bvvpOqkPGSjcZRZedpJEiQJQjbaHjp2zP0SUvybaqg1XDlVVZvBF2Pbbwu7MuNRt0nikMQjdLiGBMT4QdLNYdF7-7C_BbH8uVt/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

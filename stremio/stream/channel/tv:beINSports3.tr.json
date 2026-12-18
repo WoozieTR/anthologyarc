@@ -1,6 +1,17 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "BeIN Sports 3 HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://185.244.37.56:8008/sunshine/HLmkx18jytWSDOxH9KFdUCetCi6kl9OZBUWdhNKMHOtjoC_yS21rfouAQO2tumkpMfaqKL6Y3zedtx83MzyBa7ErJ5rofMppxuAbtsWTXyTD_bscvciLJ8cTgxhg-9EIKmILxOvj0SCmh0H1enVOa9BXLL908hfKqJFzz4zi9JYB6Ui0CjSMHs76OhdBwOAN9U3GMDY-07hr-XiN3dZYYETem_UaOZjJS7wvaUkkh9VGoMs2S0RDuKA_DHDfi9kIQ8HlkrjYj2GlVGQwWnkhNtDX_MkO_ie8xYKaI2RhdAQPP7Y9WDSnNkTC0wUimVkW/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ MahsunSports ⌟",
       "title": "BeIN Sports 3 HD [1080p HD]",
       "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivebs3.m3u8",
@@ -25,20 +36,9 @@
       }
     },
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "BeIN Sports 3 HD [Kool.ws · Sunucu 1 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7DP9uAH0UEa3mQz1EV2LP0-GVtrYrnVf7Dbej0G-ypi-sCl2KYERUJfMEiAoM9MBSdItdw7KXch0HUQDEQelP-M5VcUQdLqwrsf5NiQJt-kVfH3CD1oKZLJ2jPlnpGKclCv_EyQB8JdTDmHXLNbxk04jUevMSW1H2NPV0ZMK34XMaZd3JMX0LX_Pao6LwDOa_sNDenmQORsHffffpptVD_3gbBrtby0QBI9sF9tHzyKjS61PJ9CZaP_8g8TXNnlcG0ZPNo2XLAdsDwf00jI-ekxoR3gFKMcl_SYTnFgLzJTKRBvXBXpLdAm8z67RbEpp/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "BeIN Sports 3 HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/Lv6q_fR2-AjIAJLdXc-WjEYLfrUGheURZKYyFKvNsOb5kTfSC0KUzD9136OWQ0-fFs4sfIgmx2fWVBPAtDenSyZ1CYFPgGmbtvACnaxiDuYI8KteFh0rjritoggZTJ0jOXCFvd2WpJqij5zcS120rz65UJKfh0B_4DXRTlLc1T1vlcWtr-Bjcb2ooPJg0X2nHpRBnwBFqihkGNLn1VD9zojMDLMOl5AgsOu5ej25mXBS79u8lYq26BNTEUlrNgFYnSYcX4luutMmhMiKsIu7nZzCDEkjQX8RHKLjvuoJdLwH3sbmRyZogVsdsu2s_ye4/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/fWhNDyzQygZQYc71zgDADD88fQ5giUnb3mUUntChoJsIBaaQwAFqbBNq3uqHsLlTzz3hdXUcFnb1QXZpJlg3Yp9GqL1dX02qYFHSt3ziAtPAMwRttrBByQbFuZz2-stx4MJ7yJ_Lke5Ql3oLFV5d-o2mY9DI9oSW8s_QlwOjF_pnx0rhnp4q8zj5uJMhbQlUhrR8sTuJBv4e2T4KT3BmzcXM7qbJt_VcHruSwBQnBduMpCbB-t_8D5vqmN5D1bLYmLi-w086xg95xX2lBEJPx1Hg3txb2rQa87l-sicnVCsv6ATPQ8Q9V91Mw6b-bfdW/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
