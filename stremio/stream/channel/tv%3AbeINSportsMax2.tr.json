@@ -25,6 +25,17 @@
       }
     },
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "BeIN Sports Max 2 HD [Kool.ws · Sunucu 1 · 1080p FHD]",
+      "url": "http://185.244.37.56:8008/sunshine/QqxxxX5bXZ6cfEgjmcc42CnL5Jx0SrtUeZ4isFNx1tmtnP4qsne82PFW3EdKA5P2JsqrDbENJtzlgZ6S_XKxv7qDafsdL77fiVXcW30PwOzIP3k-Ptfr1GtqUqSg8-IOfy9mIa3ISL3daJOT7q8vbcgfo0LzZYhXaDbGTydcVzyU95Skw6vIi5cHTQoOSs7Yrh-jWn6IDBXcxclHGeG4CyBi_m_grAhLm207Oo_KirI6dTkhWBfZFZylQv1VeCdtpZTh9y89f6xeJhh-_G9kG8P7QFOGIa8ERD77-rY_lBqP-Im_698MzhqHtdf2Mpnf/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "BeIN Sports Max 2 HD [Canlı]",
       "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivebsm2.m3u8",

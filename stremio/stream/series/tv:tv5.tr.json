@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "TV 5 [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/c1S40j5WLkXa1i8V1I09qWEKDOTpzYsTGvZOsBL8skjjKKkCGjeOIoaL1WMCojm2Xv73tiURBkX6UyaP2Pp5geexYDFEKLq13V0eD86oNVNRsgRRPxaY1xMZTkhXF_4bhx7F2LgKjK3NI1hNu9zGSCUf12R8ga8ouTKNv3t9lITj1DhJYMsOln24HDV-4ezuQl5keTPFfR1HOS6tFy2lkH6Hm5e2PUj5CdNkPFGmlrMruzgwzjAS1GMCpAmAN9bJ1elWfgW644GvvtCliUENLgu14K0bfHbMlbFugRkh5u-Bi_luEi9zZe3ebPDu-pyo/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

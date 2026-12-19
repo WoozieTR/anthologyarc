@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "BeIN Sports 4 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/Oa_8bJkZ7GaydM36xOW7sQX0wIHNM8eek8Z6zR8cJN1tvfXyKhtoXVj-5kXEbv3HlyL0lIEIgM8hn8GLFt1oRxpA7mKzJP2k-CSrDosmSomUP617MvjT-fHQ7pFFBriGvdmLOQ58gON7kZ4heK7zwxGBbgJrFHU69UrNioB-nK_EX9unWg-jF6ayHf6HG-gLgFZqdM6LxNM_7nXSX5zvAhW2kBa9DKZrJ66vJv1RwxsLGnEc5G6RHzXJ98D-YimIF_OaqwcJqs7Pr70OEvAFXb2DOIyFXkVzazn1TSMm7_pz_nT9qIpmistgM0571R7i/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/685wrl82YxVsJBYBN-fzfP1DlviqbVQWCs8FtYqvMl0uzKzoAnMvWh39nsv3_ne_duQyvgvMHw6RUWSQlznHfxIXcNosiy7jED74zvUojwXTMzdN9knfwfSXWEhqzoHzL91LYfjM_YCsypMyF-TGQL7OBfE8GSfoB8bu65wLvlEg3Ixm1Fj1qpKXvhQYO7ro6SXqOsUAgLOaHLzaXkRriR502CGOQin8DXKI6ueRqF9Z5rtsGjNg8mkEHbNNNPHDP91d0g4WoI-W8UdpDXp5NpT2__-IPciiW_nayvJUWWHavb0Uh72EyM4gDFP2GKSm/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -30,6 +30,17 @@
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
         "Origin": "https://taraftarium24-246.top/"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "BeIN Sports 4 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/OYZg1VolDR7HR5_XO7BAHl40ASFhLEJuHPxIyFCqTMKZ4wPon4Jfdww-64u-0kUrYfxafmJhOHDDH9b_qvQRaz_GzweSfNogdAvxqCQ7fEOCNmab4ZtI-9crZic-qeCnph8D6IDIBUHCH3QI4Sw_-ua0t1QX4cQqUNYOoy2nGj33fyXCgPbQdQss5lkBRjCdzxlJkYRpqGTTYbOg3jGivyV4hCIOR9NNLWKXvh-yzYQ-1dv_ZYnrMQrpfZxaVJbjhFfHoDGLY6heq9Fs7gpq2OHlbnpi0Y5EaeJHG7zH3l-ekxOaCGwTJhHDflR0o06F/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

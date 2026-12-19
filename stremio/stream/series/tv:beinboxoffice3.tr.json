@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Box Office 3 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/H4zYiUPvaiKX1fGQcUZsWaVSEHE57hreyFG66Glj79yc5DNB-Ng0YP1rt0MvvhZWNukwUpO35LJ5ouRtndzskaw_qsN7gB6vSsbw3jtNDSGfD_bdYRgfNvV8u3LT9T9pDWgPSS8qO4uKl8CVzqovkJ4R0-tpineyEfsTC1In2A_Lmmi6Is3D49iRhip0tmllcFBRrslsz1EcIF_01sbagPKM39O96cDNZStK3TzZX9_FR845t16pBiiGyFPdrIY_X9H5qIy4BZW_E3cM3tbKU1kucvCUvHiSycUZO-URThQXuFk-i9duDHJ86o2JrSMb/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

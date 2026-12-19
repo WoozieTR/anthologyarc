@@ -11,6 +11,28 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "TRT World HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/dSRXHvd2NseWVcQKG7B4oK8Dzm0B9sPO9oP6JNAnCJRisLdOXCxaH290s_jY9XRlNALNHNSNJF7T10DSh3mGgRDvgouVwyq9S7HOQewoVclh9P7D6aNHsX-W1kKFjiyc7VHvLZ4Bj2cQxgbXPY2_0JUhjAK9vJhgEuKHbkJwjFSeh7ODcgxWD6He91b2f3oID8CFQtnM03fq62SEodENh12AVKrIquala0nnfTLxJy6onUhhtmAZlw8rJu9EGBCJ1NWu9QZEV0NhRdljrtX65QPVKm-O2Iwhy5GHW8ERflxpSKHNlUuMHloHAYKmmT2m/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TRT World HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/VXOn1hquj7wz17HDvXBc0zpQHE8fYpqtdg28WV3m7W89QM6xaKX5Jk97sKTqpuxhIRca9v-w5N8g_qkn98qB-2gZO3jVjiBhxJuNsFGoz_MG08HJ0SK-mJQ5s9gRpd4-rJLhOGEbdl7PZU-BnmbHAdZr5VYHnXkqTx8gBU7mC6dgg5fXVvF-MdUp56_Nw5dnFMTtxVFTuh27QZZez9dO530bqIigX2Yl35qZ4SPbt-3whR2ZcOkYv2OV7YGjvI7596ZFH7CAz3cvM1Ed8AeiSW_Sr5TSYNrPIxNIMnC-JGf9H8MYn9myftFH3ToXQFCZ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

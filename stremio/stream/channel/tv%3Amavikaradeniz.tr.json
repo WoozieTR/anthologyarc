@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Mavi Karadeniz [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/z0jUEmMVZrTA0iq88RwaVVdnXOixBKKOpII8B3PzOiDIx1HG0qzUCbjslTvhY1YUifdk7K6K30yA2cZx7sITBqceB-drvMO3OItAnZ-j5oCELYE_qnCGxT71lE2LCIev2AzAtx0mtICdNihx2VUwpTOSSXeJ992GQnfIznJ44F33elPDGX_6uSlCtW0Tar5iCZmS-Iqb2GW-GHrKxlthpYZ_cUgDC5kMDvTmaVl_OmSuw2SIyCoLiHpcibQQgDmxfnwnoL-POunb2UE5oUJ4AizL7KmdKIpGSeRHHZDMLdc1Ez-avZUi-V0aSdY0poGf/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

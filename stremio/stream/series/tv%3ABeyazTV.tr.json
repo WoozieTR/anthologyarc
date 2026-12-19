@@ -27,18 +27,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Beyaz TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/vKqgptTMkKFF5q-8X5zPIZ9M4dcQPu8hG5dtjGhuZp61WEcy6rSmc-hkFDrxPK_bO2XFaK2G1Tl-9l5-h9nwuKxzVRmfH81_-zcliX12XRgp5U_MMTewqR8CZ0MQ_v4mGkwk0XycFETPknq5JIeM-nKmiym-d9I5AvJfvUCT9Ll65WwwVLpLlNAQtzkAgKKgu6Dnmk7Xls8TaZZJqz1ZkBXxi-3_53HRl0tqsLPFL0OhKJkWQXgHlhT8BdwnM0qXgoQS9-wv8bHCwJf2OSyjOrJ5K3VIsBs5op5zH1Zu63r0a6vXsCtZG0Fsyn2mjfLj/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Beyaz TV HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/wyLslC3OLjiIrMQD5GesMxhYzTiA19cCIpVstCnNzm51rEsFnQUm_TwFCD_ngk8XorqO9t1rjbafkgLYFqLt7sGHvit5O0OlsfUemyoV1b3jdPNnkkGEDQbM5fH9xmYk82oUxae99t5pb_xOKAskWi36cfYs9jtzGbIdmFHppfKJYOUG9rIMIExdQb5omxQyMzG3b7MRSHjT5-a_r_tO3rTedS3fcJZmFDVgphxvvdxM3y7g2mH7IGuZ4s1NZM3IqPDjJsD0H_yyycO9JB9xDjfn-utc08mlipLsQ6TeonP0PlmMtN5md-2iXXbuDoYr/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/D4AFXcVCFmdY94Pebt5f5guV2NjZvKYt9S28WwPalLYpMDkfq7EcxzgqXyk3HNPtaqeiiZYOEwoQL0SbeTxjnKGDDIl3ss-gyah3JVeHZS5iOHCdRgxu6VE9QMUTQsYYzNSUqLPpXSVWHF8W-43TnPaEabwcOu69mNrWVskkwbwJUFJO3wieKml92ynbKhfLFf17-NB3e8aToQua37TR0bzUPmzL16ckZSUGBmsZ9wVLkZYRX0PddTzBpgEqPfvXWPIMHOctZhAiVp8zPRXCi6Vd0ZjwLv2rUF8ExHfOxga6OsPWxuS0JQS1wLJkmMM1/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

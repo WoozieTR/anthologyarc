@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "MGC TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/DpOMPQrwHJLti3Iz0yluG11ndbjjOHOy1dcv3K1aKm7P4-iHZ7seqdOoFy8eXdGmhlWChZfE6yKk6p_EEUTG7HNold9fHgrH5uSDCPJWJVXlHPTyn6mmZWujmTEzT9061UnMK7yOouOdyb2tsXyMZo1DS8-xX1r4W-Ki_Zupxg8ctwxHlxwQQPmQ7NQN_iJUOqhgy8eo7qEviCuu8c-g6J-sBdXAE0vJsVug2FwlX9qNU5WRZP1p6oRJRSFkuhsuOEcXy3XcWHaKAvSppdU7thaTTIb8rXfngw3sK1aqArhdAZN_jOV46IANo_Ggwlx8/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

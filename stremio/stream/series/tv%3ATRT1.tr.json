@@ -27,7 +27,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TRT 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/VPFagxlDfFZoFPl6kQEcR6q8akHTWYr5on4O07LUn0cdFOhyfJJk320emITVlZ2PpnZWJJlsooiOrOyTiSqA_7OiqWTjbGRDRvmKsa6rFTPK7Rf5_SLM_GLdMQq-8CIeWhdNoIV0mrni2KC0eHpWGychutT_gC9bi_F6Mi0yKh-rixeF_iflcH7G_RXHAJgfwjXkyU2RRqOKM7eiKeo-ia8IHkNg020KFXIMB0NqI6Ywy4pwI_qlMxaAx_VYMM7bL94x_gOSRPWMGaAYAoZ1FgZ9yqoq0nui5ntJs60WIJ-L24fN1b0Z5j-NzbqyXlZo/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/amPXhLD_zxLLQEWf_WIX5zF7LP9VFkWxGTlx93dihsJXm0LqLxB9LCUboq4Tk9dQMD81zixWNEsC4n1PlQdGr4CF-aZqpHHPFthOj2_RCdoPsyEDzygSajR5WHC83DoVa9dZZibNzEGxadpnDyvOZXYPGjacnsNiFAyQczuRI4m1pwZUKsaITLMeKzJrC1CjdMeaW7OKvC8xTxfC7KIQwSkocKq5hM-EsybiZ4buIo8uaiQlz2CWnOf-_CgfY_kiDDiEOU9ZNRPvZG0pAwUxvCRWWS8TrRcNECEn4U0hgEbCYs4aj7U8m08wQ4WXny6M/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TRT 1 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/lk-74Y7lpGj1zGzF6kRJzQqPJT6udnWu9Yy4nOqw9KIOIIG6LMR9Tk7iznd_I3ddZdFyr6jLC9pmLV-eeK0P0mkJD4HEwiT_T8OpRq2YnnLQZ2uQG8Xu79P283177cqndXx1cLSut7rbDyEJc4q3OXJXEApf20VkhfECPAnjV2FPjwJjGeCGV_qSDP6wJXrAhKY2BmGOiL1cCreSPcOhS3iiMCOYvZCjHxM8TVcMg2GH_DJX38xo0VZpRT7WpxLP7nkSicSZi5WRWSwtV3KisInllRlrR6LVLw2ntD-HI7kFnjsf_8EiJwVTaHZKmKI9/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
