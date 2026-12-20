@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Salon 1 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/TE_8weXQPtAiW3UG1XmjohDpvFyDvFoZYdhCgJc_gzKmbo29FPS-V-K7AIppiXHPizcpzDY7d6mMdDpbr3kYgIhLpI4w9iMngpRIph_cTh0hqqDqvOhf3RsLQE157yvEEbTq3kyegnPklwW9xm-Yrq0_6EbtrCtPlOFju0UI0NSYOKy3y4pO0QCXsqpyBJJQVnPT0b33GMneJa2BrkLJxDRixevuJZiMedJDmCrOp26vO7TsWAKuwjjMOuF51emNoYkwxWSEm07GU3rxX1tKYKKF1oVlQJ1-t_7eM6tn2dnGG48L2Hh09KTbGpi1H8pZ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

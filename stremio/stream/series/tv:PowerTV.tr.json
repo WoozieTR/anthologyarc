@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Power TV HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/faju5BCnmvVgRs58TumZWzrZp1RoeKUJLxOrT42BuIzi47_A4RJhWG_At3y3u2xOKH5kOVTBTouT7w_E7nsDVljL71Dzd00ZPiEJGlUV1mpAtgrHvUYHmHPgaCf6mal-1Km1LZubVX0sBGRJndb1iHyik7nf2LD4kIZwd-OR8l5QHqoihYTmWBmoFIn9NmESBHG2MArMoA6X6dtc3IFQvFdN-tDMz2TrJwflb9oNo3k4fx3UFY7FNdKkM0Bw8VB6wH_m03FF4JuKPjMm6_WZ7qzGz68I22u67ymUQftzZt95l42neDdBRlbzmLnpSTYV/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

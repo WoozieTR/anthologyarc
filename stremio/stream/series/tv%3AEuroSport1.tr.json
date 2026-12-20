@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Euro Sport 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/3OCziO7fCFaeQe_oQD_aTERFwLTJiI_yyz6zwMz4GTNzqu2Pg1ePD6jTsrw1tdwn__L2sA2kDZcRxO5tqfk-W139D8KVdG8-ecwMugrTiSLdfYX_OTy2p7qjAtPMvw0vzmcVmb-Tiu3wV3aSC5zFWURkCZc0mBJTEhDa4rBSQPnHAha1DswmBP3ru7wYJgIy6uahZCZq0G-PWzQ_SH3jghI-NhNBYKMJkhkoN0nhlkagH6islGwY9gWax0GhhRHKYXQW3sAoQm89EPLcMdFE7oaL9oDWBUqACwm1OypkTSt7brsZMoUGOVyT0dfpJOFP/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/iyFXzONpPppeXYPqSGCfnQBwCzehoeMe-BR2TQ2m-P-oQQ2blKLaaD__VottLB3l57MVJ2n0xx-t5pruWXexZLLgUz81iAONWOBv9yTqVLIKUz3B8Za_bxIBsu-hgmj4va9sSDhJC-I2xJpsMbm0pIWPA2B750byhb8CLFrNYrMGR9tbxMe8_MQ6k3v7OdJpng6Y9wPN6Wxb8HI4QMJowh__LSc1znk12En8Qe8C3y9gpwV1NgjmOS9goQvnyq1mDNGqptuNOahEg_REa2jBl2SrJJV_SQ5nCMHCOXA-hRzMxLz6qPNXdKs3YGAD0__u/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,9 +14,20 @@
     {
       "name": "⌜ MahsunSports ⌟",
       "title": "Euro Sport 1 HD [1080p HD]",
-      "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivees1.m3u8",
+      "url": "https://andro.lordy299.click/checklist/androstreamlivees1.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Euro Sport 1 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/KcfZP6gZweT5m4vjgl6VBwaa7zKdqf737rCy4UqEdYDt8eO2SWC9tHqbz3YOf_iG6Lxj-eYAc6Wwz6hY4B1bRAuOvatGAO6_Ug-w_mTCyiD28VLzLe8WB2FO7Eu04DtmABojlWnJg1_VkelnwzxzXm60xTjNdFkqhcVDj7tXuko1biWixLvfzTmgNO0VLYTfHOt8fsdHzQacS0m64lWC0nkD2KE2QCW-W1QSf9ZDaqqbgMl1Ixf8TW-jVfJhcLAPwxpr8h_davWurUNGx_D_e2Bss8UQNgsZ6MclUxASb-C_x_Usm_G-tEiGjgJ17Yqm/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

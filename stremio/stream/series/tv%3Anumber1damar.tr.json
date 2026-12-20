@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Number 1 Damar [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://109.205.187.150:8008/sunshine/xTOJLsgnhmrNyOGIOv6fOH4slZe2b0upsIux6rYoRI13sRalYLV7wi2UL_LREGVhbJJ9m-K2f534o_UoGbBHGz8eLFn3xAqIhGr9ZVFCFbtWgfz6mkKWMQmoKIYvKtTuvveSeZROS6-2oqn2gmQ_J85Py38T5tROPwXzd_EwKJyBoi8RrhgKbyADwvhDiHQ7ZDhtEibSpxs7SPzo1g0-WK-ZiJeV610HfJQOH_vU9Lyt0fdud62oZ5KHvUIe9ZPsQOrf9P9bwveHe_tZ2Q5MMHU1LVle4mqNqY7qf5GZgbvYfKzhZY_PlUq9lM1cGoqF/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

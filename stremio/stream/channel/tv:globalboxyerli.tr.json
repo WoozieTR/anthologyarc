@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Global Box Yerli [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/IFVNxrU6SoAXeCt6nVA_fM0Ovl6LmOtjPCkWnRB-zVd9qATjOL86ICsLf9ePmGK0fuGvTG6fvi30xTLN_k6ysQaDj15UzLxH5PbCERbVihOVoVfKezrxYObdoV8d2JHoX-J9ogvGYecUqsh_cZhf0WKttNB7IEcDpxMpjE_lpvKTCghqjg5JmOAxk0ZoywJ1koHBTomg3SAs6Uqp4IbPIlOHrGv2CWlXV8MbFsnyTEoHicfQA73BQ8DX0i0pGA87c7Or8GKObP27wgsiL6gb3sCCjpc2sokbgvMR9Hw7OiH_w_RH8d7nwXWV5cqFPTqo/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

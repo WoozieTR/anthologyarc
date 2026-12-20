@@ -3,9 +3,31 @@
     {
       "name": "⌜ MahsunSports ⌟",
       "title": "Tivibu Spor 3 HD [1080p HD]",
-      "url": "https://andro.evrenesoglu257.click/checklist/androstreamlivets3.m3u8",
+      "url": "https://andro.lordy299.click/checklist/androstreamlivets3.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Tivibu Spor 3 HD [Kool.ws · Sunucu 1 · 1080p FHD]",
+      "url": "http://31.43.191.140:8008/sunshine/3hXx6SfG0f8Ac0ZVFEzR-zpLOf-G-o03dPDvU4WON5EIrEc40qzHMZjXjCuYB5LP1K7LBjNi6HHoAnL2GhdewA7tS9DDU__xPBpatQ7gUUW6qzO0imgV047CDkheSMtDDHNThj4B30EWSpv1ue0y99kQr9TwKnoPWNWR289unk_ibVEMUYhvveiff23wSag8z-mXjVaUKRPj6KCTP3rIJwA7BC88oiigLcXteZnICMq_IIXFTiP5TKlfCVeM6Uqc9kJMMvM1Q7qj7PmkQPn4_AswrXVWaR5N8H6-98VTYZJlWhsKE_fWmzwWaPMSXY2D/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Tivibu Spor 3 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/pi6-D6izKQoHKPdezSuUVC2vkF_m0Szqj-Dfp50BZIkwZ2-qe5Em28MHizA9ebqQKT4HopDgKfyLX-c6S-66GyG9ve2lCtgWE8Adf7QkJwkXr7xLwKj8iqcSKywAOjH2xb57-UBxCx4TZ37EVhMT5MhHfwTP-VGPcyje3A3cWi4fXFGEbEzc5Hkvr_H8vY3nlZKEdv3Wt-3X28HBAj22SQWV4oA0jRy1_0BNffR6Phx3k4HKS8dFPuCA9rA7mg6XY3bxtL39k_U0O2i64a8TxMfHAE29EXf90lE_r_roUe4X3Q1J-CQQpBHuQk5yuyxO/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

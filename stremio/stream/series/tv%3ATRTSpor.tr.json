@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TRT Spor HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/prqZ9YHdXRUwxOKqueSKywixBk7MihcSMf1H3TGbn7XvU8n_dlpXWzUdTAwlG6g4i4Mo4bWa2hOPSCyyWv27NRNG62LA5xlclDSjB-NKaYHR9kxJmHgBlmMuqpa4NWsYpYk_CDkt1P2v6vqKA2TWRtsSI9wIgpufUYf6xsRbMWRuxmRcmJsuRg0s-lPOLQhucJvOSO4CV7UuM8UXJ-cXF2BcU_Bjqnw6L4bTMcbj7nr9mmygtZK7EyeivexcnAkjEEsDNfk5McKOODiVr7uvS49LYHeP8AadHXAo0aCBasByKRL7dVzngdnMtbcglGH-/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4I6vi0T2X68jPBfebPxjTFZh_1WiUbJnpbG92NcQb3FAgGZwwC3rOxT5wTDGjmBbAgfyT5EqjP6-pAGlJIZzHUhpr7FfiKqdeTn2fPIMmnK241WyitmbtS8Pde142_tZFQsXRHEP4hCviQJ-755e2PcaOorn355hqr0TNzyOwCwDRxlze_YUl2mxpMVQbA_QWOkEk8hRmnfuaLjOzgJjKYRWQEeWEljNe-yR46imTUfoknbV7jLwWPW-1HwZxDIJdB3XPsqAT4MgHMMwqT4g0Fhb1ISWEDIz5CPZNszXe4CYXDATqBageqCj1pfZnlon/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,11 +14,22 @@
     {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "TRT Spor HD [1080p FHD]",
-      "url": "https://ds.s4r1tss2e06500.help//trtspor/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.s421tsg2e06100.help//trtspor/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
         "Origin": "https://taraftarium24-246.top/"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TRT Spor HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/FpbwdDp-zpXIqUH5oMibjkJQkzdrw_koiIqEsJbtU8ljbgl0PznrXivoJudjv_Nkdy1PSo7igrZTnS9OfxMS6Zy9qm0CnGQQQyY0NrxQGUC2A8JHv7VBQCm4lP88A-4ugaNG2ny-yZNtwIAMUiGyt0dTRD4NZ0xQEoleyKh6vvojwqUggJDQLP02Rmr3ZtqZG-CLFBcMHOJde0K8uU70OXEaeCTYVAujzFsGli4Ievo_FVMlv94-nRFegYIp9-Ed4-wLOr_ePSd6aFX5SH9ts3A9Bwt9FCRFyGWjdp8RSsYFo2jAftUfkIVNO0iXrbBV/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

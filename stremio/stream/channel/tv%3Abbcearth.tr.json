@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "BBC Earth [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/23TUsUnpiRQM59v-f1lv0UQaGPXMdjin8ei9rM5mLNI5ea0ipuQT4sv52-8mA9nYNuhNVMjC0IDR4FsarnYfLpkjBZZOsB-5GBUR-Gatuy1QG0kwGO5OOv7II0aIcjMkj53_2sBkYwKs9Lf1nmZzsx_wPxuVpo_9wg05IK0CyTy-zxcOKJg2vPbdB9hptKJ8myu37lpF5fHj4CUW2OoU0MN2frqQWLIakU4-jnqslvOJXJsM8J7U03JZ7whbs3ght7MrREklL9bi8Mtw75IaRzuN0pZki4oUxYAWipLH8inxLEkav0S9alb2AGC_UO1A/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

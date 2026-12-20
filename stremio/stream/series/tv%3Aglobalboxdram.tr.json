@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Global Box Dram [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/Ws1lTHUnKPc-2MQdRvDND0oYMdeWKkmzuY-XBQ3UlwCFQUr-00JtpMy1wyb7bYDngHD1oRMjudPOVfQkHeBq_F7UhrKDpGgBUrwZO1hbAX32xOrMosjaBHQzBd7DQKASN0Vp4mw7fDCUfFWKYX_tnQNPFddtRi9bDKTeYhElO9XhGE-b8yRzUoXmsTkenxEkqeuVX4VURkmtVINREX7827yK2er80QrtpfKZ_Q9ycxDNML8bcdqcv_poA2bwpuzWY9z54BYY2TcKk9hPd-c1avqz5TMbeaoEMWsEwIBaLcBPvPqcBMF2cLRXNjwGvPcr/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
