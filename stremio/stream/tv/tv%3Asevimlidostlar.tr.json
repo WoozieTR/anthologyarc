@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Sevimli Dostlar [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/676b_XpX2ljH3I8qHy-P_pHvIZ-w1j6a_xULLBAniahDxu3fNycyzb_0Oc3AlSmo5BLQQoGq_pIZr47G4llu9N6q64ZwMKR3lipxxvmr9Ab56XjFzS-LSw6lABhrBsimBn52s_wnKcLkKwEClfezn5II1A-j9sPmoCGBnX01Q3RmCLKtWlPyw7BAGbD7kTNR_7xWGgAB887V-ezNPS74Cab1e8xe7-GwmNuoIzxUmVlv9NaJiUcLJniv33tHWXx1Eyt0p2w6Y9NkNHmn1yr80aXpSxytipTlqpCHZ8jvT4CyDvtoTtP-tkKha6hZaVCg/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

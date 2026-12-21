@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Number 1 TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://185.244.37.56:8008/sunshine/SP8ye1erN_1H7q81IqJutNZpzR3QmKrsOM7yPS-xrJ3lyzip_8NZAm0ants0onmeTbeV87O5oQ0-1zAxP4lhol3rqDxoh2wAeqnuLRjCeLLYjpz9bDrOTd_qC_FVpvU1KJ0DGtz-DZBho3RDJmdLDSIAyofj9XnOVN6m_I8iQx_0vxBfInAX-E89fQMZ-gAGFegMLeZ9ZH73t5DogSqaN6BNwlt6FxFT7bqQt3T0oTm9C3XdYxkRM5SREf3VUmXtMncEL0jPV6R9As925Y7u1710adwin2tMBQRzvH0h9q0rpBeEond6_nF6XofWu3Os/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

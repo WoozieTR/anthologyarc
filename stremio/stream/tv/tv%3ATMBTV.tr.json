@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TMB TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/WWH2s4amYPkbPrhz4FIOpGyTspgowfKw4VQvKXUTO2uagobScwFMXm6diszSvT0VB3IrIG2QeIG5O_9RpbxFa-lam5lHtOHoMfKprDIdy2owOB_VoUnkpa-o-BXfkWkfEmZ2LXg2EZ1ScD0HBjmSzDNF5zOHnm3z51UXJDM4DyHzUauA0qU4eKRoz_XemprChtN8m9IsNxhnyx3cZF2jdbnxLOTzoPVQyCW59JHF8UTQFpcG2fRs26gvfLZ8hLXKAkBDpckUZBoa-Zr1A2xItS_O6uHfZewMVi1xt5fc5o5H0dRZ2ITrmZtyqhx8VzjT/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

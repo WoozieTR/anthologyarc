@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Minika Çocuk HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://31.43.191.154:8008/sunshine/jyo77IfTX3gsC1zA_xYhyktnp_t5mDoOcJVCuBBLYF65i7yG0mJEiCqXZFH2r7y6mCLtjqNkDX8IhzR29WMVsaCtWInuwgi40WFlSUBgmLf99Do58Cwew2BevEKIoULowtsZb5E0vRF1AFT3VAOkF20jV6DokxbwUWK-tU4qJl2HIu5-HU5KiPKmP7mc77Jam8rGH40Isn3EzU2V5vLOnko4odbRIYiThVfhOQgI0JyjIBH-5u692MVJ2YjPJ9v-M4Yq0G6LOHQSF9c_FIbm6PmOLwoKYOxFbFaNsSZnq9AnR7fxwFivrqz4KL8L9ocI/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

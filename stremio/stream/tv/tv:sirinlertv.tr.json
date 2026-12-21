@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Şirinler TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/4R0MhCOe7wiVqjylYhx0KZmvP6KtdplWTnoUv_OjNUl2jk75UOc7akkn0aaZQ2yIR9rz5AF52rv8VamzPkhy8YIbAUgoVY66phHYLKygGPuoX6Cc2UcE-rTIIePKelmSEN1E6j22LQafn_rWqlaO8KCzUMKU51P4yxQQ9eQv2aLlsRwNS01m1-sjbKopJeTTTB8S4Ob076jkrEYfcXho9xAXC2FtBGC8KuMt9ecFusm7qJZg847N7CPipPmo0v3Cx1FgnrtdFPgY3Y_IHKuPVn6vub-R5hGVEZ2pr7eYJo7fPKOA2rUgyFrsCNk2E6DZ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
