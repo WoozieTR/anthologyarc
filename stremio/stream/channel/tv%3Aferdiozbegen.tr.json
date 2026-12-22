@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Ferdi Özbeğen [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/Z2mjWADkLMfEQzxI10v-rn7XBsp_MIL7t6pbgrgin4vOXEjPpCVUW7u0tN7YPpkEjcXLhYf16zjnBDQzSaw2SJQ25pj1xiph5Ivso35ze0AfDUAJGsM6lj-DLhYKW0t2cmpUKMs8zWjashKEPtxMYUgF72kB6zYXFT5wGp0lam_pGEdASCHx0gMitcLTuNjCzwxHqrN38C3X9eakm01nsQbCFHdcHxjq9usxeehHfZiJQpgiOcfDyf-up_OuVlOEYH32CWCWBQIC6Bx210azxWOO-7DEodGJy1mQYP1qZwCssycstASot3QF9tiLpZGP/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

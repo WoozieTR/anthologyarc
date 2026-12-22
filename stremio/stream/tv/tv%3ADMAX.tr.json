@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "DMAX HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/dlfToRuG0eFsjY-tX_y2MvXXj6ljBA9gS5W1vhMPC0b0Gqgj-UoajJ93AZB4ULumSqu04jE0qcru3ZMUZDGjK3NduIGqYd1x1pD3ylolhfPt5k4N2QXqn1MUAckSmQ0ZHvxy1xNnO-Wg0ucJW9q-zutXNxC3Umoo2EoI09HoeFfSpkQ1yMMFaLju7isdpiXpyhLXiNGjoUFQguc1xc_0RvO7syThOSOJzxkrb0t-LH0SENcyjLznFWUokXZX3VhpWBpEtqWNetNpsDcdALxjJJX-9s1VNLU-WU-wAypXtXEoOp2ml--HFgYey7SJFFQP/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

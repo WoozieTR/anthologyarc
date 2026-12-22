@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Kingbox Action [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/cykLhOn6k-dtRhGdaukBL_qkTxbftgot7i_3lzx8jK6APpupTXbuy277GtC5PPXXYOcpkZARrhTR7HlHwbOQSvpzDSJ2_-qSx4IqPej0X67o2XfJsGNkKJoOVuGDwWzEPGBJ6YYjr6eD4ZbPvQF2Eq9R1kx730bh_5VVluq65VbZWtcVMkiYkEPPG5t90vevMiU8Fqt-xJnN875ibqdNxKGNvfPJBDjV-hOyGL9Z3XRzSQUa4QTo5o29ffBBIztGvxY4kOZlpCZ5c9nbReq1MOZwVkpHuj6o_4XUFKkDkX6kPSwNS8cquJEcTkjcWq2W/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

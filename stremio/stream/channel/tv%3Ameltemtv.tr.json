@@ -3,18 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Meltem TV [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/DQyBP0mn6vUOW_DCxihw7V7PcmIe1EmrtlbyeIN95m7E8HSb7ZYrbAcWnc800m_y779KShP52DKeUx-0cjqeU9CQ7AXODgEI9jreC74SpBNlmVL44Zxy7-KJwpIK4e4obwzsiEo7AiTkYHw0FbMf4q6VomTGZ2sdU0fXz1vEDZ3ljP1wvwuMJb34SqmXUC1VOUH6ZrVbUn1KaKi0rHaBRBqyx--BEniN9fyytE4fwBSDE2Av8T-HGQh1NqYh2B8CcaG3eDM_Dq7s_nKo80L1TjgTZwL8F6_RS1im-IAkiW3VNWl-tJ2G78LiVMdERl8w/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Meltem TV [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/4_Ec7n0OiQHnHICKMjJPgdbEzG1BD6Po9T0hMD9POkAj-qV6aRdTR-k-D1lV6oqCAgxhXTekcZhR1Bici1sPhWkcXxQv2ZhP92tRs7jjIHFn8ZdzCMTjexBWdWC8GTZ2Nku8lesaW5AYlaKo5bosREpumc0saG5iJvptlHo-NlFFEfR_OH5z_dxp5ah7hPmf_QC-eK2AOtNNSdTvsRz4lSXlxHFdmhgzFX2CRebub-Hi8rbLvm4GD-2yKBCy6aDoELARrrgKG8Jo6z4SB6ICAOT7lhaQyj6ubpKmcxhwAoUtSAiswvKTp4xdeypL_L2Q/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/RpF61UHNIlIt0Gma_GuQDXjR6sUAF4ciCl-bCHZt7Y6aYCtHyKGzkOuxZ5SNR9t71hwXnx6ysU_3Ibc76lEKX0vvHPNN6WiESIQpZYCdnOTsxE1xGmY4U7uJxKjUjwPHcI-ye2GEkasTTblGxLzkVBmVFzNqYWDjkZ0mzyxeLaLUwdjFEs1IbDtgYdw9ZEm8s-j5Jb3RsTop9_m7IsUVG2zjEnT6d4p3vq8jyeCowXHdcSvEb71AyrX-ccnZLeCSmXnZGYAr8zkSvonbT2VyssrBRTUrC3gD567umgszFDHd-Ae2dWB9mcPIze3WOEiq/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

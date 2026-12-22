@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Nick Junior [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/zK096onVcxbeIaXFFglP-G5AHF2ou6dP1ikjgnvKl3Tw-XG-IGd9rfceAS9YdfXjSy5c-7kkkShwqqgQb3lSp8mXUd6NvQ55t0QVbObqv3YsPyDqSwC0GEWz8mkbvG3Pi8l__RiEXGWOXG-VAqSbUT8eZ9sZLmkp0U3QzzbVFQN9qLUJZVP5AsyerGATq2UsNCvHDmaKZsyb5G4hlTpR3IjqcgDtA4YNAWfc-6qiukBb4tvAOOwopMzlqYU8YNmxEJUESeQYsnUC5xrw8g1kGEaMv81I0o-NvvAVkB8TkgAbtm2xgCQeYWKUyr8lm4hk/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Nick Junior [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/-vj8Fs_j6Hfn3uZNT3p_KrCzC2zKijUla3MBk--AmyyoVGFwWZ92bSflFHR03jW1TIKR52IzgGiRmpVqhVBrZaqujFj18i4bZ1wy0e7O4uCXK8Mr9wwiVYl1gzjrcZ1DHoqZ9liyRsEVAIkT4Nlv4dBhzNngsKuPY4E29BSyGF_jhTgUbSa2JZZs8aS0UEf4LOCL_zTF_4EBp9zY4p6VK9UDS9wmynj7a2ucpLLJ9vxm8qK6-L1knCTJ8Da1dGtUwIFC5yyUuyAtdgwmdOWbsBhSvNgc3m0ueY-kHQQHK1RS-RW30qczvWjjM8g2GhH2/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/UOri0mS3KVzoYy4UqTQutkMBQqgoxAlTDEu0gNxf5MwssFfIVu6828_ONLvNSPgKQB7ezZGAcnPFfamgTGzgwAItOQp6sT4t495TLPoCKYcbyMxLpdPxcpFH1nTYI1kKG_wLXRYC54Rjewv2GMSFidLPX39cbk6iVYp5Ge5-BD5otKiGhs3tlYaJkfKVuq6Y3AhgNxX5STQC7eg9C95x-rxfCh1EM0CllFEM9Qdefge68tCCdF78QPefirQLPgCxnTmxQy2kkdJu5TiYO9jXv9GMKeXLNEuQZV-4XRg3BtnkCJkddrRvVQ-9Cb73Ppt0/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

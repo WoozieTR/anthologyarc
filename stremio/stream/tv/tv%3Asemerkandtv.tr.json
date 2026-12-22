@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Semerkand TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/2YM5IrgiFMdh-0-wK9olHRUj2ecQQReydTCWmhbhgmXyvZukKwg3F0CyY9F-GiRDlZAGTReUwsbF8GOwngm0l0NSqg3bZ_vXRp_67rVyAS3A5VThEBJZquhiiAm2mLrByBRialt5bytyurMoaDSu3FghtIZNiE3BhYdaUiD6NjwTJeQ80T-DiHqX2Ev0T7kr1E-dKhnjd-4444FpV47-ZwvMBOVmjpFgd3ALz0j4VYfBBFFgqXn5I2v_0fVhKwtF5Wb_Dj9BzP26oqxEqsjw_rdQX--m04F3KZYK0Tv3FynPV_dQ_EMUpsqGDtW6SYm2/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
