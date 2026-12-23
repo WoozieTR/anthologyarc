@@ -15,7 +15,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Habertürk TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/j_ZK5txs6sKcPOgJDOZc97qzXrI3Zmjc8IoM52wp0nqR2Fx1jWTet1jYmVbPC4ksC-05TrRfwavGLhmSGU98GjLnePHoEGXwVN7qbJ3HLSbyPcm3xpCPvxybZNGF63UfS3paFuoIh2Mgb5o4Ygi5geYKhLGu4g1C5KaJeG9Q9Du5l96sZn2t4_I9j-ktQljn7HPRhbQzMz-ux3-W8aPYFKQUaoGdappBD8hmG1GR12NUANgWESxe62xyc5RvApBAVvNS9eWWy_1agTy9g124Y_JsCsqVn4c8DLOZgWFDmk1xejwWz7tPAoZdYiqucuij/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/qNAZAe1Ql_k43k4hecKAMdM7UtQQdUD31VDt-TG5V3iPcU80q9eIhXTUiHVvJoGBEK1KwZR8sYpeQc68DywpSrgmU2Ks7hhfPaspWItJk69sDA8JQHwufaXOpItusC4YOGsBJq6dc4AlAgRhetn3hzE_AFTi30X8il7eRNaxFmi4NfgL9sKkrkaV7nxdvVl8TZsCvWmxCcVir-9f8rCOg5v0GNymo_nJpFSBMddS9w815vBQ89Ti6a2iJQDSVs5W6z4_ada9BFx-ux_8nh3qpXk9n9dLjKuQeWpY1W9Ual7Pa6le7yHSpiFAWMnWtFI8/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Habertürk TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-A1qOE7y0l8iYAM36i12GV97fW9LC-56xDrGg50XbIxhLjFP-ryEEq7VPvHCSNUpfwM2IqIX4m15VzptYptca2Q2OLG-GzPVmXXL8mQWeQgaXCOgJxcqTZJ7E1nRrEk8N3oLevRoJwj9OYRt0p4PGHTQ4oqD_myH9ilErPvnd4CdwkDUhMmqd9xp-dDivzDDmChOs4-OvQ_SxOSO2ZqCoTVPCKzeFMxWjTY4H8i7sMCb5r8mJ51RX_zczYxZN7ZcAIU2OkPkwWFRnoOWOzJB75PiLFu1bf2lFWXSn2ijgoFbcyAvD2du7Kt9IFQ2R26S/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

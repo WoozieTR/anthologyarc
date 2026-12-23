@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Movies Türk [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/QFmc_az_OXCmlg3tGGTUS9_ww33ap68n2FxKS7_nXAfNueike4exSaEN9VJ9011ioeUGRAIdoGJGoJ6H8bQUQoUBUPBfFpqqJ6Rc-I3wKuQqdEZZ53nwcuGC-ym-Y6o6u2CxbEmXdi9j43b7x_EGoxRbxQVHPt7Y4jWJbmlb86rVSEhdgFI6Af8ByfK7GqB0MbvCDIqKGDEr5AzJpRjhQImYa39jJaUj_wkutc3LejJQQ30ulsBHBuP9Rc8VzhVX-0rh73LyZnzhYXmczmuHkwEjdcmHPXfvwxwXbCXSe6vdRMqyWarZUqfNcIbHvEqp/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

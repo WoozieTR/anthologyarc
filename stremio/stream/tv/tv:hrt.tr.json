@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "HRT [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/th02fRjhhuIqiOGVrQ8Dp1BHoWoKXFKdwuJVNDWcrp28oVs9XuUIhtRPuEZ2UI1G3N2ADvXKGuHPgeXURPkwY04f1TVA4qIansBrIGCI1whdDp9edMjyTd6f1c990bCmvz4IWftMS8V6ZLRo0Wn2NUQo0PuOqVbdnMs82s_faiaTHQcCY8jcZZGX64Wm3ynUK3SMGLN8w1rSCi8oc6tUdeEirFZnYDA7logkZAOzAlucS9ou7PVgd6mesoo_ykL9WW47QUGQn_Sr-8pVSoOWb6__lghwb_XybVbBABaSzQcER9G4nLfBQvaUYZRDTvMK/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Vuslat TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/rsHFQg23h3oYuBtgsAQ8UrkmQrbDyDagbuHHLuijJcoe0HzxO7TB-Wz-t-H-vlP24HrTq0kxsdSQEsT76SPePzaFRZDtygesWxKiOMevhMagWIwKnc5yx9dJN6wgUOLJ19wTRFxGe7SGtRU7TJ3pOZSfFXAv5-l0LQHcE1p9Lt5VmUsGMqUZCNPcxjq3jhaObuC7dGDIw_zWbXAFa_8RL2-p4RAC4rhZjobaacAqApPN_Yf4YGxiFQPAtxyosXw26F8ID8JdJquC7-EeQcv20K8dYUrR3r-D9Cdj_X0v2Jqj0LETfBejdoD9CDChZBW4/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

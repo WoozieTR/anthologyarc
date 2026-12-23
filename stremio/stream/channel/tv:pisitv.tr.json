@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Pisi TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/TxaMm5mb9DHwrtBDEQ9Woa9nwWYvUIYhQlbEPumqWpuzkzTyWRbC5axuBJmZ9XfwZ2tP5EVSs54AgmuDd6AfVx-PfZ6iDL4xSdqUdna1Ppu2RxVcLhB5DuSgFHmGId3Fvw6wV99OFegLXwEYAm8tgfiS3Q_Fj9OjLv3I1goPXmJpePiraRSaidviSARnzZhXymH8xLsifXMOD7JZKo3OyGAC34e3UYpzHKNRGmRyB44bx67hak72p18cFZhraNf43R-PwiaofjV7EA_98OqFUnz3Xhh4c84mpjli_XEiIz8ww51aveADMnSPuCy1XbZT/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

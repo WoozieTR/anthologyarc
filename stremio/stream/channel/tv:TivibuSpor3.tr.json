@@ -12,6 +12,28 @@
       }
     },
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Tivibu Spor 3 HD [Kool.ws · Sunucu 1 · 1080p FHD]",
+      "url": "http://185.244.37.56:8008/sunshine/vh1Mt8mPC8Zzmk-raACaQFop2HY4uFcrosK7hJM1TXGCKePbSow3AicjAsskNooRv5JGo-FBQvhTGkdZCOfSaII5pLBRY8eX5EQ4WHIWUQ2ZG7fb4QsTKBZCsyVd-hRVZDvgyS7t8mArEKPl1hN-PC8GjvvZ-nLsGfufov4GmCqMAizKXnPKjV3uXm6TOpK1fBfrQqEVMREp8c6upSVAPnoNIshgIddS5rS7GasOmgqvXpGHHBwapJIVczkzCSEwW_ZOXiOjM2UPkasXP1kv-xzooaWf_KE_pWI3f8ZDv3P0B0Lz6sK5jXKC8N4KmlYx/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Tivibu Spor 3 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/GxhD2zbfCSgUgqmuTBeTOBs4xQE1IyKHCIlRY1aHbdx_L_U6xCTB2t_mHGnR5sctF5JAlnoNjTqMQIUzUBk7dk5PsIn8RzD02bFfH-LMaF3XvQDfb0RUyw71ONNbRyyDIdMHsrpducoDDQGHkphNbtHAvmgpMZQkf7c1NYUhfWVOxRWJzMJgEYYVlEg92WTc4wUtLWSfCJX1zug7Uugpz6Rp43zECZWlwan2b849J7_Qc4HiPr9OVd0-OCae4PbRTO_CsA9tURDoRG89tXapUUetcPRL0TDdgmD9TGzJ7LmHw65UmlLrot-Q5QNADJRV/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "Tivibu Spor 3 HD [Canlı]",
       "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivets3.m3u8",

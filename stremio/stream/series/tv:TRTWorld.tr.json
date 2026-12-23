@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "TRT World HD [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/tgrUCf7N_66XyRokmr-lBS7gltPl09SXqEW5WGwlohTtYXD_FTrSkpzTs5MvvUHHQEGqbLUe2IAwLZ0qAO8J79lFS1XQVB5CRavATk8LveWO39B9lNUbtg9FwxccNTM4vR6H3jiEL26_iY07C_TyIgUKlgOt-tVXx0a8Afe1v9JlVE0fp3pNSChfD5hIE3nt0OIwN8-OHV0gzwNZ-CEupu2_E7fUJ_WWUou7S1B4K8l0C_Cj3_Ch-jVRz7pro5mspFkR_X_iU7Q6boKmy0eRdFqQ1PO4xgjj5-QXAFZSaa4gzvLNAQdLbcnNm5n5O1wu/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }
