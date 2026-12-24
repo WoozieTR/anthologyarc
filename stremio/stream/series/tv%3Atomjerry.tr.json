@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Tom & Jerry [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/YU93one6qZk1b947730T47ckfdKuPJi727vL2A0xJSKCyLUwHe9KtFzkqTLDJ3mwNl0hEfUE47uiLipjciWbKn0ImwolVKPrW7kH1a0TBOplfaSHURRuxJ42O3W2wSds9n6sWxDB6IV863f4IpwD8Pw_Qr09XzdWmy2PX0iswv7BsttkSPz9c4BSTAkUD5lkTXOo-RWb0d1VNXc5PpmZJ4mKBYvJw6k149zqGVxM7UfNypjp0P-p303HogXlnC_P7mxIrWPh4kJF7s_TVyFrScZB7JtzDtnYgGZS75Hy5MPp6UAvcpWAXGhhA3uj5VIt/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

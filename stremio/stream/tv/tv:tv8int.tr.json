@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TV 8 Int [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/wcLbICjKbS0oqcSOTzZVqJMna4g4Wtlo5XKTPLJUZc4fug6M7X17NwIyAami4UQ6BEhsxsW9pjZ_HoQZEWJEE6lRLQzH1D1iXyN6ePMP5F4ZfYYNH2THdwWaJR0Wi2RV3VC6NrnandVea4nJMH54Qzikw54pGpOoND8yjIt3pxvtr-0gwtKFeuB51V_6Tnw7hq3wKmEGDeouCDstLUDPPsDXg-FyK1inzKhOwnNA9tEp2nCi6kQT0od_NCrfGncPUVbMXf4mAIn9KSvKFpzp6oL4CmA_edQkIaJTP0miyjzMU5pPIkXJ6knpCHlLuzkh/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

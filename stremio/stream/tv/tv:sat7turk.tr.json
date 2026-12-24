@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Sat7 Türk [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/7Ic4pjjvIcu1Ip8w7yGJ-sx4gQqNhZIR3NGMY6I32VPqdmkvF-jDdeHqDSHAryjBVBVNLHL9GgatnqYwnReJyS9PeCN0Fg4xySCkIFaCxp0NFxygO1aDMH1gomvkug_I2dEv28Khvbe_0OzpgLyFiRhT0rukmnxuarnx-XW1a58ShLatEswspF1Mb4rtJjWFjcyzUJNBRLCVgHy1UFMzz_9mU499LzzrR0tOWj3gqzzmEEJWj6ennpxhSIM_MsEhbvkF2tp6I4dyXKBBDbcMNj69xvxHceI5EEIS0mS7_cMp9E7ZEdhStbrSBEIhS3B9/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

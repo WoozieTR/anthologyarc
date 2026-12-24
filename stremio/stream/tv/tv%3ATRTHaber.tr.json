@@ -15,7 +15,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TRT Haber HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/jB_BMMxYgWQKdcTSXAvQLGVK_0fOsb-P_DjjA1OdjXx0OidLuMAYziwx4fTRTCY72-pOuv00npalGVdSH2ZAsWdfy_F-y4TQLqYwlrr5uoAYy0RvCU3VH6BOkqvsOf8AcJBY_EA_WnS89oJAgnksud-jCxOvHB1HxDYC_uB-EUXEKZpLWqMVXXitbnQwK1KhUg1HSDVpneW-Qvn-ieruuFgoRR2wUwWAguW6ToMQpRekqizUtrwI_TOYWL0XoSXwHTnzJ5qvn0JyDsOcB3wPlMRQTzqLjm1uI6f_cCD1TDKk4DsNA_y07CPhlD5-S5jj/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/24Q0Bwcnik4bSzeFE0gwlD_B4l8BZPNnEKBnB8n2ZLdZKzHHgEtyPwmukAy94FLKl_K3vlTloy-KAhZkv32-FrBrl5bRQ-dzV5LqlSEGUdlLOhaBi5q6vnmTDovV-7qX1NSDhP8XNd3dRMCVPyDOiJONJd1jUE91u9Apy_DBi_WHMRfhDmkitUQTx-vKIEnQcfyb0Ovvbx5lzbkElVGPqqu6RBPc7A21Aohc_BGVoi7sj0Ffvf6aVzLyeXPD-frn_9mkFLJf8UNL2ZbYiCds_gcm0pHpr23jYR5ELqJLNRvQOHrUCT4SuZlpfWKFr_hf/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TRT Haber HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/fdCQSufMYIpfm77auut95AnK7mzcZ-Q8ZHhDdjajpVYFJ6Z1Nn3e3EH9D1uE7b4bybsL5fcd-nsHTqV9BGdBUFFm2rvXTUfljbVv-lmDxU1owkbJkfaJPdadHCulQIyOFYbT04knyETK7nmcO_XFgf57NVieRz_HC5b14l1iNoieIkFn3c5suMznDrSRZceMP_mft5saTln1C2uClDwi2FXio_-VKFqPZErZQalZCtx8yDNx1cYqugy3ahKfb5CpVlHIKBj4nj5K9Flqb0iefY4F-D-J1Fo0dfk39BA5zX-_cNGdJPe59GYgjqBZVbCU/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
