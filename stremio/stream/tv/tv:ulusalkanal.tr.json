@@ -1,9 +1,20 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Ulusal Kanal [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/OLwdTAFxjOPHjJUJ3VThg-9sOkGlYfneoEbGIKvu5cnRiD6kgLMMuw5baXslnL3ylmTE2J94ZhWA9stvevDKCjD5qzF8yNw61ZTWKTY9Fvwc9lpcjaU9hHxD7CQsRqTlk0DGnLiMsrkbn0uK9PXyZOb52gbxX8ye7YJ_SNKKK4jhbSD6AH1cHOcx0XYICioIC1PEDVpHZPrSdNvaiB060SRAcEH9i9zDaS-bFXbrRGj3G6Gj1ufV2qS0FbhqD4bwHjfH2ZG8Wv_rFth_unY4C9p5picJ_Zh4imD5l4AdnwsR26KVOJ-L8AmBeqreyjZJ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Ulusal Kanal [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/rWogF2QPrJdptwYRY1B7cfUrvU-cZtI0sPp12sqM1N4_GBtk09spqgDAZwb4MWxhGAJd1SG4lBFMPCuPIlQWl6akeL6ijc_5EG_HyHoiTa58Qd4SegbniYhM15JdxUPILbaItvD6UAnaX8yWVxhXtqX6aQTk96MRvoRH6i7g_8PiCeN2oTiYACdZw4DxKR0vxjHIekH79BHI_ATLCytd1hGUlsfUhgCBLwAu7gH9mDy592nrFS1fwY114z83wlAkKi2Um09XKI5ak9Bc6mDbeDi9hSuRSUEvq_4ERr8hZ6p-43IxwiNBtEtzKfKZKscr/hls/index.m3u8",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mI-wHnRmGF9uWHZqHuhqgfeOasc1TFPbwgLM_c4xXyQUu8Tdll-nYDQ3_phmBm6JYc6PHWMxJa2Vz_e9hf9l39AkUcoPjFS-V0m8OjCGic23qV0EuhX0B-ZzIHuzcJ8CCKNCH_iB7fqgP0rzbWt3eonGFqvx38T0SmXsrj1kAMgdXpLea0NLl--K1uEhpFZY5P5F1uE-T7sEXwR1QhVGDEs9yY_wvbG9Qac3iv0hhq1-zdUTEfR3Iwc6Ddn-1aB9eQefiu6gR1IZdcy7UBZ5Dm4lxwPp4ykF2BUApBMC8fWLdwd4WMhBp4lj6-p93u8G/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

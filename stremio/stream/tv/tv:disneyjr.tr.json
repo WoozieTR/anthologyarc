@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Disney Jr. [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/dfFUKg33HT5s5tbQ6y_Jjcq9yjaqAaybj_JZSnM_fKhME4PieSBr4eWcBK8zg0AmhIRXTWaa4VrNbBoji8A40xzYWQQJhFGAs8BYMGoTTWrEvLcR_-0TrgqTcJybVEBbcIDUx64AWS3QgemflUgFEYkZQjCXuehH9g0E-9NFfy_bIhcC8X-qext3Vf7-gK2MW3TUDyZBPIp_elnbHO82Ie40ue0OXOxJ6XsCk87dorOZ1-TO0wORvOqiABl1HnTySJIYWJpwhcdqh4O4W-XTuYrQj8l4VFyBmwDvo9Yt3ruGRnrTSgB3zBviyXVJIPue/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/G4JT-P9DV8qLFWg5Ach8DX1ocfkXZ9p1NJtTGjQy5UJpUpQ-MDCGO--0uoEFFr_D-dXx_dxBrrXbm7kKCsJyXipDTkt8EL3tdtD4sIxQ1OZ8KcyUPYcOLo76joPwc8fFj0szW5CYCBfZgeMjc3NSS1hS2eBQaYw6gPQfj2wJIOh6NRZULe7peFwRndN208ZfwXEBsV3CDIzB9ZgPhZL4SOoFLp3ZRthh4aupSqCWsBAs22d8gCzVoexqP2HAGiqlghrmVm-yOa76bq1Pezjfxqa31umvJCs6iCnNQVTM-hayEqsO9VNOfLkeUOhBN3Yw/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Disney Jr. [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/P8SCYzqCTfaclexSSixsjsBMJGvsocg0V_O_xiaepsFcWum5NoBknTO_AWh7vW0Jd5cMLPMdGGmS_KS_mWY4k8pQeOwDItq7aXfYWsIkWW4sfLWYJe0lqF5GCnoiDk4MYtdD_5gY6NPQ7kvdu8fYamzcnrmE8QYBrm_JpZgYmI8Hh4vtYAD20BOHGOucGYgpwzxZto1_V68TuZAVB22llG25wB8DloGIKcynAxHOhl9BkFJ7HYJiV0vUkdbyzscRBmonXwyCRYFbLf2LiE8dK-BWVqW8Yy7eNfKzYn2RBZL5C8zY78ZcNBRK5A5OajoW/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

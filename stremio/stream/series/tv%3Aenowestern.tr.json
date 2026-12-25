@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Eno Western [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dmzgmz6PCCvojEjHUkBavBNZGoTSJIFazkeo1UMea3u-vaA6XP1Op_1RsVsYn2SBVWPDIvwUupXyWEODXLgpyEgC_eMNQ5veUXrZ9ks0_5x_6PNBTD8vMbeRf7StxIE2Wx_sKhgPM_H1D3NkaMtetpy0JDAjPO1S1-I5w5tZzNoFMWnsc52e0i4z2zx5HUclU9ePu4rl2pX9gf0y6UfKss9htPKW64HqDIC8BWq5rAY9oaH0v66Bpc9BJX_vBLY5M0VUxPoRTzFb2et9CsxP1rPnIk4QnsHcuHqXBIwGLSITKa_8tp-umOTvRd7Sig6x/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

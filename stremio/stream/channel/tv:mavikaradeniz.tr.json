@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Mavi Karadeniz [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/0dkKw5i761ZsZggUR2oAaZglAxXCjclhnjPt8iXaFEh9Ow-1MZtOe1kET0TYpHULTPGy9XhxrRgQ7PHa5BaG72vWc0311px6OAjhix1uCqPdgFZE73s_Zpkb31S9jZJTJtqHU6cJTTfTrUWjTYWIRwl1rb0_8DP9scuVHiOSy7lXdgVi54YBXNHZFoHD9pJmybRaZPR4QhS0QozFSayAmQ23S0oQuVVUEDl6ZKwKthEnH8wS0ihIPHpIWS-7A0aCLRQfweu5Iu6P7MBZbWhmybEaMsu4Er7VdXhF5RuavxmTcKJAoGhfm3RB8OAy-lpg/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Mavi Karadeniz [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Wurtq7EmJuEOmtU8rFBmHXA9ZJ07CvDy9goKEW5k6hgqO3m83W8_If4KrDgoQAdgcT9wKy3AMpuHbdj-7feBFablJrnXD4tNQ8ZTxMmTkUz11IdVOqWiEJtQZsHKhspGdLc4KDJOaSy3hs3-CTWkpLBGD99SPbC7UfuJSP3oFH9umYtno5fcsQN1DXlSHahPRxaz44NMy8J_xTYZHrwIci8h24uc2yqpXf_kEGAJNtn511D5O08yJIb-Tx4j-Md8wmKLYGqrb9bBzQV5DoGQTU4BzJpyNc1ZyMe5TGZcJ5AQkTWnef3LlUwE6WvQsIWh/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

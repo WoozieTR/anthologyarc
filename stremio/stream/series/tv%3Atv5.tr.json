@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TV 5 [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ywmLM7RlRKxNnFr2oZTegLfAdqh385S_n1hXmWsYVj6lNzijzmX3Cr3ubGzVcYfaWVSAe457MgzNDDTpYaxMTRDrvB-49blZ5v7vwtuTQpttSTANg_yQ_szZjMNP2lVD4QhEPL8DHXeBYMcJ1ouqt51JIrt35rsJxt6W4lbDO3b96NVLSzQqS_gqR7V2tnpB9TApyFjb4_-GyBgPieQD4iXNti0JTnuus47uWJYBt9fz-igUb3kHeBVpw9ILd0dyzOLB0GzQ7fMtcnAOuuF8JF-ezRysjFXrayQd6GfGGk3K5BeVAQHL_KopGNOGxSQz/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
