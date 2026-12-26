@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Şirinler TV [Kool.ws · Sunucu 1 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/q0-ytfgVyQ34-_klI64onHHdMvlK8xF3cn3IaWz2LJwhbZ0vCaWSfP8iWE8phWZQibwHNa8xbVd1N3s1GIB19pncG04z35PlOgtGwlYBZQFOnGIeiqG-NRufxp0fOTL4ctwvNaIrGX6JoEYlZ19b3wEWwE-uZ1lCfIX6Lfez_KZOEc33y8QUZt5GLZX6vgrOmxzAHE5-EyRZ5pAdC53NZ4QumHrEIs_pepY_xf51IifIk1d-0izOXNsm2n0IJ0082MpRIllrC-CxmMpt3PDv0SF30_juYuOADMvH4ryAekSXWl1hPEgKv9FyAtZyLpGb/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Şirinler TV [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/dRFVwEYLYBhDxEAKBiRgaw8DzpCqV1hiNFxguOFXz9bOZaOHGb-wyVf1_BrwjwDb-DcGmbbMyZ9rgNoOL_eJsUGvToeaHCnX56ZoF8rTt-3FDl6U_u5J4kpZ_K3ZnACpzMNLtIagA088V1oPxAUk_GgMt7-mjBD0AKM5z3G0Kcat_ofwr1TxrIBM_jX3n0siXvT27hSsiOYRH8ASywTjnv4w1Yb_Tqp97UaxUu9VpqYdPgAW6Ju_EwTpsZajvsoLwrYz7VaLzW6qX57fd4ZxaDARwN948oXJPM-4UDC9l0KZ5SGFyNld1lOAMSI2lu6K/hls/index.m3u8",
+      "url": "http://31.43.191.140:8008/sunshine/Cf31yCLAmSshwLlBcuczX8w3dBm_Lht3cFJ8g3T5AXuYIcuJ52qynFlelEO_j7HpoYvklhnoKTFWZhAQEQ8T_zyD5ryvFUlrY9Ut4n4i2qORhtV8Y1zLWomwXuAXS3fSP9SzDI2TWDTW8PJwyOQ3tpGqY07xIGZhc5NDC-4BIb-7-Sg1xZ62WZPb27qm_8VSIQCH6pDMXCBgunTukGy4MgbBqhivdvTunJU5H8E9yhPvKtIIQ5682UtqWDMUfhRerw8zuQLOFlE03pWyWJqCVQ_xdTq6ACrsOGG-xCVkJNIILmwwoRh5xYfA8adrwEMB/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

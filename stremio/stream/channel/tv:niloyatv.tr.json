@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Niloya TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/QLZAsylzAMwL1F00HzDCmvyW_-HOwWfLX0zZ69SD_9_Szcr3nIIsWaqzMc5yqBQ4J6xUlK2vlgqI6NIqhZxTKunacs1hapnbJp8YIJanRfUCydgWd_f7gOPu0EnULbi52CkttfTtrLZJ2lla6gSTKHdVzcouGLydeDxBzjNg1fxrJ639oSq_H-205GeMimgFAd0bpa7eibqyiUMSqhpD2M0ix6QAglJoZxH0PRUf43HPRTMcgUnY_qmwA467Z_9p3lBZuqlQPR1Kg_WArx_GO1iDOK7IbrJMODPCM4yujdRLW1DmKJqRKGP2sfwiwaK-/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

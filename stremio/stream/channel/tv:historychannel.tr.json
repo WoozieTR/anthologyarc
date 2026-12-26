@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "History Channel [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/cDLQrKF24fkHarDc3H15lDVCXJH25UWutXwhMCL0nbMrg-uxhhAgtbsHqg03u12QzOCgEaslK_mQXR5Ar6oHmQNeEMp2pYUOoAHKboS9AIYuilkgncu830lxvR677makfrZjCGSrUwyesxLatlUoZb-JQ9kzcstx4E1Bq6NPOGVH0OgXFdj834w89ICIcOp4zNxMviMW1Otl_cUCRPxLrsO2pIToQMdHWfcYdK1tFc3bZeLd0kuyKjOIxYhkZ01F5ENxOME7CTZjQIfl36Yr4eNh0Y4VjjJLwX5f1bJyU9PYayPZUxHZDlr0YmIpu1cQ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

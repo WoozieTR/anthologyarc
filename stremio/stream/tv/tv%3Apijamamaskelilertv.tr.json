@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Pijama Maskeliler TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/Q7ZDbYTePVnX72gARYg7CWFC8MuHRMJHXVkgTWEnDFESoY6tpI75fOgswRSKRSsu6mWfTtxZbPty5mGi7ixO2fysco5Yk7i9R57xKD0LzWXMdvzoSIhdyWGhgrWNBPd6ZAQqmBjPZlBzQp3BUjTX9Sh2qGNGAPcWNOeBtJbzxsZrPWEGTUIXPdaYF4mz7-Y8HwTvd3M8TdY2dHeAxNY1OzBrPKvlC6qob3Whg39KCs7hrTBFnI6bcN_3VA5_PzN-vFyPcm9q9EPMHdnMZI_IruOf472-ZSZYb2q_1puTsbg5ZwPd4ee54Zd9iUdqJ-91/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

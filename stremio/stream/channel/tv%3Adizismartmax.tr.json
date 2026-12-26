@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Dizismart Max [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/hH45RBJrA9OtU111yKMj2PL5C4AHcdV35T7AQa9rWJo39V93BCvlcY7oIIPSTBdiQnWtsoxK29myhvvW9h8NUBaDLI6Q04FSwjNiVS3nBkOLZcnrCyEx7fXAeqKaNdKYmuh70d6SfJ1bJSaz4KA04pcOzFxpqOKBQFVNGRI1VEUYVdC1zQ6Nu7878ZjptNZztmuWBg0ogDAoip7VdnZxP04Mg74eWaPonScdxC-xDhlenkjxSAHrByeb7eANBIgABEFdWH78sa7Hu8TvyEPTNWlf-XZo0YkfKkCf-MjToQ42I-3jsFLkreJnuU7d_2Iw/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

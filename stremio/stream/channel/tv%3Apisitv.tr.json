@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Pisi TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/3NyVfFdW0maGcCExANCPRCccB9yaT4w6CCnCV8SoJnzglE69d-b97Iva0yvxEP4JgLUSE4iAvw-vMFsHR9pEIe4tHhjwoSB4h3CbeFF4a2WFh2lhEq8Zwhrilotjt04MnDY_Y1fIN8grJzmYBwar2WxeL8NGl5Uea8yn_6za4sD2iYopJv91WUKdO77H0GZK7rczaibRW9xKC0tvGI8frc2ndYhYVHdd-b7YiX_3VFStyNXoBzSsc54Iq-ZeqyBR-yco3AXO6IJDCdDCb_xFJmDAYtMpJT66BWoTkjDpYgF1nvSo1O7OUHmxqC7-is6n/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Pisi TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/L9rd_LOM_dg37t_ZFY5z0zwwh_0FmdqrtouY1tQfw3k9cvA0lz1pdxWRw48HQf158h4wq12KuHjv6B4l_9rKV-DaxdtKaFnslQtgzYVeqnNelLlTdjIYdRrzUdo_Ekc74gTai49UHuzs4OBCFSZsr_Fe_yg6VvZRsuiwqKFXARazP9r924jbvwShc9h9Dsrfazbh1SgoNiWTdNWp6406u-tWG2kMv2cZQn8jDiJ07AQR4W6mK1sPH0jXsv2gmTvPkojtkC1jwnf0nbPh1a29CHPj1n4eWP2E0_dajMZF0DxcWkZmcr7FhDOiMLvWGYYl/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,9 +1,20 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "beIN Movies Action [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/LZugGy09V-gs4HyZGAyZSdjCSMfv5u52j_TA4qKYiaXa8gYqO8EzHhevhje4JlWQIPO8yjvuQPymsWh_-97ZEcFNh4Sr9xhmZcw6jhD38Z7ksYsUa9XkDExjNKCxpKcCSpwuqlqOVJtZQ0WlsDBFEe_EjKwERHc2C-CX07E2WV9RWknb9pSLau_DRfWv65dUTaF69jI4x64rWbIikLhAxQqw95FKD_SssVll4XbABV6P09FeDW7_MO0KtIRNsHH4niuLAMeoFv9vh788BKXgnIcGXx0LxyzVrnzoHhfrlEvXQ_bjUaOkRsrWXm4Zv93W/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S7 ⌟",
       "title": "beIN Movies Action [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/B_R9I4PW9OSjpKRTiJ-txsFUGxhjKJpNKbt5DGocsPPhcSTytEVMtPpPx6GfKipYbMXb4rPLtdY9t3ncPXMgu3cqJHDffOJ4_it4ZnYzLd8Kspwb0xAGsAXAcgo-XPZVyGb2DmTixJ-KUle2LwAJgnHtuzXSePKKoUQDXdJ7_dDaSz4SAgjiClM9IFtJVnf3IQ9xSa0mjKjUIn75eD2nilJVw_7kb_fOnCI5ataXGVLo0XCxPq8RfWamlL7C_roIJsB8BoyfOx6NE9_Brfc_R-fJvUs5FNMuDC1NsGMpLbpAOldW8ys7ntkZ1woX68Ba/hls/index.m3u8",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/UaXLLWYu6MRjpLfTcw8dJnd0kFB9GEVFgGW8_owSgwE-7m2dGuqr2mPfH_dUq6Weo0tb67b8NZSQ-lvP9_gGW6vPL9D0LvGFbRzeNRmKKjYPZ98fU44rVpHt1yx6PjA8xlYjo84ERBiL_F6McEHajzvusmWsHsnke5KghoOAPNGvWFLqPvpxDS2SwFmcqsCttoamo_rO5qvr2OGQjA879MqzDeKWmNHOjVUUH7aJpUjEkgRYcIZcYD-mHse6pv8ndJSQrmkcqW9pO-1u64rWfCzzoUBK7lVVz_oyqeurD7Gk6sb3tP-hHCegM5ah_Ees/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

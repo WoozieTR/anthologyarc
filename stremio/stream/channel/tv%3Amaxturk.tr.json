@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Max Türk [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-YT19rpuC6AFlij39Z0o55jcdzUtsKaV4Ppsxn7jYL0kWGq4ONHNgzv3Lu_npLu5MCcooUZvAZQkEX6BIBCm7T7IBOwfqeOW_qBLYkQjef7rdm0kvEv1PxtfuxNwEFfCheQ0KyVn-aPzIhHbQ_JArGGhyLbka1IImHDLxa6wt-OgqmmBdZ5yGYKY-k5Ca_vlZmUehDMsskQYr_q3OncvZl8jzJNZzYwqhkQKJ76-luV4_Cm-41OchH8ohyT3N1UwmEhLZz7I1WSSEyK_DMkGIoe0kQPH1KbCjU4mKvECxf7RMbIQU1r9AiOhUvPAStKf/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

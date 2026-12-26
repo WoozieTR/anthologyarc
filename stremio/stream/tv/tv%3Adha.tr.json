@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "DHA [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/fF0Jz1hNfRvzXpKVThm5YHzmZuPmZKyYRZ0CDfvF_Q6AMevjq0sQ3TKUj5tTWaURAI-kFYAeweHk917_ZApVnFSQK8K1l6bZ1ilohkV-U0hbs4QNOYYXSw5-GeA_gm_sMTlX619lU5fo7ajbPgm-jOL9w6at_s2ORG95O8_St6nVGXvO7vtcLU09SGjKthfBlcgqqIc3ulR8hCUY_rSW73M34jOQLeZwTdIPUWJqTWxxDoLkgW-z2Np4baPxngbZ5nyQ03PjWT6gbA3vXsBDKrQJAGLkiNYUA-e2m7kceFjMo8LrDcMasJai7rNM1KbI/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

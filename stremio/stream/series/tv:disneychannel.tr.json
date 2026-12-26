@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Disney Channel [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/I6E7y7LdgnckS4_t6xxrBFgqiETURW5U9CkIXCs5x4odJlq17qGwP0I7eU-SM8dTaZgzUXS9l33kcHXakPdlSJeMTH4jDaxmB4KppU57jOcWIwa47eh4L9Zhkb7sE93y-sw4yJzVUQn_ws45ac1GMMgmNQNKkRnI8e9UUr6H7Yev7uQNwAht84YMPZCjerzrlege11YD2hmnv9YsjHyoTPZE-ShbO4JZmYxY-ChBvTCvHfTIkvFVEWa-yewIaFiYLGPqAFXQsrXlD5bPscfFoCTIuoofTueI_oXIV8slqh6BSAubHFXlsg3Unw4M8UyT/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

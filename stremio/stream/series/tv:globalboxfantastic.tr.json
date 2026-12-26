@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Global Box Fantastic [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/az6zdrMsnVSXz1XXNz6JuqupH8RvPACMRXh2MY76C0_GRWdV7iuJkufkgAxJSzFoJ10YE7Zf8VTHtoZ5Ly6hUHcYmAugXW4YfNoDOv852UYgzLgLZHUzPBndOvZDIKdUfdOvwhQstVC-6VzR6GNW7PCUf8zK1hy7WP5oW976WIUXzZzv7iTGEZpeI4iQU-IxcnMqJUdDUrWxhrq4L2GytifnkN4tR-Vo9WShfzOQu_qV3XJ3cgVkCZhKlsaKNsVcJiM0ghn1dzRlydmoWaItB6e4qbu6HElZv5J5n2RnPP9uGP9oMuZqjiz4Pb6eQK8d/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

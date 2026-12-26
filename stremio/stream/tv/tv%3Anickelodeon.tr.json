@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Nickelodeon [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/C8BtFDChyMAAuRbnAEHWuzX-AfoxCnSdt_V2AmAeeGrn1EHluRv_gPo_MG6yQ06163367IrR5IYbr69ylIch_J12xntdZOYMbCPxhVzoNzK4diCTfi_sXQkUePu4AjNamJv_I7vIW1B0iYB2AcsXxDF94kNKcLBngHnZJMBNxV7GBetX8NHeDTDhka8BHJOeuxEQucD4UOiFbFgs5Sjpt8aogsa1SCwDHK579ZSZVZhrgK4HH6pkX8e0LTmmOlmfJ6RrN_JHRCzJMlgJj0Kw1_hZBCg3xLvfUJpdHYL8EhJS5hldPmGl-LbuLK2XhFcm/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

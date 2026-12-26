@@ -14,8 +14,19 @@
     },
     {
       "name": "⌜ Kool S1 ⌟",
-      "title": "Bloomberg HT Ekonomi HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/9v9k-QMidKcOOI3_4YsosRYZnK3yEnacl2BGA_sDD41tkBmD7XzE_0nA8GqaTDEiuIbl-FYu-7sGzlCb58miGZvA7FtKTy1jiBEwUon9qt0vCfrtdt1dWLu5VC7wnkNI2KwBVYm5KZ-ADGIj-Uxbp7gtEyQqliXMcLipChhknGdHnQm0A4khL08yklSDz4ff5DGzc7tbU2cqHxWYRJqnBNsmmHMSx9e0EUlrL8SdQHhkGt2UGn6prTt_EKWUEZzZHWIVXrZ3R1f2OnY5B6lITKlVl4IRFDjiBf_GBQ4Be0LSpEsL7zFPVdZVULcgB6cd/hls/index.m3u8",
+      "title": "Bloomberg HT Ekonomi HD [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/8eGTBb02S7lePerZ_ErLDnGSG48oZduTcfow8zqReP9vU5b5W1faPVow40r52WOz8UimLVyWT7drHVgU0KyeRdJpZzypm29ZiAvGoA89f46ZJDcZNKFAylY6iB9YhMUpDImYUZ_gJO5v8bdCvuM3au4bR9Sx99TQwYpp90qzxY9BpUDH-c6ewYnyJrMuoXGyVyUGIa46JdxkOrOETsO76YyhoKlyXMuX38XKNyQOKZTZRdUE5zEB8YBH-gSqFwOjJr2EOnIFz0Hrgwue0202Ulz8kk-jLL3unSAhjGTQsdwa3ujIdZw8IqaOBIomBm6F/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Bloomberg HT Ekonomi HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/2ZaL-xJNmpXAdrjHfxbVrBM3LNALaHn1jc9rwMws8NDW3-zFyGPTzvSNbhnG_LzjyQggdTo6h_TVxNKgLcFB4m1HOEwaf82w_kyTNGmsH9wF3bRAWbukzaJZZ23xvo7zl_USgm__m2I3Llp0px_yDFlEY8Xd1USR9S4U3x6AKI1cXfoBJ8wrIKyCvV0hHsbRqNhjRNmO0VzIf25-4Xgcz0ecRvJwZJJ0TAHDPh9WsUIv7ueRdcPdUKY2n_-YdTye02NmXGm_giez_FHL3qb_c1fxRJLlcD1m3vco1jiSuksa2wjejw31lSVhnLGMnYg3/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

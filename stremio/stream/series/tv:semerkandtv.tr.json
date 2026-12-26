@@ -1,0 +1,37 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Semerkand TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/ofR12XoB9cnj1RG1u8wYZLcIjrR8xS0cJs8SWZxn-ljN5Qx1xJRJgA6LMgVWAxO8yB9nY27n9hGXZ8oalC3DCENFbPG9qtfga4YzA9CfdDAYWv836Q2tz70sH9hFljcqzMKwOEEdKgWH-4__LLBMYrQinPzXRrEEcoXPVwE7RGN3M5h1Dw0G1mGTdgFa3k0T_0Cc6hTzZWNE4oM5ECsg0WHQVhqi4AWG0R475lwbIlXC91Fvbrrn1-ieXnncLI7MCYyzAaJoRlDKPB23t9HHpLt-jyOCx-qqNkpwjEUkfJ0rI05xz0B4zCVjFORikZbh/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Semerkand TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/0ikMCy-9pFIqBdSoDo_LvC65k3J7EPtPA4LjruFIUWCXCGPkw_gzWkkqRVYpvdLEtIEI-9AsFL9oR9F3luKs015vCwEK2zeDiVJ8RSx5WYEFdbLPIBTBSbC1EEAHUjSDr1whM9QzfKhpRMYvosSNoJHQIowBKfcd-wMt5KQtNzevpeeeQcBAANhDQUcxRJ0fq-YTnvPq_WeskSMWdRqjMzgYDwosJtpuwq9GGv4XGfhxtqE8Sy4cqisoqEyhRl7RCNLwSffW3b1nnIFAkkZ5phLR8y8ZBxfFxKgnL8kFEKk9wRGCOSaf8CYNWxaDvSLM/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Semerkand TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/GBPLIYAhBgmJZYcvVEHjbWSgGezwufl7GmWIOdkTY1CPM5fC6duKrz9ZrGHFHYNGjXYqulZSak6MYBNf8-RdmPFWs3im-FwyYND50ZFwN_Jr5owrUKKI6pn-P5Ig32bPRvzRvEx2KVysSQuhNHO3MYQwINymciBQMaXEnkuBYrQeLrPuN_HMoVvTZQI-j3PfFjQOVdwHa6YrBslsUszTPfTRhrvselFYgekCOPTMXcRKXfD5hx5WXnvH360uhKb1euJGgYO5mIkjyOpQNTaiKqGGF1srgVPSsOW1F2fJqW3uNYW1rY0TgqqU9tYld2uQ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

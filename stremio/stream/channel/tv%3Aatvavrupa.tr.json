@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "ATV Avrupa [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dBszfjT4ph50hRAe2JdgBcU9_7QiQbTvNGlkgjHG7sx4p00t1etnnUsz7u8V0nNTWIsK0LlBdVzeIvlfnO5dm640AGME1fUB9YLdvgWGgvT-HCy6nYMX86IywgTs2dQSdl6ZJQwnDdAD3FOjjfdlIp_SW1u2rgGzh_cZSPf-t_RyK8tZjieF0cgIpgxnTT7fLEyy9XYojOjazs-dE_116V0ab1T2SDlxsFpmYKV5LxZpXSzJICklEUEkyLPPeQj7T-dG9rKBrPML3uNPKMBsoum6--z58EC1oYD5vKznFqwOpA-GnmKlmNGKf7UuVTn3/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

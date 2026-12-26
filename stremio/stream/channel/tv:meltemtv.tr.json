@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Meltem TV [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/GNyuAR-psytKoG5T1-ql-kUKJqjPZ5NyBB2GeWBwmhmcI61-7dkLILtLLnXVWZriWTPvZQLzmRlFz4mVWF3IJqAqIGliIjKkPMTdqNtYQRuUyfvZ6uDXvfcPBWyJu2arGQkS9zgnY1Osvu-kk24FdiWJVbSenMXZwQin66KsQPR-VXyFdNppndC_soowxwmwyJJ0Us-LK8GGcfUBTpzDeTyZmJEEjhBx5StpsslC3xu8ss9R3Lt7mlBJcCP-DePNbSjDCQuumLe6IZIope3HD6n2cFVROlRXxc5KnSNDKW9hZTXxng5lus6NYk5W3UFo/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/LHGwRVe_zAIO3dcftWA6VvUZkGNwniixZwDi5Xx4GybdxB_PVxZE5UbTkzmRtlGBTzgED46hKC7uLPGobg1TmCJMQjO_ocobIimmzyyfq-5dtTfQuvA11L4-_JHupZUtUMmf6nNzHOopROAH_OIGncavV1znMevP0roHfaz7owK0zjWHG-Ra3_DSO3G46PI2ToJTxYcO7XrvgI1Et0BWkmgOHZ2QbwTbUfT4ulgHPoyaCY4cFOJtCNZ4EN7wmXm1J_qiYxZ16u6BLznqxaC78MWb4Rjy51FfL9Kkz--rFfL7P9BS9vrI11Rz3NDoYIpd/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Meltem TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/zXWrphmZ2_rRlywO5hhFj3xOsI3sqBpiHDeF6gVYS2L_Y-Sv6Jg2Df7bQeMlqQyDeJGdjXaAPgTtns4uTMgYP9xy2fUL571akJOtJfPNrgQl3hK9daBOcIo8JfnZ1kr6n12UhZkIVUPqREK1dPyzBKsgzwa3Rj9J0lBuGTHtkCLRBC5pAmqMRt2PIUUOooRURH_1PlWnQpBWcDAKoiY3E8R2rOxaXznb7VUutJ1UkvF6jNf_lL9dX0D_9X59ztjcJMBPSzijgB5ez3ya_bQXuVb1csO2N-CsmYsA9kWVbERZRXTqHyeK10tt8As1fH2J/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

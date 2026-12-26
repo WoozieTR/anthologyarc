@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Dost TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/92GPlcE9rhUJ1KWdzKbuzsFrtZtENgJo0-FY7qPLzk_V-churJNFVCv19p4vGxpD1rThE-kyJOaUR4h4XLKW3YYYGTb7P8_eb9BLUy0FRHDjdWteE8ynC8CHYNPTXQJjXgyALPf_xjMnfbUiXca1pbC2shUhsu_EMUjfpLEs7FAa7Rs9oRWLkn9cUa0n3J-i7S51qzc6IY192KH_6XwbbuFxtw_XhoDvyB31EfCfpqmHRqu5ychnYR9U8YhAqDyXS87UXK5ONamfY2Xtj26FKrvfDaBR6abaO1CehCEn5ZIHv6WCByjGT8Qdww48nMeC/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Mercan TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-0LX5teZjCbe3rNYO4zZ7YPSZWzb5lRiFpl7ulUq1w0zQiNj-iiFCpandlwr2VHYA0eJKdGttJ22qkIFYt3Oyt3AQYWZKZXkNJIanz7QiCf5yKXdDSWGq6D9Z6uqtzT2z7ht6RoHcvcy2i1ghD-lJfG0_bqyZXzXZ6dR-62j9b2AO8eqilJJfjyGnxBRBrAUHzgVbePH7S79aVwX1_ZTEdclkVAwmrPMpeqgvI1w1ZSZNl3qU5W2qFZpE2lS06gsjhOwF75wH1NJSUYCZrGIgL3Rdp1cIvtmYbuLU37Gk-vhszuRHcqNw3Ixeiy5YTqn/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

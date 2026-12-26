@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "TRT 4K [Kool.ws · Sunucu 6 · 4K UHD]",
+      "url": "http://31.43.191.154:8008/sunshine/AlEB8QnhN4HX54H6cAlm1wrHJ-ZcfoVoKK24zYHdheVux-VBVr39eBa7KYXnwI_NXrB3aH3Dqb9oVl7oOsqpU178l4NCdlornccVvNfYFMgoSd9NkdaVbR9ASYSs68PJUUAd5E9chaZTNQ_bWRcUd7UDEc3Od4z6gBk683ZUHw1v39iAQ-k5ijPJcJZFXvstJC3eBmcBvu89PaO3osOGRPgmdUpay-EYO6QyLrJjOz99r6LM2T_PxEeQbWMJPhDKwbeIoheaYwCTAg1Mi12rNAnjPV9F6n4Q4p6r2y4TJSqSJUT71-NBeJ3F_N94DGon/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

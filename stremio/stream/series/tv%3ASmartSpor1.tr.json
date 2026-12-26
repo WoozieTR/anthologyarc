@@ -3,7 +3,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Smart Spor 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/TbsdecPC8T-CNznABVllPiZ2zHKH7o1qY_OX9INwOSTzmcQGp_TX9Mh7aKBtxsa9_P7V9NFmPQ1udfI-gW4IQRJgeOVhkHEq5ngeHZChvTgQmKbIJt-tVc5wFmuwKefs0EUZqNwGQ_pwM1rlAc2cZZty3tG5hmp_Vx7A3bscGjYMGruTLZIbYrSaTkOePUgJ_upwTh4wxys8J1kdNk0nvK8nGuFbgwUcZPRUjPm_cD4RIn8Ko3kjlakWYv8IZBCAE-6XtEwlxaG1rcNURcS14opbGrZalJEzFZmkDNTpmhEwOC5DQ9Nnppzzq6tdfp0l/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/evexCmqK0r7yqWoi0WH5AM9HwRTsGPD1C1ljNapw2AaDpnkeQxvXfY-xWmaisff2rhD_UoYZ7GJM-Am_0HK5egpfjaAGwMeMbwrZQxXFuCnyz1mNKgkoHENZw97mye7BJ-q-R0OBhSah1CbtpoKtovO3QlvkkmFqb8kY0zPgX9IRbGCk0BsUQcHrSFC2_oZBlV56WN72pvn1GJqxEQI0QPiqECGnF7X6ykACqNwbm8Gej7Mr2WRbbvpanEyIDtBhLPuFRnIjJNX9180tyryphBbivx9XRac2wrQQoeA7aI9os_5NouX9OwiDRrUtxx7W/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -17,6 +17,17 @@
       "url": "https://andro.lordy299.click/checklist/androstreamlivesm1.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Smart Spor 1 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/VdSFAter9w-fSOJy_erS_FAf6yd3nTuvQWS3OobZ-x8CPJ8z7TiVyhz9-uo5ywU1L8fU0O00htaGMaEx7tKelBpW1nvYQbrI4jkhyn-F3CED0z72xAr8ReJu9E3gWMwLayeGhhwerDVzARng_HMp3mzdyAGnpDNkmQlEPVeB7Qf2aU_lv9CoX_272d7X3dhwTkVoT0wcEtx21wy1xjlPgq_q29RZ7HjK8OVgu9MmG30CUVro5_awVIbtVINyJwCgl0Ud68kXeCFMLkhWCJNBw92TushyFf6yAnuSUJRwZnINR7g-Qgxi0hhwcTEL4J0B/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

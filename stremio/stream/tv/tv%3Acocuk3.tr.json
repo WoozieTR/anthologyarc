@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Çocuk 3 [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/LJG505gaJmNnef8CaFVYrgvIl16jtHWI2pJHSd1lhGGQ18GeGBo1pkjw5xOIQTjHQih80MalhNWU4ndo07LdzK6i7k5obSV53AcaKiXCY5VGiYUyShGydr0PRScp6FtWuEq_3PLjMfTjgPcAu3bfEv8O_rA6qy_Sj7c0u_11pF5K4vj7UXqZMznVNhfTPkyLe6tqWheQkCzWWVoBuD4HPV32H2BW1meuyIrPQe3Pg_dIY9051y9x1v3w_TTzR4GtBPe-bSukbzMzF6WTztuVjRMJC-vAqcReHSAGoq1LjYWGY1N9TxWWEAJFks7z42YH/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

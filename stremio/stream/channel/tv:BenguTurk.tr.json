@@ -15,7 +15,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Bengü Türk TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.140:8008/sunshine/9ZHyrqApPeoQlFplkeJGCX9-M3tJ63vOV-7th4XQwmWOuFHXSX-DSlrcKLPodsQSg99J_HFwtyv43oW1cDgAWYY8wi5zV9_XLqtB6tn8Z07ODbTD6yqRLY8AXGo5Npfh3YWpbkIVloWlGTvoM8C_B6rHDrZWz5bkLQGMf9hjpHtV7hQI5tOAHPDkfsiLL49dr36Q2i4RBLRZaH12xyh7K9IA_XiI6W5raPQbO0T1XK93e_jYqbEKwze6Uu0QfbK7RizWGOMWjkIgRhz__IXs6S-0jwO2RA4_G2JE9DnVhlQ7euhLtatISa1yOL8F1yPt/hls/index.m3u8",
+      "url": "http://31.43.191.140:8008/sunshine/FWk2dvT2IOQNMxko7MhWlMBveILVCIZnOawyIkBNWo-PvkR5doy_q7cEAfnKiEZ9ShwIpZJWScHaIu1IxbdsuwdAQYiWmoKtj3DJptDOB-HNT-TuP-hBtmx1UqJWk3fuWL9it7Obcsbr8Nu8_7ZrXGoyxKeY5vllH0nl9fTx_Nue4_u56Woo4k8ZW1IPR9EpRhYSMK3uTuYL0KxWo3IsWmAE9XNKrx-YJGMzB10KO2STBS_fMEuDgoQrnIPNwuK_Mu_-sWQG5kZsHP-X8WtWxOGAriBONQMjw-JsxRM6z3hLPnJvQRFJBSPILlfm6ZRV/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Bengü Türk TV HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/GEYbkb2pGgaoiXhheGIMV8HGugFhqOT-XhEAL5zbdASTpZ-GhLNeA08vfP03xmdyFxc_D--ZNYdKF2LZAZbq_FKRgskY8KDOKjddIH6U-dbmIk0hQikWfLu6eVUYnt3m9yAtm47okbtT7zRjbbkYMK1aGLkggJJaU0o7cRE5vaXMw_bT02zKTUriyybZ-qxcmOc2cfKM6wDVumHAJv_ltpl0LznkBr4PFSpxkU5c2we6fAr8guPuBCwxl34V5yAMQRkQK9H8-cQOW83asvAo9_IIXZppiY22Eo-WKXRgFDo-LUMBflBe4uoClXSx9Pvo/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

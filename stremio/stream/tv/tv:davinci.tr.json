@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Da Vinci [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.140:8008/sunshine/tvgyYx0k1xhHRcDAE4kIuyjcgdQuCqIskd94eIsPoi9LzVMnIDTmYY15JAT2ZvcnpgQqa2UTXjSktUgqG9JJPeG2K-Mk-XMp6uCWh22r2sSVfKmbWJ0s9Vd2Y2C3Wj2-75WOVdY85tuNJ0cv6qpKhNSAC2ojxufrxJAgjkCpUbqiHNztbjYsgNTwGpxgqGkX8lZe8T-YuXw3-JqzrlAQc-9ZZfIr83NyRuXf88mIzGK47dkpbr8L-ArNC3HEIkaSM6niEzqpXn24NZzFt-prps8Itp67DZz1cSjUMZ8I4sRoT_Pp5tMTENGiPkb4MeXZ/hls/index.m3u8",
+      "url": "http://31.43.191.140:8008/sunshine/Wz3nd5DVrW2039o4gd5AD1HCStVfVwO7Ai8Ai1oI-xDDQF6jqvQ5lGUZFROq0omfRrF13AUfaMX3NbnnIJud1PjIxS5gg6t42dpbVBp_yqbKX2rSsukiqW0RePjPXQiRfpRIj95CDCcSWrFB7sQVwG84Bagfw9IeQWm7mWeUL2tKuiCv3UgIcd9WnnDe3abAoALUySpPhIGFqgETkN0vtp_e9LjwH8ti31Z7SxH-m9R9mWR23GRT5j0Fdi8t5Eupd_SOPZQPR07nfUiLWXcLSA-xaeHs3-t1G7LiVfua-1KpEvX4k4fuRCIRHZRV6CvI/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Da Vinci [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/tUqTw8VOJxYrD4r2p5GMDhbgeFQnoyrdbLs-CHPt9rDyBrAUe-G6D-fWfmKPZXA6P19Sonb3G-4BCEHJ5nJWq1PFxGqwRdGS4n4pmmWSm-kDEJFAgCoeLLrm5qj2mOGXx2fXfmdmm48oPO0bPVqqhSByM-_hIHCYVx6aZP4k6J6O5D2NDrI9a0X3yU-EUukcx2e0J-sDtJIkyCIhnm6ORfk9xZX_AISzonbJ7gMjaNjtpgDjmMxTBJoblJrHUuoTshEOz-oiPvCTN82du9KSu-fWwM47m-xYoWW7ZnL3CaJ1L9NgmE6NktCQOD3FS1An/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
