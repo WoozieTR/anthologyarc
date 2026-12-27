@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Max Star Wars [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/W3tq-w9zb96QECkOMOVuscrBZWxqLB4GcNyQU55C_MH3IhdxRrTzLoCeJLzNf9wkwelUAuGT-nIHwR3JAs8UuL3a6vogFgyqR1FYuaLg-jLOWBEdcbWNmQqPc2UvfIzwRh6knZzc88VLgcoZPUWgU-QMd9wyVxd6eGGbDvLYNB8NsnV5yif4p88V4vdfKya-a-p91fLlibXidPPrgaQTBZBQLnAVBqYXXkCNe06OrPlEm87_3MQDsRrEiWDm1683q3YS8dE8qZjxBLmc79c_QIkvSum2lzUEMgC8F4jLhB7rpEtUaq6QOqdb1eTquSQy/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

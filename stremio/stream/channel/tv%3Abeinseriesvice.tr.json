@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Series Vice [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/Uzr2ANpoO9ySHyWg9IX8QyTZFKFm1Zf0ua79RZk1WGcKIeEF3NGCmtaJkjVmfxCNAKf8O12JJZdnT-LTTaTMHd0VCF32hxyfVYSvFKcyK8zckNIK8mcR3wxSRJ2gcrCJ-UuT9OtYLuZsMBeKLBh2B-5qi4FSyviQQIDWxZj4OwRWHCdWsNh2UTa6nZDfRLOFTDuLKWMcE4_6fMQ-6h5Xcx-Jqk_SHdo1qzD4zNpCSWB3jpB9MT8-KsdvwWsUguoDf0vUx8Jr9wdEUYvK1uoclbXgI_ARBu2gVsDUmeGczZFm30kwNoHkk_fXHvKj6_9r/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

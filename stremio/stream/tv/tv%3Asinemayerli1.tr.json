@@ -1,9 +1,20 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Sinema Yerli 1 [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Bfn0aodZ40wBaF83XKDxFa2PUBnagSaD4xEDrVqQ1n9pUDp0MHNHrgByYYBs1-IphkYmudeh9UKBPDXdH6-cCCP542I_GGdc7ZZHWOL3kN8Y2O9Pj3Gotuip_3Ew4lc9T14_yurWFZq2z9h-DGo4ffQ3EKV-zbNAg7jbsIMiRYQEk7cj6536VDjEfd4aK2YYiFlAuQjy853kC2i9M0d0LzoRbgql6WjO-G6hipI5GItdTJmwhZ4qKedZA3awYlMwhNY8T41M6-9t02Gc00TJ1q8wdVaTXgE2MaS8nAiShEJ-HhOG-GaGIcH1JDNWbZbi/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Sinema Yerli 1 [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/kK7x8R6AzSutqelZtiv7iz2eJsPqQ8LlLOuGTFsrbg335fa-RAnPsnlaluy2SwKLVNvWIshFgwMN7EOShf9qf2SVzH8XlPLzyenJGkv68yAs8IMZbO2M__mOB7l2fOzVVFAT56QrrMlY7tkSamZS-TdM8QE5BvKDd_nnQVPKxvR1LOf4z42Mxzq5-AOA2KXrlfd2-YXb8rrxlelKHO1kohwHczksJDwcmfaklciypXjHjHoJPMCr_c0e-nMV1hYS2rNYP5KHoiGTHda6x_O7jQ2WWi5JN-WR5dW4Rpm-YxJPMN5v3anBdk6ndtwCk9UU/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/lTdDkcajFOmnBHzlAhldQE0b43_iBiROwHgSuO2fhK8VqGU4aRr_rsTZAD9bZ7-xTzmsN2HRKQHGO2XYjuzNboioaJ_DKrPTAqIKje7eiWeYBWGDwwjIn3K29neIPzi45E-liFLxZi1o0JMCiZSworPdwfMOuwmZ_vNjQ0azSfnzgiCnqaY8NHIwDb9ZY3ckPW9BM7EiHDz37GxaqRz3cfeGPQYZ85fft-HWBHMtnS9UrTvV72ptKH_A_USkdK8oHcqJ2AiYU-poa-ksSrQiH4t6658gVP8G9OCUF5-G7sDL2WX6OB-24a9quwm94hLV/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

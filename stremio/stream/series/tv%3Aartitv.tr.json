@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Artı TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/BdlQMM_S0JglAtXm54Hn7Lwr96CZdyOQ_knaPSB7QrjwHTqI-AFFJON4Tq5NYEfglWXcIgDSUAjlUwZKBrlZq0iGiZo_Xg_2Kc-Qz7ZmxFtsy_s2tFXan8kC8V85weYHkwxsYKGhtOdbg4E3FY1XMz2RLfNASfVNA5FEsCaXV4yTGD4sBQ2AWurGnnXlYKtXAExTNVa2qYLC8u_Ryp42mRzxlTRTip7PmzsUq7o6TfxkQa5pbwGdIL9SnKtkQKiZlQQDwjoRRly92dtyNB89tgRI7bIAdL25TK6JKCbDG5xE_qj2Dp5xft0-pbpAGkDJ/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

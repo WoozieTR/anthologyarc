@@ -15,7 +15,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Habertürk TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/RJ30kjGkWsa8TvbOUql2CvfqCxhb2CnQI40swN_5_oeUvCpcfrL9iE3Y7sdMCXiKnKQV0XBSD_UTsHgJGrz-rTdQQeOQWL-8lUmzehpP6_CQf4V-FEIsR_3GWoHjfWSZ2beCbndETADAUvAXPAyGKZdq0ShCSTjXdr8CPiJUrPJJcg4SQwEDw0zV5BC75oy8LEqmsNuHUMk0WQTJX621m9RHY_YJFq3WNCWnL0DlJgVeqP1FAvvhnsfbBeWxqQ6lQHZMnynidZkt3uMtPLz51xZPnsejfOEwhieMXrbuP3TLW7opphLJkRoSRq4Fksdz/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/J6dbO-2RrxBgEweq8IUK97Y_EXQMPzC26zbhWwaVFb1yUgY9CD80yKIEq_4klCj3BB5cEJnHaf74eucuBkqUd2Q5mGCkczhUxbJ-VK4uljCiULbxmxDBy8QO_LDmysgEkC8JWk6b1KxaeTIio30Ppb5zBSgtXWp46jGi38U5UPsALQ5JnZcJuJtbx7hnAEJuCSXQPctkMjwmKQuILt0NEce3LbHO-xeYR2N0_qEqv0zBpTQqyDfLyDxmbQ2hopqHMOiN-4eH3cWTOrYbxXOpY25QBq5XnmYNvVAaalOsh0P-yaYiF5X7by1scYKsA90-/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -26,7 +26,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Habertürk TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/umpi5ribvXDhAwK0ZYktv0e454bNn3JY_ZrAAuqdiEXLJlfB1yYtFY4Oggf4Jd_9KgNQbtAyxGwskIKuFYsRf__3SDhrewcUTrMoBu9G-OxZsFshBXVB9wUEMOeZflJhL-sHeKZ1pZyLWnsctdmYVSanlPI_1AUVBhFdISJeP9QTgj_wZ_FSZnOY1ns_qXSCK6SjBGvsZUAj2KWZdNeZWrYCdXWwuW7X6zIXlHe1eEOtnoo-F68wWO2qriDSBk1HyE5_Oo7cdX0Ba0kbzfFIxU3-5YyThdtE2Z53akgSGhVkQTSstlTJKlg1meQxfjvl/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4lNpFZ-7UxcnCN5zTEssuy6gxee9zeFcm-KjApc5RhXcqSgJxRoTyIWdtt4lEStFqOUdJOdM2x5G1L6LjX64PbBWQbv6aVJTavbBYPe1yRaE_KBcUcJCxOCIwhfMwF9CUUD9yRpYLtz3pTbGvvl25zFP1A_E0ZLzsMI4_cgftUqrAeIiCxvgXDeOlPfc6Ydo8E1wU_W_jy_zKlD6R7c5npFnC0LKScMbBoYbXvEsZC2LWiZ82bo-8Q_MoG4kBQMDKpfpfej_ENTxh7rE4XuayvbEhWWyp9lhwBH_wNTWUE8I-yyk_B7NyPv41oZ4h_er/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Habertürk TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/UVxsLLhj59Br-6KcQKl7uMBDdVMjHSjaVC6Jl95KObm3BxDL9FoDnBtiIlm3Zme_j4FA1BYGnJrOG-2Y3ZFxoeJyYNqwQkuTheMDBtoO-6OwKvfj35XmkR5_ujnL5jNSwMMm9rgKgk_3mz1t5J5BxmHkBXRz_gxaTMzTeCKjntWSG1bIsqUsqnTzLLI3QvJVYQ7oYl3sCSx38mHIIAL78jRn98Ixh4txjSq-il00zUsjzsTF9aR_OoHeGCpgVzit8_hL6BKidDRFxNkQFU92hDxsArionA9rsHxTiHIGkpWqQsT0INyMxv-suOG5C7dV/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

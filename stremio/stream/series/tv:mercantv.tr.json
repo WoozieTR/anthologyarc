@@ -1,9 +1,20 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Mercan TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/BWI2pRGr-hJNO1UD9NbTf5XwnP1zCtF3gUko-jZ5aLQpE9KglKOLRR0PxNrEBd8qql09voITC5VfwYukkGIHS8I3Ed-YTk91ipGRbGy51oB0m_yYXKptz7MZWOFLt-soymiLZiJgCWJvxetDcDZPe-eoUaJ0A4CZ--BRAxFihva5BHNYChBIYTKl9-tUVwwioelF6WQu_lku-9rDzQX53W-O80bTcdqO-ePaOUCbuHT6J7RPi61QI7vS1KropOHrq-yAwAxahSI9P-zfYJojCWIzcg3HHSm3cYvuhLaa0eSuE2_QR54XTnuKizyqaeLK/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Mercan TV [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/-0LX5teZjCbe3rNYO4zZ7YPSZWzb5lRiFpl7ulUq1w0zQiNj-iiFCpandlwr2VHYA0eJKdGttJ22qkIFYt3Oyt3AQYWZKZXkNJIanz7QiCf5yKXdDSWGq6D9Z6uqtzT2z7ht6RoHcvcy2i1ghD-lJfG0_bqyZXzXZ6dR-62j9b2AO8eqilJJfjyGnxBRBrAUHzgVbePH7S79aVwX1_ZTEdclkVAwmrPMpeqgvI1w1ZSZNl3qU5W2qFZpE2lS06gsjhOwF75wH1NJSUYCZrGIgL3Rdp1cIvtmYbuLU37Gk-vhszuRHcqNw3Ixeiy5YTqn/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5UjB5CGXMMs7LJOqmTGosyRcAvPDYJvvIAv5aIOck03_N7H5Xra6Zsbb_ykqX7CG-uN5xNWzYh2vaRe4zk8gyH3LU0kCXV1Zot5BH5-VnZylhpOIJHvkoKEI_YXXAFN2VStHfVa_nh7y2tpQ9iMs5Gn0mjSQVioh0-oQW8-stgje52e6qINpaZrz-8iTYgffnwzXbJiviGWevt6b0EGMrlHjmPrtrvd1-RAvVcqa2KonzUdGo1CeqGC-u75T3D1OL36VM_M2keDAvMOMEQ4MEaYbxqKae4enzzd8BNDcT5zi0mLbFQ10R0PHkJ8NpZg6/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

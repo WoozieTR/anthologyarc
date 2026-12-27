@@ -12,6 +12,17 @@
       }
     },
     {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Tabii Spor 5 HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/1a9AdWP8jyTNLWSu4JaYiMoOWaHPni7J1weC2e754fJadkKKxPgG-btfuOLFS1PxEdJ1HMDi9w3dvQ2YPD_zcLCLOvPVnMm5iViYQ4JQt5RtPG0XEqvJyj0Hj7u_AwRDcj1uBXx7X4EPmt8MHloxd2g_OmyWXa7UrNcoMZsbBqUHH5D_gl2KIP-W928VhaXo8nHg0vgQZE7SB6m5RCUnAl9oFupI_Dba3Jq7KW1F_5coFxlrFpPlIiuEsFinxpVxG5OUT92st6MnlOaUheMVacCQKxmkmI2ppJ78B0p9FpaxElE3Br3e17FQte2xpKph/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "Tabii Spor 5 HD [Canlı]",
       "url": "https://andro.evrenesoglu235.click/checklist/androstreamlivetb5.m3u8",

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Selda Bağcan [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/jhx78nlsZFYYU_latHkmVphBWLR0GvpTSRmQBUsw2x6vQBp45KoOdsx6CW7V0Z1HI8pUEwCc9icA1ES90M7vUQ8535VlRLRFD_v96zdoT0ysiqFIfALFMYO-2tH_PhafnG4h5oPpL3vz2tFV2Pw6zV019R8vXbesCmH5ooCtwpuGYnFvxZe1nxZ2eUvNvo5I0uCbSEWMd1QC49P9LAKNy2KfcJFDOdgOFUUtoSjSZLd1lo59CYucqUH2S49gMmq5af8wiWyFQ7nHm_FqkVKucavdHHhICJi14ZaFQBLG2iIQoBpmmC4vO4PxKYXzs8k_/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

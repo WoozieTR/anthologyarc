@@ -1,9 +1,20 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Nickelodeon [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/eXb_bcyojYje0ex8jaesH-ePWrcgeT326Ym-ZP6PtvH0ub5eDc0_Ok61i1sOVpes1GMDCdmqQ_UfuhqIV3qHWXqJFZAYv1AcPORB5ZqnvFAGkI0dlG3ob4U0O_2US-dNhUheLIpxC7VltW9Ucb9RehDceeqo7GEcGgwyRP_0LVWds9lQvHse1zjds9AJq2PJS2qTEZhfKC1uweU_ji4G-tM4ypZjbKOlMacYjHzzYc0mV-oisglqYOerx6Np0PFFz_CKFQP5Yq2qSVzIDSntTzyHnhBu4KOt68GoSd9Q20JCWrsNk3EiRdz3lXiU41jo/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Nickelodeon [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/C8BtFDChyMAAuRbnAEHWuzX-AfoxCnSdt_V2AmAeeGrn1EHluRv_gPo_MG6yQ06163367IrR5IYbr69ylIch_J12xntdZOYMbCPxhVzoNzK4diCTfi_sXQkUePu4AjNamJv_I7vIW1B0iYB2AcsXxDF94kNKcLBngHnZJMBNxV7GBetX8NHeDTDhka8BHJOeuxEQucD4UOiFbFgs5Sjpt8aogsa1SCwDHK579ZSZVZhrgK4HH6pkX8e0LTmmOlmfJ6RrN_JHRCzJMlgJj0Kw1_hZBCg3xLvfUJpdHYL8EhJS5hldPmGl-LbuLK2XhFcm/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/p3-bisXzZyUocH0VCHEMZdEMs2TCPiZytUPXi6Ojk2w6JtnYRbS5uPUZnryJkLafy-yeHhZ4QzlyWPW2iBAXmD4K7hzfYmTOCswDGcw8bIFWKJxWcRBUHeSh2C8ILrfUX0TVyRKcdoHuwtVDc3Jmf4gtUXbJ9reC93MPqh_rWS3oobtqISHMOKMrLhVOSp1goMBrMH-LH06O7xKLjRoDSH99n9lJ8eoZyCU94AlQEPX6_LzIC8yleEue7XQnvXR1WeR0-8FSqVUVNkjYPhFLYpF4RBwkrBZVeNFXW0QJWKpNaztiGFBJjHRJimq0wjvi/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Redbox Türkçe Pop [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Db8OC59ofTfJDAzqUPQt7EnKJnFmM7EKgLRXeNTVtOwzRodq96y6u0NyI9UAXVyPjfgoRq7uPHZDKxk2asVz90-htjkX7ryoQFuQ2aHpfHCctBLdUibcZg4j_okroKtxtOOzPDjQe7FHEH312SvNWDjLG8cbZ7bf-s937hhY27S0ZdEBSE1KwTwzZmg8WWwkSV_uo1Q3iEB-iokIfWGKT_O5Syfjffy1zPQIoadLa5zobyBgfMpk_2O_bCy8_Cqz0O_t9_kIpit6jIg2sRAmpHf_jogFlHIbbaJ465b9kUYupxdVtt-xCkxURJ9OyKi5/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

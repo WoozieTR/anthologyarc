@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Tempo TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/jqpeU6IKFAosaJegOTSn8eq1uZJQaZyvj3d5O_E8E9eSnjR4lGT7fRvqW7NPlvupSKlxSNno2-RKOFt6B0wlGu1iFtSmFQvjuxXgftA-aBISZQvvO69ZuOxx0Q-4rnZp1ojIq96QW_cmr3MfiGp_fDSGsw4qpx0PzjRZjz3qWUnh7f8wKmvwupEOolKdCDxzWXIoyTaADuPhb2Vt8RmZxiFUiHwWnwIZt29f25qrBxs4HA5pNC2iVZJq4X0hrG8Fe5G6u00Z2R47CDe56-ZiOTN2R_hlgHiSnDX7z8zSL2eBdMj2ZJjqLLc_NGdWR3al/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

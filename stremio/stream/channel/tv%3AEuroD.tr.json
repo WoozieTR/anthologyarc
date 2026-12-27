@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Euro D HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/7PaEPxL2AzUknPuJ30nhagEUdDT4Ljf78FMBl6mbAbaGDDzLj3x8oV5zzebnhRxKeBbWK-gBg0TEDXfU33nhTuz8wbmVrIey0QHycTd4vuw1YroRGJLserNT2OK5e8_PJzRKgPSp4jS9M3yIwxmNu0PYxPv8VY09dLmRlKnWTueoxajrL_KNQMxT40tzKMxkbxlX3TRblf6OU5g5Wzq7uCMKDWxLl0AA3mmWMP37j6xapbimwuxnHFVpFd3T1YLfdcUFeqPcVBX8hS0jsqEK7kbd0vQHP3tDkDhvEc0KeFDrPUz_PQkd8i3Nhkvs5RFc/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Anadolu Dernek [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/6sl0IA-_cKVBLQM8Ct4ATFtyX-sq9nzlxNodSg8o6MifppttXVGzvmx4p-N09znZ8JrFqLOPW7zSeb0BaFtJ2_7LY7ssxocz0uz8EAVg5J5wkSSvP8ky4TTg7a4PWRjsofi6mx9XjUVBiv9czoGtUXWA0-B6GhucafxFmUNo8VNjBnNaMjMJFZtqo0f2iLN8UmT0oWoJNU0I8KO4-9-ICBv_Ts2qa2ANfWnkTBX6U7VL8iFshKNdh0Iu12IoKiaspoFdQkDXLTydUz_VSR8GDuAKbvl9SgzByDvtQaiym7MahIu7A-fNC3jI3zxHUbH2/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Mavi Karadeniz [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/gBig2ptNE_i241zx0vBhM0vnUVggRE6GJiAPyCCdIU0RhVJOqTdTCXRCITQg8GuepHzMtj7FeujAG6vJnGmBQ1GjXU5aH6O_CSyNYSnWATZDcMxs79dwJve5Iaxka6vuaAsW7o88BZHyag1hDwhPiRBsNDYLNjQUgqtJP1X1C2W3tcJ21B19Gs2xIZhWk0ji6A11Dw3SIc_70hEIutCRyuhI4DqEnIsJHKcJ_Re0CN4L_FPoFsPL2VAxyQ0Xcm24wOCqrG8FoH_R_WPS4g_Sm1mQ64tNtlZKHqu5qaZhZfSB1HQjFUTE0lOLKF5ZYJH0/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Mavi Karadeniz [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/R8JKttVGVRLWhZAcEpIlALZA_j0rsrsyrHy_FebRWEYup3k3pkcOU5bS6LtLxg5g2PKRXtGqyb8qZ8jg_Hds2VykHK65s_CT699O1kj52ikk2fgT1_-EE1W5hcShoFfHvSiIJm-wwtX76YM-g0XHoANRC2VzrhGCfXERMmB6vm0-jtYEzdr1Sjawf2is6dgzyk6xI0tpB3OdB_Wd6ojz6Hfb4tZciP_Jjm4w80SAhXM8jg0c28hrk2GOrrcaL8au5SCOSzztoYMQhSo97ttkbOwGk_msOTuZUg3Lbn1oY_UUDsS3VqBDIUwz406ZaRAE/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/PN4E_NgnRxBioz_XfUV79G4_SSvrJl6p_Gjg9GB35jJomWjpB_p7WRzY686hY0OGeg94VMZSX9__VDiEBTLnmdKCyNyzKnuwxmFlauOoQc-rmSEjbUKhza639H2Qx9dC9gz9RMgawo6ADsJMK0yvVU48fJWq4yHTx_blZ6t6-RyvH89nHOPZ3-jKiyNSIsKQY4iTr4glJhzZjxRpEYlDZjLoiWX8rd89XWPMKk5KZ10AsJ5HFuVuH3FWSzODMtvBMt6vXNa8G_6eztwJSnkr3at6FZ11UVpCNXho9YeVl_jeAwVfk2TS7t_X0EVpXYdl/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
