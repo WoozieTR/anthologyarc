@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "ETV Kayseri [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/ETpOIbngmEoRoK-nbdLyKq9QuJdbM0FYp4pTnSPxGqirrPk9WR1ArNZY_8vMSoQGanowJiEPqaH0aRIdNgUFfwKoOyg7Yk3Xg1HpGSnXvbVQTd_VO29_T1_gv0o8x3HNypGonvcQ6NUpvNeivLYrGSeiAieme4_chmloJyVlIHKEHX868_Tov9icWAuRYevH-1D_D7OsVivfp8iw5UCtt3eurDtENYv6KXWUdvoM_1fHslqQlR7cHNFvx4rYkqdyLyuU_vXturgTkTdzccbzIgG5EivzUwJS8GUrvvjMZ8ViJTMhlHkIqa-lj-YiFxti/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

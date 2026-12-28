@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Elazığ Kanal 23 [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/8dv6anzDMS-xAlTt02jAwUFXJjbnq7xG5WF2FKujc5ZoLlFqUsqQyi7m-27-WVKgFuOfYHG20Jiaan1S-1vqwxm8P4whOcBTsrjSByqXbnk_u0GVUpYK88YLCXGBl_MqA14oxCiHQdPkPiCTL0IAf36VAnt1JfgRXUUKFBDEddM6Tdwwz523_ARY7bxvgf6FDLawed5TZZ4j9w9zWPyhWawFkwCAKMC43KgNEePMAF2rNQk1T003U4SRbKk-Z1CC_XFGQ5WN7WgpW5bpPMIkFZUpIVwehiF8Bu1CD7MhUhmIwPiap5e2g2Y1DVzmJdRC/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

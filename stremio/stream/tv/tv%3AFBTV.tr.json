@@ -1,17 +1,6 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "FB TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/lwJ02rFNaou9Gc1Ysx81_QB6YXE9ZVtxYp8V5I-YwiFdLr1WUDWJP-G11RkKzjt5-UczphPU4xuPi0ikfeVu2PDTdiLEWBQWnk-5XKfmLF4rH3eHWzMWAph62ZOE_FEMzta7pEif3GH7y4GDmTWXUd8perZ8IhoSTtBhG-dkytHUuFJfGP37nSacGCdjS5uaXlmkXVkxh063W2Qf149iwIHOUEFCE2xJ85GB_U8bhkHlbiyaONumPq5rBrsUgecqErgLbkn7UtqhdB3Hio6ot8bEBnAgka26HkmPMdvdnz8czMxLv5chXuLW_RNJMXBs/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "FB TV HD [Canlı]",
       "url": "http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8",

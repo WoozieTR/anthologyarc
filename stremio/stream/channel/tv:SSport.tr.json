@@ -1,17 +1,6 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "S Sport HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.140:8008/sunshine/8MPfk4GFbZsH2m9O2v8BOtDNT3jXyY25s0JWm-8TtlvPiCUL3WeFxMVsxsgtUihkkQKLIaWb4SGJagnn4E26N7iQhNWMIqNkP-qVkD4EV3CfWGp0K9z2YVsfZ7HkQInMC7p_351PajoXjdSIpuxJTSN51zga_sKt34SuYVceuuOfdI84Ion1-qX9mbT-rH4DVqXuXvqLvax3Drz3YWrLodngkFcms0eXxOL4fCqiEFeuqeGyueygUJo1txDo1XMlYnNQvizKPSJEAfr9Rs42hHFX2W-JDHKfiw5jmhiC6ZR3mqlsM7rJS50tvPbomGYd/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ MahsunSports ⌟",
       "title": "S Sport HD [1080p HD]",
       "url": "https://andro.lordy299.click/checklist/androstreamlivess1.m3u8",
@@ -25,7 +14,7 @@
     {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "S Sport HD [1080p FHD]",
-      "url": "https://mayk.ardaspor52.top//ss/tracks-v1a1/mono.m3u8",
+      "url": "https://rus.ardaspor53.top//ss/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
@@ -36,9 +25,31 @@
       }
     },
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "S Sport HD [Kool.ws · Sunucu 1 · 1080p FHD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/42IQn-NDMZaRoxm3Pzdjq6C9d7W20VoE4hQUVfox8v-Ta2HFxj6K62qAZ2goaR5JTVAiYMnn1MvNZDVWDStcqr0ZMOOAhgIfrgGBMj4HrLWvfL-ikWsWDXFU6dAVi4qw6hAH9fsyucbj2040RJlfrORUYeQV7YeZyTKwRJAdKL6Sq7WQ3RfQlYCJOhcU5GLHUCKi8QYZ-Y6nDhzQh0riwJbEONI6jaqIFaykO53lzLMuhTNQEfOAJWc8v39lfD_o52y9QHHL_hXRvLh9L6PAcjeIuP0VfIDB_vrcj-dD6pBOV5rpjOGi1pmlXm_sk7Iy/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "S Sport HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/QwgF9dNCPuDpFkMyq4Vzm0xfbthjB9c1yTtswmMEgruX9jS-v_50QE8svGUh-iyE5RYvL3KS-FVWKX1yJVPis6d9iMm_W5k1PXepeQ5N5G_yKhx6Fyo9eY2nmY-fvJ7EFXHYIOLcGNXN4nwaNi2E7ounbRI7vjsX1BxtoUWPP-wz8iiJk9ko-eoghwI-UdIyMd_ND0d28QB_eF11Np8Rl_Q3U1qOnaBkixDbQeD-4zBtBPw_ir_FSIpZ_pSy3w1K-BUK26ExHiWyLd7IQ3XGVdXocQvM-kqHxm01AyusePG6kDVQdy8vFIpHXWML5ixs/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S7 ⌟",
       "title": "S Sport HD [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/Vk9JKg3cgF6vRVm3gXIk3dD_fBdoxrLss0OU3TYPh7gIQ3DcXe7wr6mtPpjmJgj9bFJm7ci4-l4BYs2z4nkWZKIX59VmEdYc9KL2JWjVuvbabYZV3NYW0uk1F2_QcgPzNDsBFEUH3ybb8PKe3cO1Bt-fVQms0_KyL6xtebFkqGVK-re4gmafOzzqP3SR8cxecPu6LI8gg6WLrpZDBKq6Skqajzi4-93nd4uGemaciGX_NbCacPwnu5W6y_iBFM3QGpsepR44zwrK63M9a-Nn_mCqx5Bp2y0tRpO0TYThvrAwQ8s-nLN-fGqUrLWNP6mv/hls/index.m3u8",
+      "url": "http://31.43.191.140:8008/sunshine/DVgHIqJghHuoxcMAySm7LFZKcYgyVzhALkYi_Bzsj4LrnBr3VcOdk_jmWEOZyPtaUy0RVassoNYoBRNqaMFCOl_8R4Z30XePfGvY12wmzuxX7ULSVT6aD57o3gL1m9aXbJ6PMjgMdg7GdeRbgBpXVUOvadYx1C1ZbFOIwrEzCNarCVUVVKh7e20pPiy86qeTxyvK-S6S7jv9GVcTj73k8n9kRAhUsCiiAEKeotBd5ZNqygfEOZr0BnTIL0JYy3lxjWWyVxbc5ICmsQC1gxwBY5ca7CxxN9F_nh8u5pXJhGmr7A8lyYfiT9Qob8yY1DVC/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

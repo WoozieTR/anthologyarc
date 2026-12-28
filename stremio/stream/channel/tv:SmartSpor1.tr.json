@@ -1,17 +1,6 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Smart Spor 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/zvvIPLulwKJtdG0pFmdQVLxPp1nNUWBj-Jf8F-GFyz64cHswxLscBugebJcJls_Pc8J8T6x9SaBgknjuIkcCPx8FhnmL4A-QfEU3Yg4-3_o2O75Aip_K-X1ydWYa9gNvCzI2cKrdXEFpnPWm2KKwvVseU4Rsy6K06wrhY5Xq7KEaXiGSNSuxoNQuM07Vc3y6tT9xUtp1fZOoaQQ7e9sTuXAtOjjVKmZnv52fviA0HoULPU4WZwI22TrA8h-qHo_gu1bqGaBySLYY0ZDFZAuVdfCt7Ba9EykWUsCtn7zZORjMVP7JXmnHMHtrBZZVArz4/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ MahsunSports ⌟",
       "title": "Smart Spor 1 HD [1080p HD]",
       "url": "https://andro.lordy299.click/checklist/androstreamlivesm1.m3u8",

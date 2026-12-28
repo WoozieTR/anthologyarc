@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Niloya TV [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/ZtVhfGztruokluEHpsM5DLwdhvAWKNHs6nVzDG90iloeb7hilRU_6f6t2X9DoJEUHzpMUj5VGxvpljiz5-idVxzBSl57lHyLXpumKKWQwunTOnE9ka_m5sf-ZjLm888srfgzcMu7u1Lo4GQYsrewYqjBRvzunsllHg9sF-941pMwicP5RQWefNwq5IowAmfqjzPzHozEO2i9DF8rGltC0UMzTdxH_yqGLCWmdPAId7dkLfXxRzFVzbKcshSs3CJ4xpNFSx79-hhbfuoT0xZUrwxzmc4Kenr7spf8I6PBS5ozXEx6ku9RLF4DQSGLMIhH/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Niloya TV [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/TRVXAXkIMfp0pcCucdLciuKyg9lzvMh7Xek38NvPHBd3PIPDIna8coXzuZKd8-rYsWfgTE92FKqsLr7IBI4zewicWp5VeYxw5UVSlBd_jBhxX6uZqq2q3Vi-u1ED4qcuMzouMcuCXFy0l0fwlpbQ_iD_52aqPFgl5KxRKUE3RBZk5aZi6ORWQDgAI8rat4LJiWS9JknYJsQKdnKQmMNg0Ttl-aFUT2FztoV8vOVuHE7MJwt2yl8W3ermMkqQi9PJ1PUVm75wZgxpsPR92y30hcZ5ppX_k0cOsjDOOkhU287e02Pmfo9woG9qo4w8XapK/hls/index.m3u8",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/KVzs9gJrlXseET1zbuCvtHzCe5AnM0AJF3-cCLH9ekTV3yBXvEKaTNDo3phugq4fjoJGpStMw_rNOZzfb5codAq2B99tAvCipM3qM5GJGX1WAZiI1xQG1dC0ir8sVcfpYOy-C0anO5D9UgOBIZYU-ctGjmxuaFpBa6iNkZV9B8uNG13fVOEyA-CMItPSbJg4H1mvD5KJMquyOzQBGDUKJp_JXB_Rkv8P9KFCIEJOe5nK-Zq80fGfWj_lWiUlip2M2OwSZSRHaSQjmJWnEaCrIPAbtWpUpySKTflG-gF0mtgW7iwhzYHLcaTIQTBhmh1y/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

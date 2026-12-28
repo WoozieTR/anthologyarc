@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TV 5 [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/kxV4EoY6fC-eL-iVScCHAIEX4Zc-qokzfvQW1zL-Fjbw3jx65eQvxHEmOumaMP1jQNW2Frh0HrE7If3eGD6rifl2eJzrloQHv_CwMk3YulVHwMGrBk_vJhHw-F1JyCLLgAJm3A6iKg5UnF5MisVV9a5yzmbhD4j-iwkJ-VCcIVajzAUOvsC1r6xY7fDXVdW6QHT9RztzMVjDGNVGKl8XBXm4zyZveblJkjWqEW7L-_cGuu9L5Twn_tDADpX-sz8jjpXzbWio4W475Zlp9AhV_X3Yq3_OBSx0Kc0rCRT7zSj3AEaiojbfqRpqB2l9phzB/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/pUtpb_aCOYvV5W8QgOLHrs0RDcGwJhzegPdHLW9jZyQ0N8Ow6HcCS4SJv7xk3wz-1iH69no5QtO-2SYOm1sNev6byscxdiT5X9Xeep5WrkQcKJaTHDAiil5d8ZrD_HfpuTvvjxbQSI5qX1I-1SAt2jrXu8qM4Yilfwc72T96HScrGDHPI0OkQa2W6Bi_c2OnkQxi-jR6NNGmTx4cn_Td1WqOhP9ATih7PyK1L9MvMUEGPYmkWkvUuAD-pal8LuXFrmYRkC9giG9enUpsHdgxKZvIgzrGElQ_9CH2QyPhxEFeSoc492kF4yTSrEviQlPz/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "TV 5 [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/l38sPPaD5hfi9j9PoTcjKvAvN0eVfdwWgcCMISVX5RkkKF-MILMmCtGB5_LbBFOpXdyq711OWw5HEiqNkB1eGwxzLMLkc-07XPCHODmVOJ5rtdaDrv6cXSikCswlRqKZp_sc8N66ZvREg7Pt4dmz57nmvyeuzCjcY_VRGed1h0pkkGwb2K2K-V_lSayq5OtjF-m6FHHgxB4nsYJGDZYHpOLgIopo8QejKAGB7YX3o5WSORA-Pac0FIt5oTlQL9NLWfPqw7fa5co7TWbyc7iFIn_UF4BGrxplHGEDHY6Q_poi23ouKO8RSJ62b7L2Rup2/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,7 +25,7 @@
     {
       "name": "⌜ Kool S7 ⌟",
       "title": "TV 5 [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/CYix2mnaWqElLe_y_WlX0FAUPMFyxNR_OMG0AVMu0EABjIKSElCubjlgKPm2EA59-UW3gq-NzBoYyMs43ljUfIQhR-0_2G9Pn4_kZk5LWvnNLvk0-POO6WUWF-6uOzPxXUAUS0832WQ_TeFomfLj9oH32ICRoOMyKd3juiI4IpMfF2Zqzrjoi6iPutxSpZtVipLWBzYopOm-TwHLOPg5qRR4I7u-qP158dGM4jet9MwNt1oR0ESVdB0H-in137h-fzau4R5onHzmv9hvwKnR_5n81QW79ssLDx15bE22r--VYVvcGuhtHLgAtb8cpBxR/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ULojOlo267vcL2wz4OHCG6YVwhG7XPdF1gOVpCfK0Y5_BO7SwcMj7by5gVRRFKQe9YLuKlClDS3RkWLklY_4pELNpOnOiK4bhHQSiOHjmnyN7RktTbQmePS7XcS2xFd16HC_1NDcHMgZHLPSM5xPb9ZDbsuvHqbC3A4qKIuQLYiUsHWfODNmtxYTit02ScyOrkboNdeR2EumR8aZx8R2ye-jEEGEc3G4O7WJYMvpRY6pXLbWmxcx9ihUiEA-ZgLf1yY4xpBPZPYusTnFsF6pUgdfeh3JnPlh6g7qUmGNoHE7y5XCopb2NZ0TrqY_rxsW/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

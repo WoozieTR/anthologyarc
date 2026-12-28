@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Semerkand TV [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/9Aoq5rSNih_Mx9ZJXYJxxHplCm4_u9-PvZTQUFvfmL7_sKfcSxgnrjy81C8OOiSz2LySqCQWSuILNIrG0UX4yWG5f4_wOcvVp6dG9d0-r1fR8x1zLbE77cvYVwQMdRkfDmwitzNIk8GRmWpVQSuDUkmwew8p-pNi8C4N7nkKVJcNUwqFVNBvMKMATPEv7ebGxTZtJshIIZXAR1HY1fjVviv_opgjYyoHpKgJd1h4WNRq69-OR_MuyWzMyUdzIMKe8E8TY5OE4N5bJ4EmYCbzbGzUXqq24u073jc_BL54diAtfV4DcVhGlJaYCfy922wN/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Semerkand TV [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LSJqpWHRLhocrFRKiP65ZEvNgSURdmpOeN408bhNhPM_iWoUGsM93EMP1jUC1EpJDLQHumudHWfjvqN9cmw17jxagR0AxZVJ8m7S7_-7feY-KIPQNy_Nv6al4LlgRxuds9F8TC7VoKZHT4dK7wKD60Yn7tyT1KGpdmvPZ3zzv7XKDXyxlAOZ_qBtJNT7uHxK7YrdwCPfej-I74JCwh_5IeaIrqu5H9KjqIqVf-EdBCGS7xPOoZ6NVXo0GCbGo0JavHCoSpK1b7wdezpNbPaWDj3fuWQGdN03i7SdZ5_U5ZVEaTxrgRAZfRPrwfv_s5Bv/hls/index.m3u8",
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Semerkand TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/rjkf14buq9Sjp1p89arE7FmSF8MCkuLzz9XShqDaR1EbNI8eczouTxIXcZoGrYEGy0hboNscbUEGWltP5SzwXlF-M4EKa0FjmvZC1Ns_swEiLctp4ixSuJUzOrlDG-5Ue9u_2CgHRlbfVBxAbfpK5R8E3JJTFSpsmX2DyYcZSqM8wAweGYwRY55ctn8By3taOxggW3hkN76KLgh0usPy49krGnvO71HIJH5GXwFzLoUWcNK4UIN0Ft2E7OucCfBWHg2uC7SdvGOOyZia1vMblE_guYJoN48bYO8pscOl68kNw4oSBUqMaYe4-sF5sBxJ/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

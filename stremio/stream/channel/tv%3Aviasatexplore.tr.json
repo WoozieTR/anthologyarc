@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Viasat Explore [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://185.244.37.56:8008/sunshine/fmCmMDt3PZzJGWCNr73iU7HVnEmShU0OltyrzEU1qpCYDiRWjw502G0EFkUvbf2EkrgLLsFj8tm9_k7AAH714WVcxGEl0L6dkYmbM1FhEcTpMJ_xfXeRUX-xxaZQgXAzpwZrKsJL2mCJmCEwE-4XbdO3C78ezAeQ3dwLR3vglDymIV9C7mm3tYWsC8Y9MZLZU0gpLH8UdLEe1akgvZIo9MRvPYcBODE0KOcSl5tnI9OKx5mgMpf-4JObVHefWwH33-7xAQOn61T6a1Y0LoFw9dhlNmgSon97_5Vp6mDljiELSr44x3lUMyHxwUdMssK7/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/bt4Qt6opQDkCLb6aQodaM5SqTcsyaMorwwfv97UsY3k1WXLAksB8RGR0n8JW2b_ymHacFS_DDfHgvlX94jSCMKyHHlI1UAvsogd0qZXoTeSaM8N7Kttq7oG6frvmGO0HuXPFEJaK2e5V6u65sd8-Lj0TDHQNOL9pcwMooQzQwf_3EAdmiazWXkhfBLe86r7anGUhmtqMlO3BeeSs065Hfx91OtWa4H5ozwCPjnh934-ABYw8Bi9GCIXDDHKM3E8rn4yZOM8L58gNwYVMRrD06LGqAQ7jYmn_4-zu3mk0J_tUKFfEEo7chUem06oqdAuV/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Viasat Explore [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/l_LvYUDd_me2bt96hck49DSHiM1w6Psws8LgkarmXn3yYeS2veKMbu5RGzNaC9-fsxJUey67NycTBodjifV834JnLPaggsat8vDnauGVv7PWsMG-ANtvHLJ5NwiEsdeI8MofuQw2wT7AhWcC2dG64IYDpYEjT_iOl2AwEQG0ULpb4rDb2yBvU07ejUTKPCo6tY2BSlxCtaWUgBabG4LQHaVNpo8RHrPAPxjdiL9fN4KE29k_z390m5xTo_86bE5nYhqWHrTQy1tML5plK6erRZbgqAZFZTtUfQuFkJ7vmbP_-7Dgx67iBgyn-nz7EysZ/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
