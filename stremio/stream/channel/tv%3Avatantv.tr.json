@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Vatan TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/65keP0OKz5kqIdr1p6SJxrAsJEJgkgcj41CLGpe10oYoF7r76KSajbTKNuxgDIOSityvtyJvO4yztWCGMK59wrd523GfeqHEAlS697SXpIAKUvpyWezTPqumJsB9Wlb2qIAuCUovakiPC3Vg5Dnap9S_gCGvWhzb-w2jYIUzKJP6aUhJbVaQH5Qj4bkLrcG-B8tzRluSlPqOU1MsRU8tBVh1IXLDGErcAgYovEWRQe42bMl2CZd88l2DM1HNXXLh6S-Vau8U5xpz7NRrzd6V2QI5uMSPu5G_B2NYTPZ6lzHJ1q_dB98pwYvFOrgDu8Kg/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

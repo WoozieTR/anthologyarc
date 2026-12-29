@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Da Vinci [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.140:8008/sunshine/8vHEOOyPOsb3SjjBD-aZna8Kq_lRuW49pyjWyukEm8W3X6CN069BgProJCGUXV8f9DGJUI6TEcQs_hdhwEoarGzILl7gD_pje5-0_a6XVQvuMIuQkYmpkEmWkWWLHYFAFeWTLaYdBOtQ68W8YFdo9XHgNoUfDojwKxaN_WN2N5GDnAGjmPpjTmfek7zjHfZ6klmED-I_6Rxfo-HQeJzHFKBaOI1GcPb2bPLmfIJSjATR-jyQnVHq0O2F9-rb7R5bceWJzoOENVPtajjT-ZLX62gO2tyWSehpjALuLOCxIrv-BD0ZHmMoUzcnkRGlvuOg/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Da Vinci [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/YxUchppdNPdaaOHocp7T7sNgv96DtWMZ0MjIvUXYsy_HeX_AWgw3SCbdnu03EGfnRyLsJKkUoeUa5i3zDAKFxM2Yg6rOlI91AhHK6Oc-fpGsTXSIHXCDEe5FAhZvYuw5KRYvVI33LPm50LGDqUUHvJE9xwn0k6qGE0EImkbuBDg6vf2vnxYcifpGgVDPmEtjF6sjXB8t5XbWrWBDTHONP7sIDE-YhcNGj9gmaiWfzHjiSXzJLY9Q0tH3HQWR58N5uKD5YgVrxK6lNNQmyn-KyEbJP5ELEfa-8hDWziWh7ymZ5p2zFavuteZH--wUiey-/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/t7kBVCAMftEA9PYCyBJBtUGAItMg8RSEXPZtn5au7Fu0e8jjpF6KZshLTSAZgRGxCg-bqlzNwOFaIte87nSFVuylffciumJgzaqXKoK0nqx5qIPL32bzGriX6LM3ZLUleK-XvxHCFAZy8U7LxtrCaSnR3mHcjG4U8aQRNYkcJacD3xTEbHJsjz1eJ1agnDSGtqd9wzgXedjESRIe2_LSvfRD-ocDd6uTS-11OvptIfg9ZXqBmZGzUftB00gwGLJm-z6TJCTHMwZa9w9TMaTEVx8MjoXuKDUQRkPOqTcs_OpXOF53JcyJVPWMmvNM7Yi8/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

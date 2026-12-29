@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Satranç TV [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/CDnxMozIqiaeZ5xbJMBdjcQhzW1itbuATo4TG6PkAhfagmvXSaAIjASK67Ef4iSbGvh5A9qFHI3S5-sH-HL38fWnHcNT8F4lUjb17eug-xceBu8vXCutaiZZsqbjlRvK3l0adkcZNbN5IUsRj-zGO05Xbr_CM3pIj6yKbNPH8lgxZWey3Ul1DZP8orcp2JKtPszyiD3lKSp2gqLGeGz6KmEYo8G4iIhV-4m0r67sYD3_E2b5VtJTEgqq5seI9gIa7_MvwLWNxFZCemI04sKURA2hTQxBydHQFWQJXVUGd6NhAR1Rb_7Etr_YlELaPfZk/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

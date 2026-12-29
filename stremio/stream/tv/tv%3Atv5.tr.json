@@ -1,31 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "TV 5 [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/pUtpb_aCOYvV5W8QgOLHrs0RDcGwJhzegPdHLW9jZyQ0N8Ow6HcCS4SJv7xk3wz-1iH69no5QtO-2SYOm1sNev6byscxdiT5X9Xeep5WrkQcKJaTHDAiil5d8ZrD_HfpuTvvjxbQSI5qX1I-1SAt2jrXu8qM4Yilfwc72T96HScrGDHPI0OkQa2W6Bi_c2OnkQxi-jR6NNGmTx4cn_Td1WqOhP9ATih7PyK1L9MvMUEGPYmkWkvUuAD-pal8LuXFrmYRkC9giG9enUpsHdgxKZvIgzrGElQ_9CH2QyPhxEFeSoc492kF4yTSrEviQlPz/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "TV 5 [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/l38sPPaD5hfi9j9PoTcjKvAvN0eVfdwWgcCMISVX5RkkKF-MILMmCtGB5_LbBFOpXdyq711OWw5HEiqNkB1eGwxzLMLkc-07XPCHODmVOJ5rtdaDrv6cXSikCswlRqKZp_sc8N66ZvREg7Pt4dmz57nmvyeuzCjcY_VRGed1h0pkkGwb2K2K-V_lSayq5OtjF-m6FHHgxB4nsYJGDZYHpOLgIopo8QejKAGB7YX3o5WSORA-Pac0FIt5oTlQL9NLWfPqw7fa5co7TWbyc7iFIn_UF4BGrxplHGEDHY6Q_poi23ouKO8RSJ62b7L2Rup2/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "TV 5 [Kool.ws · Sunucu 7 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ULojOlo267vcL2wz4OHCG6YVwhG7XPdF1gOVpCfK0Y5_BO7SwcMj7by5gVRRFKQe9YLuKlClDS3RkWLklY_4pELNpOnOiK4bhHQSiOHjmnyN7RktTbQmePS7XcS2xFd16HC_1NDcHMgZHLPSM5xPb9ZDbsuvHqbC3A4qKIuQLYiUsHWfODNmtxYTit02ScyOrkboNdeR2EumR8aZx8R2ye-jEEGEc3G4O7WJYMvpRY6pXLbWmxcx9ihUiEA-ZgLf1yY4xpBPZPYusTnFsF6pUgdfeh3JnPlh6g7qUmGNoHE7y5XCopb2NZ0TrqY_rxsW/hls/index.m3u8",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/mTiSlSioFZpRyioKPFrd7q8w3UGfVui5Lnt6m3Mgs1hW3YGi3GfeorOgFFe6iG6PPGJr_ujtgQaQM1ugDbpktHeNWKe9Ut9i25LPjqxWq382vw4iIFi8T-YH5YhEr_Vl7x1aJJ8SXS9LSW-ae7sbxjlFCNYcH_bF6mVQeChmxP7CAELBCVlLLuBs0pwU3VUBHKvDniuvtZSpNibv5zUL-G5H0XoV-jtGaF5Lw1fLeOgIsYjjmCTtF4VQxS7_N0ZX1mo2of1fHm8_HHL9ERlkH99ynQ1SeXSOxZMFMAM5M5-0n2ds9MB9vFiTiAwXWo0t/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

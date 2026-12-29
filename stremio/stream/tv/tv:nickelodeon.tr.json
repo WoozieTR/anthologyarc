@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Nickelodeon [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/uA1l9ZOXufZl3hYNfa3XV-AzwMga0WGr9EYOuMoZogslNgtUKrpM-KYluamk_ieCLYRa1WaQhwBg9_nnOGeimuf64qJ_-6Zc9ShOUnXqrc1tkoc6iGgPUufYRbJuWl4arENxlH-8WYHVqv5oUzu_ZSA7tDTJijHis9x44ZqeZLg--j-anwqvRK2m-S2-mx-7YVezzJyDg1x0jYbhYm6fhZUqrC_ky6guzI-jesm6tcI2dJi4G8oOHr62tiqu5_uXJRLb2-W57JCP66NPUisDl3YXkGayy4ED1vwiknsNpIqe3a9TanlIA0F3wN_xWDSd/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Nickelodeon [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/B7chEq8oiTxWioY8DRRnsYADWP6RNi-1P-reYrYaoMD5-XfzsU9fGEzYZQKMsOcTlKbqt2E5dbwXF-xA5CBYghPFFb_TZghawDp-ghrrLAix5h2FhwSdpog4KJOolHUt2xtD21AdGZfGKdOl69Cga66MQ41RG2zY0LnlTjguI4nW4RagNhB791oQ5T-i43XConEWsXCLUOPVwC3ztUrOSoz1n7Jf6ojom1wKVcgBfj6UtvZD52tB6y5dbeChySGM2luTqhbqHzEAEPwflDhs0X4yiY1jodOszk8AULBPjWOEI-8zCqNhaNoC4U4BtTW8/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

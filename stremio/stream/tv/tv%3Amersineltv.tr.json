@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Mersin El TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/1TkLtgtIGgERX-e4NWHBE1AqE7bdsLvQahp6j_sfhyspr6wjXlhthO-k3Wt1MK8keY6EJTkWpDdtNIcH_JTGBTXatnE9v0EbzJ7feKoCGA7pEOFQ0suSMyxnp5U4MdLz8XVPP_mF1Sz8eCkHASFpZJlliMatfcbbaD_98tK5OocOtNo6IUSa-U4hJm8Q7vo9iEqQwgup6TOGysTP1CAmPsWF3iohfBRj_FQDRZ2kb8Ly1tNMWvyMHYwdxU7fg9KHXbFG-dhRXdREkWARu_MFqY2LQAwns3oEQ1e-GWaEgtTQfJeIgX8yBK9pMPZBcLrI/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
