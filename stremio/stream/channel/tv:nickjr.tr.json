@@ -1,31 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Nick Junior [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/buh7sTxvlXRwpp7gSdK4F5rDijopfIA8TncamL7_MfdgVoQV08tK0enhfKUnSt9A3lp14sTm2YUks-DSSiLteD9i4ZLkb7uzCEeIA2vnU0efazhAjYrEIq1DxkY2L3XtUVxxmk2MjYfXNQJNxdh75WRm74QyjiWfA6_EBkX6PFO2vs5wieBdBgVVtiodu6kpVgEXNl05cIUec54_qu6J6MlFZnY211tiYNmQBuv4rHUEW2v0iWikqswF8EGNfrqaD1BijVf8Iok6JbkYPQm-iUusyzQvWj3R_5ygdX6OgBcNqehA4IuLQV6Dmo-P9ecW/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Nick Junior [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/WdCCEz2nyS2SIDLfsFQouWCV4a50W8HL9xw1t9jugsiKid9dTzE8183XV3KtTdWEs96MdH3-IeEGo1hdVeOwh_EnVz2SPfffBrLC537F3f2uGeJoTagAjj08po0MmuAUJgmz9qSVgv3a3Vn2WX3ubPCxEeB2nWAa4KkzlDUwbte6OORbz4xS3dAkKqEbN1_bH8_DGNzBgRor37o85ndjSd6Z5_7wIGCI-uQI6S3x9HBRIyPNSQyNGvop8CPRqU9ZpFLuPbOnO1gYbcOmnj9-PFzqAR_sn7X35sucMwzvlpKfifN84nFAg9TqE1e32VSn/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Nick Junior [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/_PrHNwsfWg27DYQ_DUC9xnCqsrgrbdWIFQxrj5ornlSRc8D9KSxlyyE7S9YXcNAxUkras14R0A2Bh-itBQZUU8VV501DUKyHRKvQaJ75Gedjw44dFC1D3ZxkqOgeUGx2PfLM64CUkWdd9pQKiFRG_qeE5FV023yB8a3P34wNXL5rB3LiPzhPNHmqnq7TUhH46YJYAYStdyrBOfSN7Y4Mkt05kPKNpO64Nm2yg3GIJ80XHBrD73UyjAQDuLnD1UlzT-PeUKMOB5nQ5UhbnVaqRHfe5IAjPVYgHuOzdF5ElOHhlxITZ9fX7U0tssoEbn1Z/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/nEAMiJNQ0P_jMivd4REuFAtAx5w_DV27riCN7LL-mGvSrIkmgnDlRjWTM74pWThtyIU_BXMVvU-qkmZbyYNr_yAqb2lbwEdsCLH4WK2U-6saqY8ekm7dNkEy_zJ_xluTNyzgIRJsI3AR289R0onjkMhlXhXPaBqZLBUYPE6TiCcbGy932MAnCibYx2hEGADOF3Vys9yM9j4bSth3oLVTzldXGQ28MSfkPxCML75pN-j48il90Xn68dZ9jJKgV62F6yMmlUQ_LRjloo2k0ftzewd7iVl-jTKwGKsdLHg0ZYf0nCWxRV4kDbGSQDRkntTa/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

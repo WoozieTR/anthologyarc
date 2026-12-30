@@ -1,33 +1,11 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "Tabii Spor 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/ap4lt2lFlma2I3TqnAN-Uovfqtph6P725Cs_OwtAprJaTMoLrpVw0yDOO96qtt7oerjOpxP-k-3Oot0TZa25c6OYyp2zTkylqWTbJ-qVNYAifiPkf-ZRPDm7-V-IApov-GnNELh2N_M05X05IXbcRkhrKG87GS0AvX_FBdSen0jyQ2URaxAsaa0Smgb0SyJsSr7rkn3AjeYZOjFKrIgPCSp_stp6WMB-4O0rOlfW6axZTGtNL_KO36rS7HC1HAkFU-KmBBCoezQJLeq9lOn28Zycwb8QF8QTjnvFbbd0z_dPRDipu9zeqBb47asiDF6u/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ MahsunSports ⌟",
       "title": "Tabii Spor 1 HD [1080p HD]",
       "url": "https://andro.lordy299.click/checklist/androstreamlivetb1.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Tabii Spor 1 HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/q7jLo2VCHl32mjKFYQCtNySQ9o5f8eeGirkzLk13ASikhV407yawEYWS5JJqxEASLZOvi4xzDo50FCwHDEl850jTlVAjm9d9JsvkbWDUXr--4zKqKESifJOW9hXAJgEp_aUUfcHH460JH-w-UXh5id3uZv96__oHXIbA2TAz7cErbBqH6U1MtjURwN5PjNvSnrQMv1MHIUFr-cglvC7mkajv6ChXCKBfUeU4OfBdQePwmXKSIX6Os9awDhsxZdxnn3O0Dng7_xoZbHMEIXaYOQtOMuh_MtvpPjSffhtucbafK11x7IXBHB7KgKt6iHVU/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

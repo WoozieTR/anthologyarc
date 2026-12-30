@@ -1,9 +1,20 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Pepee TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/_8E3q8QdIGrxwitB1ukBqrehXA6e3DoP0r4kI7Ff5KPBzrF2liFiRalWSiRUnirXQm_XXMRPXFpvurwjl5Fa5MDKclDknSuSxxKqGn03e0IyRWaAfId-tImbcrn54AhwVJsmOR31YlchyJi9QHf-b4PCufVMwyHoGBeXCdpF1goZPdvyFgPoHjEo0eQX6-2UsjeQq8wfLkQtnMrm6xzv9fjc-TmHMut2-Og_6bc_qAltlakNy873nyXc9aKEj0mxyf9VD6HJaYu0aq9NvrAE-NB5tSuYWoEQS4MrzSyppavXZXZC8wbnZKvX03pz5NGX/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ Kool S7 ⌟",
       "title": "Pepee TV [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/P89m9ZXAfF-TaE09TV5UdgWta1JbM6xWkN8mt9u7nhFkdQ1rFyKPr1D99ZDlDQ-kkUe3wceh-6tTOBrRV3XwPg92jHhS3u-AvbSaN4yeq6b3ajO_w9_NGkja-51HfnD67VldOlKTskSipyAlP5Mew4Ga2ZPnP2o2hDiWMPRl80jEIguXf9Z-voDgE0g7-oOBbJKHkM09f-SJr5ee8yg-MO_fwSUMTAf75jgT-chdL4orAFwvgxKh_nJySvVHEHrERZbp4iXPyClNqw-IOnRuQwBMrtUb3Pulftfg0PUggrmTD-97sWGnCzSJTHYicYnc/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/GyrB4wZhLlksJe3GpQOpiQcI4DStB-VaFR9AvhZ30LtRohgHlgYI3cE5d5WnDlVjCqW6_8Zi3sfTgwcpMKxJHekjnPxuWXGgHPm2Z5yHdiqTKGjrmTeivYH43YNMDKQo4xD7OgZ0sf4YjMU-4inc5XIqIGC2z5MxWdI7fgHVml4UTWgAPBdNmJDqPrbliAdtUQJEHlxzMYIGZZ64gFQcPoEv4RrYomwo6DwNtOs96u_T4OFL7xw1zZwd9vXhliNkFDXj9LAFixU_1jriqx6fE4cs1-XEzzpqoO3qQ5RSjeqsWFkmFIlBK6O4IM9XmjhR/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

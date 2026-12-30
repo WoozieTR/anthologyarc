@@ -3,7 +3,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Sinema Komedi [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/XqOWcSahBJqm2JPUdt1oNGAOSvSVaIPmZaiPXwYA6PhdTiMHfuTpEubxgXAn4WmkttzQ5NmVHkKYLml09Ze9qeWzJBeK4C1G6seih8VA9ntq88OukdBbv8U8aSgNErTetyQURoLE0jbWUXwKfC527Hta2_bVnhEg1zKd-fD-_eziBvdRSv_5IaeVNOoh4F_prag_ZQFl-iEjXcCBejN9i-itUWkLXeCjRL20yLcHgA6NIiZ2Hc-PZW7BXszRLZq_iRjNAI_hJ9xKbGCzCmKE9s5KBWeW4J_1foxbkeDmEVse_o23_MZEffFpi6pUCqyf/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/r53OAX4BN7ZDn8vOqQoZCkCcVdA4pqbQ_n6Wg-Mf9lpYTX2DwClh9w50iPaoxVkuWG29d5925qWcmYStEkRC3GH0HhfsYyrG6M-4QoTxUx0tqyJDhnyjW3cYOL9eI2mOLgHZ8LbMaPl9LDKaeKc5eFufVNfWIxEVppOGyjWfogmrm6WuECp1ZIBHslvQlBPjeIR2SOm32_IIIOMA7qV0S4XhmnMH5SmU6mgyRfbu3wI6aPH0uK-QSxr7qwgM33XH1QU5-Kfi2LCexIE-AJx0Y4uSfNkd82TLs5wxAJD_2Plz9XX6hmshVRvvZcqCGmWE/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Sinema Komedi [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.154:8008/sunshine/w3xcudXDYqowpoeIChh5XDBbaIOodv5MuEjY33ZK_4SIDMDy_wGi3ctL-cJ1OvmrJNQf-O501hdtbUvvhdBjoB64DJzdoDtSNhUy_twewoHJChRINFPWcreW4TrP4ffzQlq_KDsdY-B3aNgYrDxs4_3aB98MDt7rK229J6rgOc8p8Ds_bdMLZWi-mkQK1iYM3Ggrrzn2P9E64WSft2ls7n8XRI1leElsQ5bXA3J0JME6JYAC8-EKvXsQUFMfi7uRpxyhhCp6zvfjJ6UbR0nGF4J8Yd6vvyPNDqZBv0p62j8oYG87GADRNV5sfBq1jhjN/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

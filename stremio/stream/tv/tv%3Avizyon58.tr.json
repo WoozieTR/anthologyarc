@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Vizyon 58 (Sivas) [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/LtskjYFLeM91XCgRQUmp3XYxMqPuduD_wc_p807hRbmhsaT2ET_pF6GZgXov-U9DH7ew7d0BfBK_uKNRbnZqtXoGmt-s6FLoEC5Vc-5O5IwyZOd6gd20G5XJ9HL-9A9jEvdHYghppU5l0M4JzmxpzGBaLKa53LkBMTVsQwB5Qr_9XHR8MJcqGa3B1EF9lyJo-cnO7BgVyCumxkgSOJxjqSVzElhLltm2_oTaOlJWnoEkklawoxiPJJ83Dpplo5I4XAdcLyyZ9yBSaP9GqU1K1fRTBj5BkVWhGb59iUrQccMcc56p04Paud0eschYVl1r/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Vizyon 58 (Sivas) [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Y51a8WE-RkjyILZ27MZAdVxmxma_wcEHKdVISc1HMqBO-pjx2tihuyab4FrneT_nYDe4yJ-9zwmRqNL2vI1sARzxmkVLxXYYGygxJouVuwOrSrhKKLDQawdQ8EvnUW4m3QO3d8dEdRMK_sZIcu_QVVRo20GI6cB5n2-0oSkfhPoOnDx1KlxoptRhMSCJzdqK-qM33FdvElnXQno7P5bLqIwjWW6XSnvI1NdcRnrFWNGuWmq8hG2pf8lEFztwemOHLizkOumyCv0ljIqPR4AFDpBRHupLi5_qrOdniUkJV7I7D257N0_l33uttOW-R4uL/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

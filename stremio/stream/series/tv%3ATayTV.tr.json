@@ -1,17 +1,6 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Tay TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/yCwIwXWibOCnxf2-B52vCHg56lOoAbm8KmICXgbIkPj_3HM55bI8Neo6V4h9FyJ-S1BErCnBfddmVW0MKsUi-QNwEjnYc63qqg79tR3vHs-PGmRumpWsQMNwVojG2dhCBJIEYoypjw-i4x8kFNjuZ0bf9xkIR0oz_hS8wYiBqiC8wnJMhveR78xty46oGoI7wYQZMV3xSOCvipjk-IkzrOGPNrkzSFoSkSU6FCXPdfRE0lM1_9uXKbrF0GKkqgVZBkBHjhRmLig0RHExgbMccTUwW6A7YubTXyAd-TSe1-xyIQ7CyuiO9UGw5ooWIDvW/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "Tay TV HD [Canlı]",
       "url": "https://duhnet.hipodrom.com/S2/HLS_LIVE/mislitaynp/playlist.m3u8",

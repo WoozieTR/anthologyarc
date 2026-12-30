@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Global Box Yeşilçam [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/hWLXdidZPCtQlaECkyFta5uOYn-QAKPzuxOX7Dtf7rOCqpsEWW_8gRgiO4Z536nmAk_nG0C9vbG3a92iYH5Bt9DRtr-ufinOcpOSv8UugIvcBTE2ZwzOM5a8staQ7O1xxNs-6MoHgW0il-fmB78mRyazhcZdXYtpgYB-5AYqgT53pkRya0nFtAp7CnaGsSUhn4QKAI1N1_vrjLQznMRG7MvZol7MerPwx8Zs_1xj0nbtmGpPGyNnOpyvngwbeJot2rhQ-X9yaxlYorFYW3opGnUD2flIhru5EqrmMozGOKd1mJWDI_a1tLqpoB5jgjPo/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

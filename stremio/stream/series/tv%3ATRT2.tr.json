@@ -15,7 +15,18 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TRT 2 Kültür & Sanat HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/LeOygYGeab2w9pv12oE1HiYmGjb3N0FIiM_pu-ywhGmSlhwGqcF4pul03Ajc0CoG3NnMThX-3EMscCjcQbA8UL_Og2_teTsYnOB_VneEMsqvMcVJRe2zJdbwRfTb1OoXRWX1zJEoFiCGenNvnW0IG67alPgECTMvbHqK2gyRWEsIsRA7iX6nR7zUOMMYlRwls5aaozCNAgwEs_IK1damy86kaaSnsMnqW_gDBOkkac_N9WNu0jEf1uc0dshtTLGNURu8HgOs7gj70dte09gwL82NDPMeUV4cAkDl0SspDUOAEDWTvUhFllo8AbVEctDK/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/O1pCbZl_dI_aJoL1pXn2IBab2-y4T6pbgv105rgKhNeVehUvJ2WshXuK-RPuKkRufceAbls976Pykl6F6Vjxb9twgsCaZ2LvKlbBXBDSJMHwuYi91F0lWTFI32BMqqnOUhtz-x5nkr4vk7o1TFDF_J8i-ve9ziC7PQ29duY_W6ZqidOABZHj60klcAIAn32a6k2tT6lo5KySuQgLSIdRuf3Oh1vZP0zbtSGEavNFQEFH3B2VYDLUIsAS_RyDhjb6ixXQFZ_4ewGE_i2_qTXBsvYBgOz0154t-wA66HKk36q0sfuqt0Ytz61zDEasdMnH/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "TRT 2 Kültür & Sanat HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/5ZAbmIR3B8PMMqNVmYOKaWPGoB0XQ6QIsXsM64sy8bbxteU1QwqlQfeQRQdl8ss0zS2PyZYzQR3MYrDJ9ohCTkNsR_JBTNS96YRhAL9Tyw2PofpveqiW0ggFM9PE-FaH2FvbYXTS0efFCzShfI9g9fwCYc9b0i3rwueZhqvG4nZGiAXkCjy8wjLGqavDTCwFa4TE-EBpmizVI2xFi_VX-d5IJ0LQJk5pRTIJqa8frh0YAuNxhED2nk1S-t6AJHT9O2K94-Fa1beXA6Nab7_0Fb3uH0KzMzc2iJmZSXKHyuv8p041zuHDZS8lZLItPTnH/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

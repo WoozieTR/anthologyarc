@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S7 ⌟",
-      "title": "Çiftçi TV [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/cgWYWYkpEtTB40XQD_QSUSbsJfmoElZMZh4NjS8hAuxrUCVEZGqO-TO8tlmzf0m9LzileengKD8zTWqaoG4G3AXHsusetElIsoTPl42L8eXMZL7uYiNTVG36u-1awzX8OFS4vN4Wtsjs11nPjBNhDgQ8M_oWhu2BLC1C0PHQHdTxfbrd2qmGAP8Htcp0r7CY-BrxDQKq1isN1qhKZ93XnFQho1aKaY3j97KxBUzW4d3SeyF7p0qy1V1dUbNkar5Wk1pAPhBBTX19rPEY_WVn1To0XGa5VzzJyp5o9xT5CY8SywRcAFG1O46icz5vrkjy/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

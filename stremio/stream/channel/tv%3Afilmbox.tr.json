@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "FilmBox [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/kx6s3Kke86J43nDzwtYAsn58Cl-LlucI4YiSATMK4eZ2CV4hsMQEw7nO8U5ukRFzZARfE_Ae_O7i9m-iUaBxEYiRpBpHA5B9Z8-6RYCwQ64vWpMX4MFpzTEvG6-SO1KbyeiW3Fp8b_jHhA5gYG_RKCOXbs2euAEvcRdBZ-e7DF5WEC0R1B_8jevhGpvqeVLfWDkHYFVisfQRBdlT1uZRTPLHfzgUDWDk4Gr32wdkwT8ogKxWOlbu7gAUzJfAowBnUpUNH52y40tIbVUiI4W3RbtlwAnCRBdRQ8LHDG-ysBP0TEtmFzAef_95NuWvMlkY/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

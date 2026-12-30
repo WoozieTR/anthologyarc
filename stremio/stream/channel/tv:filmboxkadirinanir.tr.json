@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "FilmBox Kadir İnanır [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/FFheyxgW_t5Srzimk8t00q1JIwrlosOl_gOIqxPc-FVtt71IcWDRIZNqG07V-Y4XsvbBHuz4mQyy2WmTqSGw5uMY-RlVrFDU2fEx0qyqPUTZIYOSevPJFO2GzTinULtfrUHyZae6gybYuvXWXqi55_eU7EFUOnWS6HHOsbE2UcW09JzFO0YyhkvP2Q6CpA5Sc4FYuVMogGe2tQOV5-itSFRBx91AaAKhVXV2aBW5ybLPmrK1yAIvs1PvHfi-T1zhVmWQ7oatAgwazm8zO1oJuV0Xq_Y2LZJl_azptDDsPQ9lkcq8fPcYZAZFg1IEuTMl/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

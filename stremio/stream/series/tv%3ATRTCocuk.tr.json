@@ -15,7 +15,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TRT Çocuk HD [Kool.ws · Sunucu 1 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/5Cy1I2-1N8x2nZJ7FENRo7tRIFUA3LHRg4emWwS2thUZkAQ9QylN_xtv2-yiZLMxAD7SMMT9SiDJsI-j7WmhVH63zW4K2AJV86Aqyp-aMYO_no7gFo-vQ6DpEk4NT8d4kSHJpzvcSN5PXj8ZDcQRESmGHU37bE_jwcKLqVA4iHE0v1q_0eBh3JGDGVdK6ApTDXCF2zRd9lA5r6FZQQmfiekM9sIGzKSH8Z1wZ4aepa3r5GIRPu7YD4JhvKM6oKV8K7v3_BFA-UnoIPKXnaC19EuFb5O4fBA5RxETQCPUyXeWtuY2nDtnRtWPHb6CgYTm/hls/index.m3u8",
+      "url": "http://185.244.37.56:8008/sunshine/q8E00I1NG9XlU3Rfrzyqy8Lz0PB0eA35Q6thmayhn3Y3a191zBD1yQoZlMX6g7AJJ7F7WaCQCaJAB_gt2uRtwp_x8oBy9U0awGwSnoEHMsnQ54ad4d-8ZojWoMISp4RrJWRu3kwRltMQ6Y5GS4ozxHicBfFEgRIYht_P1vxn9ERvUAb4pWWTiJXBHWCrMh8I3Ls1N1w1e8Nb9txcz94mH13qsNI0UXV-OZvpEnVd9oIE8B_svezVZYEzlMccmXcz40wqKzsN5C3FWnvMjSyvGhZr5MjEOjPQw462gC5tDRkOAjV-FPdn48lNOCxAGKND/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -26,7 +26,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "TRT Çocuk HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/ipG8Fc6rfJbPGSw5YpkhrA1XkicaP6PXIaj74NLb7cKsLqW0YOcFbmWlADr8THANaSf7GYgb-CZ5A-Ha37anvnPEHB1smw6B_Iz-5PxKXQqd90R0iTIG2q6t_s1X2oGXhbVaEvaojhIvpmmRBDsi_oTu1MB09vbZ2gEt-f0UDQKtwv3m9ywrgU2in1eTR_cBpOnshE-m2YT0mvgd2bBV0YgsDeqt4jG0BxMj8an22roSp76rL9-VhHswkrziWh5ltZtDyda_M1YQBKqHhTmopWHYEwAiRvDyiN2GvJIGBJ22KXzXngmzxjhEPfyNk8oh/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/F9GACGmJRC6aGH90cfF_krxdonu5ufH21Sa_6QaMqceILVekj84ysYotLdHcFTbdk5yRiSzOMKTPwWWAmNV4TwSvxtfVMslHPd0jafLQls9ziMlNSH5m2hAWJl-gFtpM1uMLyhm7ASu-HVEv1hpkFLT9fi_QDQK01YRE1BP58-pKaWk_wvF8kIyKaFOWYMKOfG_QRaGilqvO-hx9X1wsXzX0UndhrYrIZXhACJnRaemDeUUsQdZ2k0hEonhzki-v8Jzdljjn5b8jGN6qTMZ0ahvR4OlR_yhoblFGVr2C4L9BvSFHFG0GiHIlBFKbORZ1/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TRT Çocuk HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/B-ybMz9a0wWGEE2I54b_ThrgsLnfBam-7fP_BW9De601UyGvNv1O7uQl33-LqaEQNTuWewtTIGXy60u2UzyHkgsmuW-n9zjGXhcRdfmZ7ppIFzdfgsCht8yxUzAa4qI9O2Gs_7CztUgTwDXT9xLYDqZNfvU7q94xoYbvdZKuqyCWionZQagkrtoZF7Lpb1FvidbHUvI01InxaxQKx0S9kcEd14M03RuHFavR9mM7RGs-1-dDyiJ2rvq2voJZS-oqmsI-OSk23YycDMr2EUjnE_ddUrYoF2trbjA0hmCbD8axUl1CJ5BxGFK5b-YOgfXl/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
