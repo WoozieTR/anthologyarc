@@ -1,17 +1,6 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S1 ⌟",
-      "title": "TJK TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/zBiu2rqVmTicFdrxq8w5jD-6xM1_U3VWxUWyumW8RliDg6-bXJu3MOtl35FRXLIOGz2sTK8KRm5UlFUZArIsmUjPsGnUKiZ6PhkIN4cbkUsY6A738TnkYS2-9cTicKe2KKwpkrkQlgTcir6PNeffOtVVXnDyoPe0ckPvSFCUaG_XaeMhIbD3wjxt3818Tve48Leanhz15F0cmZXp0CELm02oo4h53bsoC14o3rddwS9bzKJ4NFRQGTyREZ63Osq3dQPA2L34fV10TrT2vP-vHe7N2Ds9ppr8KZXg88wL2awEUZXCe3jnPAwWNHTUFQ0y/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Anthology Spor ⌟",
       "title": "TJK TV HD [Canlı]",
       "url": "https://tjktv-live.tjk.org/tjktv.m3u8",

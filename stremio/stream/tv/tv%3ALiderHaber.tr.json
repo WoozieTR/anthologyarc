@@ -11,17 +11,6 @@
       "behaviorHints": {
         "isLive": true
       }
-    },
-    {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "Lider Haber TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/37IwwIULwYSWt1KBbMDq867f59UCcXNcUz6Vq5_vtcBfbh-vVEZhhSwZwtiMr0Bgh2jRjXDzKt4VgSz_oK7U7WNtcY3RipryudkD9X6nDiBkEfdkLDYiT4ejFECuL7LWkZvrfWWbDu6pCsZg0WAuOr7tvFoG4lpxyUULshWypumP374wtNy1WHTsOrv5uJmFvcpDAguXVooVWuyR-OvbjwbBLu7eKcZLhDC1f7Jl8N1JSUVdY9x6Q9S-7M2xIeertkpViiyT0yepGONBJXr6873o5qAjOOjd-08irQ29mWDbNqpUjLrtoEqXxi_KZ80I/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
     }
   ]
 }

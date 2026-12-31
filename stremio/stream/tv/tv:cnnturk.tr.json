@@ -2,8 +2,8 @@
   "streams": [
     {
       "name": "⌜ Kool S1 ⌟",
-      "title": "CNN Türk [Kool.ws · Sunucu 1 · HD]",
-      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/p-d36XkEBPDYoAKR0FPiSImHwOlSEmQ_fNFdmfgNWZCSewJDqqo0tWRRy-FTN3Y6v9lqZSTCSX04qyziEo_Cxp2JtN__d7WnLXer-5r1mLJUuKVTBm-rkfgduxx88dq3silL46PQ2hCu40wFpS8fEU1X7hfQhSEKdMgUm9YLWRfGJJZQyBlIzKWMnRXZ7qH9ujjZtxvrciUIFQo6gItJH0wIoiVJ_KDVUfQMnwS4OJD9rvHEVayY4BINoybgvfuCidsV_b7PZHa_W2tNLiFvWZyZzf7aq73mAI5of2l6K9SQRE8zEDuaPZevzzchOwnm/hls/index.m3u8",
+      "title": "CNN Türk [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://31.43.191.140:8008/sunshine/PpEZqVW15m38MS6J-t8X9t2rFh7Q4ZhuAUpkztw78Gg6rok6SWZsv72VzSGf4SwxsDT6jPG3yYMoWx39qGLciIgndXLfTBUVziicbQUVm6VlgnHaVUNYa8NpPk1Dx2OKDR61INaJnPgiKkizIerAhhql3jafKyTUsqu05tnhWuQp5gr8BVYGHqbERTNTuchMpKfVll2wjKAg6V9SbMMNJHIcKarmerkS1bzMF92z_f2Juz3k1V56G-lSB5rROMg0sPGqMGRLoQbAu_IvMCGGh3fL5wPYVYI_jdSnOzgwhVJHCoN07t_CTyf1k86MXoho/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -14,7 +14,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "CNN Türk [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/rWKU8XJ4nrxphhi9QAF67p6QEARmM_TezkSTq72D3QrVoWneEPqIucK07lHE7h64b4pczrrZKEtNmwLIvtbT64jYLJkSxIK2waQcOt_72fCiSw68mkimIiuAlon8eMKjELFga3QuXAbxgVVTd3w4u0CNuVH0lh8aiwsnOXlWByutOmkhw-X1dDa8ess2nWUzVB4cK-fahXS5AhYB9Byx6hXCcf1o4M498vmE_5-DjUCLpMFSnUXezANe4-oiFTYI41MRaBbi9oRdcMTyH_6FMEqVICDJud2ewwRAvTthkjoL-gh38YQky2oh0lHvcgHn/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/PKjyaA5Ss9IG4XolKR-UgV7WTOFfr3Y1oHlSwmibOtWjwJJ10-e54xt881xieia2ZCmGjc46g59Giz-jywxgtzuW71rZg5jF8VhFUdZa_jVWlbE4U5w6pjH7gDAAyQJXvuzDM_16jDzfRi9LfVy5eO36cNnvllZM1p1ZLPc5gMawe2hA6MnLwfeaboikPqT3yNltO_mMRb8yfOHVnOxPXsNIB8jPxulp2IZrbgw0sIUb5qK15wiHniG2CYwzUN76WCSXjYQygNMRrf7NCGmC6Dn5mhA6N3E9q0uJEUii_TK7kGYwbSMUXUaSsPAWk8xy/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "CNN Türk [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/Pn--Pa8QlqYYRWqYKmY_qfzhLC0gg2ySgET8yyKUXxzGAJmMBFI0MvWZf72dhK3iQ5i4urMNs72p47Dd66rCklz_QAHgo3mtrj-E3RqTwRLpnLGWJARVo3QmiRsdpJcxyEGZ0Yf6Vf4GgZrwNrrjuzheSfaI9mriiHUC8G59v-O7eckzKbQUz15a4UVFvZG7iezJcv-YjCNEvkRYZw0dx_dSZRpJ3tDJpD9ERhHpCm8S62oG9NNBfuQXvuuJPmm1mI6-zDQlrEOfWr3fHdSoMwhpqsPXlijEgLUMcxf6TexSF82fsrfJSherRoZQA_yg/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

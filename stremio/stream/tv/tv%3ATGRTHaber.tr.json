@@ -27,7 +27,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "TGRT Haber HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://31.43.191.154:8008/sunshine/S9QAKhVZrg50GuoC259IuM59SBYwNodDhTu8i8vQWV73R4s0xegAKrQWj-bpzEPL4BlPSnKbk8HZHsd7pApR2pIJxv2H-yFEfvpczhwM_zAtj6egGQXY3GKMq-BjOW4foGrhaTOJBeqhO2fhV1urfa6D_Gxvp6avg0h3cG0hFcegwqlINT84ehyEihD39yx82HIJlH2JV6kD6g40W2vCi6sHtlym7xwjOBZJK-6WT-UEcViPTPdnvt3TY36GPAgJHlrrqyoYUXLaw0SN7TUvgdlRUoQm3IYZ2CzwfrYtStEG1yaLxagRJEM9h1TpXHZl/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/0Ztus5-c5YnuvRy-uv0csMpzcPPSe5QEp8N7YPsDNg0JVhf026WWMG-nchNs-Vn-ySW_hHSS-_TgIwGbdeol9HRiRCh_jcIYcTPUnFS2VMWREjMVa60TaoKyuEmblHnWnVMRb_QnM_txkqBGyBGXdKJIPigQmw6EQ4m8XDD-uE5LP5G5HFT6rjmDjCi7KLohZGw6DiULLpbNc_XzdeWC-zMy-Q-1DgMDNnu7X1bRxHdgm3wdgbGNxJFkrUmt5b3euTjCcwKgaQGLRbDsuq4PwcGeVyDkCfiv9x886Za68vu32L0VF366ZqPu8A8C4kvl/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -38,7 +38,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "TGRT Haber HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/xy4DLuDt1a_qwWkgNC-Dj8jIjezcUi9TyA-AZlQO0t5eUPjhptiq0wKtezMKAvvhB1UNUklA2Y7dHfj4OZt2z4FFIaleMjrBZ3hhL9_mPaPBpMCX0llMIs1l-QJEYKJgZIjQdbiWzHqqybChF7jeLOIDGFM_uRQGzXbQG_-yxWV5XYjCet4FhpAPBW05zAVt8P6H52nrOHqlN62J-J11SG4Cnjp2WwRlK4KXVtCwlEmXgu1MSkfyNlKo93PNjabhcYDu0SiI8BP59Tse7rkkH4F82qFtEKv2RpI9mj6D_llxTEhsGSSuP2I9ALuJcgoc/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/uXX-VbfVxqNce4XnQgXKJfJcv4vVpk2JgsFn_h3kdQxmyUuLvD8i7Zr9vYdts06e0KkA_FSRARngDJsrtMIGvBjYR7iZQug48YRTQW9E0ZSt7Flq-aU1Nut60RQ0DWDLQQvPPuoIzLYsd4hAbWW-TEXODYu1xWywU5dNCNQixqUmUNAEVt43h8ErqQxe7i5I5eTu7oMguyJam76oSJ6doKbv86ELKzp15y9RzwlmJHNx0P3BSgmlCFXn9KYV5eoYJWnbnRVgslDVo8bz7lY-3EUcTy9fwbHeqBM76rmDrNAUf44jDxE5UvhW8TJ692MY/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "TGRT Haber HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/z59wvUrdr8Qq2I-KYhvZex1oYCrh-t0nswmHBsAzpt6dVjdkrHU9BLzO55NaDbkaG_XSM-nymfc769PVhAuc5q9HA8Lhl-X27ZySVn97Jnf09SUetWw4btFhI86zs-z1g2c8kKBZV_0iLaiXQcEO-AHdG3ctyggKm-otzdFaUL4bYLLgwwRwDVPjI2eZU-Kx1DhW5AKebyhAuAxO5wX6PUsMcFH4eHHMbkxDGiVbN1eUXiIleI_s8ibQSu1T90ZvY2W8oG37wuBk7qlt-p8ScTl98Fqee-CYFvH7a59lFCvjDaWzJROjm58qcbS-uvCS/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

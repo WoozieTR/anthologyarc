@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "beIN Box Office 3 [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://185.244.37.56:8008/sunshine/VuccJ0POvwFeqOj7AwGz_PBNoQj5Wcpqox5CHCbSsigp3wSNGGDeVO6xDEcMdslCrpAChVNEDXiqLRE-OCjrYcIhODgbpj_WRh4bI17pTIGnYAJpXBWRP0Cw52RXFoTa_SmMT1vYmhXd0SLsvjTMDhlpWbITZovCNp5x7UFOhomO4_QG17byHMk7-tkDpgd0j1--pQ5QFQAdjRMM1RyvWX7PsL-h77eJKxydl4SwDY3TOY8wit0914LcY5KrbEWuKnONVLkOFdkNwlnAm0k9OX4KCFQS59CYGw0PG5FgEgrxsjXMatCL6QnbxQDkqwTO/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "beIN Box Office 3 [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://31.43.191.154:8008/sunshine/3IQlKV9g_suIJaWq_MrzxXXUzur33wCX6gGVwp0KJW90SwxY-t52TwR7mg0j8hDZU19l1UHvUP87HiNDeBYVVX_tOPx3sUPIfNVd63hWgW-cJG2VVpq9k0pIvw9NfeSzTbfuh2Q5JjIwTqxfZz8WpuLmUOIABiqQwnmt4f0E-X0YiR3sxX2iMR8FO4hfSW5_OpSTn-6vW0I5lHfNgDs9QisgBGYxoUrARpMkZ6sIkWao04zAJtOYs7akbdSdmiIGiR0imrsl5akQSPjUHG6PR_zx10iaUa7PSjjKqYLdAvZzOaDwumJmHo1ZXNaGdhpP/hls/index.m3u8",
+      "url": "http://31.43.191.154:8008/sunshine/cZq1TtyxNqABZsOIp4rnogdWGUKDL7qCVVyAIMneU1p0jPk_A6d_LNnzMI2Cn-zcnT22pVTjLBJYECpNVUboMCIM0HGlVY6qQaxY2bhn9mkxkJSq7jGZBrfO9k2kqCUpetNel7KLEg5PM96nvDmoGzTxI9miCZ1Z_MhbqZFf1QAIriBIx-bPV23bsh2WoGq6ktDi966xMN7ReQm8MnzSJmBT3qGAXWjocCRcZKrvKSeW1za96WMGoJ563H8rSEQuY1uosCSxP1drFzCPntBj0nQZRMN6i8Lm9wF0JxaiJWJZGuokP9dHfGgIOeedJ30O/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

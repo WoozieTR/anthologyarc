@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Kudüs TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/4k6-JhAA31qszkkjgVUr6ONfS8koOIWBybqWYsVOvuuOPxHL_a0nmmEfzoY1fUY5GHSS2QeFoStpnR0lCQ-dNLZ91lDCa7KumouAWSjq0wO-zPw9oVV-g_wKP8y8Q_uzWjDTZMi2YUNXoKV-qXCnO72PK9BWW2LWR4gNp7dt1qCcbsdxzhtgacRHLpFNSLqtfsaA4iWevLBmG2OXX2HemFqCtim0fUeWDy-F5nN1gQIuBSNKf9Q2jQEGtxjANxD2fz_-Ok8YqeuIo-UrX4SKNd0bS7ob7Gg9KJL6tVDk1DmyGgBb4Y-U_9p5-KkEG0ff/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

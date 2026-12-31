@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Yeşilçam 2 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/D_qcUtz4C9KGKjra_bcePv1JWtIRfUYitdBLTbXM0LoaueLl4CZn_-ynLFttYOOLOtmSP-30PWhjJLu-fyGdZ--03q6gTAi-FBxiSaHl_0qIx6jc-BvxdMmlCBg7t7zp8HPBd0lHLr8tM6g2MfKRO51d6k3OZ3UmZO4xKkK8Zk1KcbSpJbLtKXVAgwoSFV2O9HSS6Dln8TXayNrCA3Lix74yq1HKIcQd65fr4VMp6Tprofr6ppwu2wRKtjLPAnJ7Jb-qLA_u14nQMFUb8eCzYGSbj7m1iF-MOryOw6QneLaTWdnrS-zcgrg82bNDhxbP/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Saran Sport 1 [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/9ssf9LdfCmXFDdXPVJcvBWtUS33skrze0WuuAfv_jmJ-4mJz-HueBJCkOCLflqCSlk-MBcP1-bk7v9t8yfR0nEqZL7MfPvDoQUj5QooiNmr0ow33U32Mfh-_98HE5uoYDCegiIG5QeyCv-snNT6e9hjQP_wJ4MYgONe9mqqmaJ1bPTLD7eYhODyVBJ6mhYcH_0iH1SFafow2Sg2kZ5c-a2Me3WJ8h9L9qrXZU7P1PnZCxVOGwUH0A-hJbevmDcix4gmjIL0a83ow3feItKEUjbmSIpEGLVqZjV_HO_I8h4iiUf1x4wF7rejzf5sLNZdb/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
