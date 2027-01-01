@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Adıyaman Mercan TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/dJVO1wPewnY3BBI8zV-hi2_J1Oa0PmmqT7n03KycqRl0ySgDJHmg-3PWpfL8DtGCOJdjYkwyEcAvs_IKA9l1Vcv7bHoldQRjdI1Pv3JdF1Svdfth1cfRu_euCvUNhowx90jUJut_kpDLKLjIzPKjTZ-X6jTIo7Zy38glKT75IKlpZs11YoLfXlGpreZ4IZ_-HFtggOLdJdrpFRw5hw1ymrYK_0goVXtPqKzrnjnf5yC7ABreZ_gl0msz0YewTUfJTZ2NUc8N81A6t8aaujeoaWmotD1gAJQdWVxflNh68Nm4217mjH_H23WSTvcUGlpX/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

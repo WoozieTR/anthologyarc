@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Proturk Loca 2 [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.202:8008/sunshine/LMboZIEKm8v5YwNhxjQ_I_Ujb6VEKNbMoYIJUexVQCm1RAtxAexQFWFSYC56pqL2dAceltt7bNEE6Eru2X30_s0FGrEEMfi0qfJNSdOhGRC9FLPCSXoLlLoXA_NXSZ8UalD2y-Q5Mtn_aw--GPhfFQYwPMsCLIY9jgSjwCAw10h9sUQa1IJ1gKSVUPbg6ulexKwdkeDAWV89lUNS7qVq6KLv-biN43511FZkcYz0yDoa2zO0HUG9Vug9UGT1XDOTMfnP9Ov39PlZhm64TaIpGJsuE-uuW17Brv27UUhG6KTAp3YRzv1jal9grnW1Fv9z/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

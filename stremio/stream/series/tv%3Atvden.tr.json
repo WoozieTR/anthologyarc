@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "TV Den [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/Ncjb4Y8yC5Q8NjjaAOaUlC_44g-vM914boSYKZ4_aRUacuyvh5865KyVqU4tvaDNphuzMPymgz4Ft-2WPqPDiyLlowaLS8GOpD8qEplWUzIyvPWttfXawDLrGSYUPruGffla6qnXowJFXCKcX4RVC7CK3b_WAAaPJ1HudbfHGp5tZ3LIb612AhhqBQArOKGcVhdofvWkOx5BydjZK8B5l4psFxM4V-xL7wg0-1P9fBLeFYMH5LZXgfFG3txnkI4QoFZ0zCGbUov74fU0iDxfsuUUg4ZQOQaktN2LWHH0FEzVMOppEK4NdjynADSmEb7c/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

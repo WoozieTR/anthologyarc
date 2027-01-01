@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Proturk Gerilim [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/s8yhs9tzeeNku1zsllmHblGxVtHeJTpwbFAYLKfo0j4GwGl2xbdfG6wUQSW4w8_0_EVNGH1qH4TBCqCDiWDrJiEAZ_tLSJ8i_3x-Rbduh2biEefOlFV5BzZdDaIQD81wdgeHZIMxdaLEsRnoKoSzRFk9sDatB-Xcz_qcjlSjpPwEUWdGiWj_UocQSx2ZWo_fAQ-rMNNFdQSP85FBLCNDBDv01r4v9PvJblOX-eIU4jjTsvrExKYbKEUZ-aW5sjUEiRjkuOAw10sbQ8ElzraEnMAOqwDtyZEfemlqyNxb4DfKkIl783HSttTlNy6le7Cu/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

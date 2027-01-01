@@ -1,20 +1,9 @@
 {
   "streams": [
     {
-      "name": "⌜ Kool S6 ⌟",
-      "title": "beIN Sports Haber [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/61lZK_6vjsqFXDdoe00iJQ8TEJ5GAZTWjJr8g5QIpbCB_AQt4cB8YHnABLlIfMIrJFPztovUN29Q9q5OUB40Q32N8mj3_FV_hdd6VV77S6Euvp42nwxZnH_xLLovjKyoctMTd_lg8L1sKtk6Nl-Nf35-ZMOa31TLraL1PFtWlvcXRomqBy38XKdxFDWALGxGp__Wo-l2IkMtSKcO1Gx5YVj-vD7dDfpr4RDc2AlrMqy-qcZE5Ehlx0FzqnKBD6ikkB_2ulzXoQU8t2eGzueaYeXQvi0WHPgiDJay4FTGiL0tqSZ50OGL2vIZdn8UU4BJ/hls/index.m3u8",
-      "headers": {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-      },
-      "behaviorHints": {
-        "isLive": true
-      }
-    },
-    {
       "name": "⌜ Kool S7 ⌟",
       "title": "beIN Sports Haber [Kool.ws · Sunucu 7 · HD]",
-      "url": "http://109.205.187.150:8008/sunshine/s-g1JcnyRoBECGRH5MIiqPyPfDXxj8XUEKVY_pMj0BzlMI3HhwmqRrL8BHPxhZ3X5CpxArnd89C8M-UiCoeoGif0XfFaGsQWGrQO8iZw1U9rHHyFd9tsrN4oUV5inDrbVW-_M6HxScNgXpoXq6oawaCuKQV3MUPLjqr-Q6Z5m58VmptfwwvE078PRErbrOEsCAqu3yjUPOYmZKIYfH-uq9u-rT8QmCxyzwwOkB2pazNyiuPGcD0Nqt--kY1Wb_wp5dZH3lSutQc8il-sLyCLv0y1_vnNvZPGj2FeZLMDc0ZD-udyxRrQBKPqtpnFs5A9/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/vGJ_xnld_PVue21-4Oq4csxsJ4MSFTYXUZqN_gMNJwYmUNcmNbH0Tlpq8eopSBnpJoRMmeMu9pNK9JliceiIWnGCWB70O9T0ntIVq9_Q0tZL17-nb0GRfuOpQe7awyi3iv0mBQ3KaGF6c5FlwMpbZCC2aAHrKsbO3-7AXYMtkHqPz62u8WzrwoHKYhzmfnb3l5FrCXguSBhK5uRvUej8f2CqX1aXTqMf9PJZzqyuKCRkksFPzfHMCgl1NnoK1deKRaoGDu_ge0_8EDZ0n-cGKeQLqB2TZFnWVV0fYYuRpkcO7wasysEIGbp4mMkxuNPa/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

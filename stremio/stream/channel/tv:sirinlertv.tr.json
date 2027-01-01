@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Şirinler TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://31.43.191.202:8008/sunshine/Er3krvjgPNX4jpRkni6eIXsYitvyGH6_ksNeiW1MFfNMoSEK0wTSf4C0LBTYf2JF3wZj3yT2qifbYrZb9iiagearjJsD1ZE7LFyZycOcBcaBTff_nDtmDf_jS8up8Vw9Sp2SnSXq5TyyL7zuM9IEQ9ic9oyiO9bkGseUUJ9bCSKhUFwrUZOHHJFk_h-TXhtPlbnpATwi_vsi6eOFSZshSYpYErlIJmXv3AQnMIEXuo3kOSiDL2bwQqJCJOSJ22r3F0dzS8fUsV8sq-MTk7EXfTioNZYUfkuZQOP3jl1bt4kGGQMnzmJO4U4DYa7cCOSq/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Şirinler TV [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/T0PYXoA3W8Dh4VVKI9EPheItrkqRp-y0J1XuStBSUlKQn48qKHx3xXlKuTDUgriB0OO3CcZoR5t4-dVUDBsaMp5GyuimFwIBS7d0GN6Ryr5WywxfTsRDGehhNEal-27wsknrELT9xN_ivlUPtnJ_Qq3Ab-hoBB3n5CyVXLwv9Z6D0ooa3PkCsSsXVKd9zZKynmia2GBWv_3XRk2jqc_NAnBMwAFdie-mgUf8t1nmGKyhE0bTprRx5EXNz9j77eUyHK20mTuKKSfOfT3ieFO7UNKi4DhbWpBLBgZRi5bNLeCUepYV_PD5AtDqeItJCOfl/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

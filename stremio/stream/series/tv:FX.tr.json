@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "FX HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/i6tHtt3v4vuAqQp2wUptlYFqEBI5leK_p2TTxkTpj9r8uM1CLkAZuDFpzydSx5XLxca638ft-OvPZZEpiydfqkSQfTzN5jRi17PB67uuFNyl1lOeMdnmBvbl9bXcY0p-OqP2_77oPz886SIjbLA5oteWAd6r7JB92FGnJ-pSQ4BjWhjYgx2kmmQKuXkYSSvVXxF-W4Iyl6TDUwHxFlGUzjTEU91R8W8daVsz6HquW83Ornod-Js41pPyXQ9Es8B0LDtSH-_kYHv4_aM2u5DQUZSCg4-rf-duNo3_QT5czfIdpZgMOeTcpMIflCAwGkJO/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

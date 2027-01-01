@@ -27,7 +27,7 @@
     {
       "name": "⌜ Kool S1 ⌟",
       "title": "Beyaz TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
-      "url": "http://109.205.187.150:8008/sunshine/YpzEeqAx83CBEJjfnF1xEe5idIoZykcKozocaKifDcj31VSvxB7WmzuvsIVNjibdxRx4FRMuWyzI032WB9AylldBPj18F9_9GtOCIkhdFGnwfme9WORdV4Lg7EkAITVkrtG6ymsSCUpL8YDKADFKwh4jKMQHxPhbCcbc3z9Kc-TIXmhNHeLEeZNARMbeCQxwVqwras_Q5AfK74snxtqXb6w6XoSgd6tWrJrrk5GXkKrSgM6brW6jO1VIS7NTfujEh_X4Z4cCdkfa7VelBJt_8c03QOtidhyDsLx9RNOzfIt5f-ruhhm6GtkUMZgh2_9O/hls/index.m3u8",
+      "url": "http://109.205.187.150:8008/sunshine/h56KVe9N33z0RUl9FSuKIRFwd4HdVrbzpJ2hNfBiQGMB0qW4XMQMWTnq12w8n6vV5duVfYqQVtW20CAxbBSU2HMTamhBaBW3GCCfyAtOnQrQKdv7S4xra0j7Gqe2yq7ibNuW9O2d-QaGJq8n9JClpeSf8njTfrDhMxfrU46S4_U8DSnPS0QJy0pSkWNiuKsvS_wVmE56vipYOuI9h18mD8i3OtSGYJDii-vivoOc-UvsGDIS6ms5ewy0Oa670nNW6DnSRLtfC9RbluGtg18w_5IfcD0iebQvVowkcH3nIfTgBqmcANaJqRAoY-aJ2HoX/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
@@ -38,7 +38,18 @@
     {
       "name": "⌜ Kool S6 ⌟",
       "title": "Beyaz TV HD [Kool.ws · Sunucu 6 · HD]",
-      "url": "http://31.43.191.140:8008/sunshine/oQrm_mDshNKAAamIxjA3FpnLE-cd4sSFsTpcL_aBCTSTGXBd4QQ3G1Z0N6DdASurtuSGm-znwXmoNA5DVJXdT5kbTRihjgmhNn7aOsxjUTCFMX0ww_33uLxOGpDWT8LZ5WRa61PU3huLyFpoRpduXz99BxsUyElRhT1A9uOCTJO_r7X_sxXVdNs5LzRKd_K55fjXAGn5GScvJ6Oew---j5Ub3_NlXEH0TRR0xChhusmVLx0Ll6mW5oNpgwQ0bf9pvqySasJYcjFXKrfBaghhDVrWcZQEpJl5fn0kmHGTz5hZvniIadJgarS5y-BhKFKo/hls/index.m3u8",
+      "url": "http://31.43.191.202:8008/sunshine/BADwr4tAv2XBQldym1nJgri73cZs5INQQsg3tdXqVJb_zYIxflKQxsZcUrhsNVZTgIGpZnNLxrbREa82vXO2QTHvLsrDfazQ0Yn07OCJZ2Qp2u145TLIu5LHzX1wd22JD0lGR9ITJF47usrn2J4suGBgKtbaSjgOjl22Zmp2uRkTxh8C_4xdtvorti_yc4UTxVLojbaXzedI3D_OztWuzjj4ztYAKU084xR0NuRN5sRKuV6_7n5g2jEPvEVIbLgyOeAP5I_JR2E-Fzunaa7-yfaY99Yfx2TpdTn9u3p9AM37yrIL_jDAfv5iF3G5ZL_t/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Beyaz TV HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/7PtOsvR8sJt_UJoqZBkdyJUuxDGbBrhbY5X1oC3gcs7mMDS03Kavj3kULtXIbYKC_LaUT3AERnU7VBKZkWaXa9sb8LrFeUM8kAstPXKcOc9rGqRgVz9b5qZz52qmU8l3okcZJYgyTlmSuNt4WgUK4iF7PfqypBQpHG9vdTOR-bNXSHS_BWViH7W4tiwe2m0pwckYMlSLpto6ikQificAr7E6aZ9Y_qMG6UlPtu5LJtmTu6b8XhcmkpHjuDZd1-kQu-GDkTskliOJfFbuejX79wZUG1MManhQ1Iw7R8KUHxCBkhd_IOD-6HxnEklNfNCt/hls/index.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },

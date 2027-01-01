@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Afyon Türk [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://31.43.191.202:8008/sunshine/RYsjLdRREao_a_ewNiwz_5HY37rtBJsbbSomIzmOMUrJg9PW42JOpUPaPnllapOcbcvsbkAcEqIY9gZNfnRyKHW7MngjKznk_yurYUxMrmNxxBDGokSu2M8emSXgHQ6kAySEeS4aVgCamFzZ9tzbNhdTdhD5li7W-C9yHkdf_apDYUoeH1pj5iQCF6US2mPQD_KUK-zgEZDoYLC2cQbGWavIyxO2q5MsbOvt4IUGQrnB_q_gcaaJTywGA_bjJr2N5AhyEZ-xm4vF3MtQUSILdeW8mqXiXU-bU9QScDCMh5DbJPpnMa2u4-0-0fw9sN9w/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}
