@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Discovery Science [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://109.205.187.150:8008/sunshine/vL-11_uik1RbzM3j6nJ-suO8SVofN-FFIQcypnwEtdzzlf-LPvRob49Q2w9D5woj-9nnW4zYrk5wPRdzz_aMHR7dnVjgOpUUw2HdHHEfK2_z43vfFKKzrxQOU5ECHAQW4548smqit-0vSWVVxfKiuXBQqCIcDvB-5_uXuGwUoMMltOB55gyt3SE0zuoz9KUxhc-oP_lftF2AVHusaZwBELsmOI1SQ1OmRLiPLCOWQgNRMa9UN_ERUh8_BqDbK_9udzZggWetJ6crbmmqPlx31qRoWRZL09KiZy7pkQM-Ti1YcoC9M6SKITUMgN2VdC9X/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

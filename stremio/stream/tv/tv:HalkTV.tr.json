@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Halk TV HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "http://31.43.191.154:8008/sunshine/gx1A8zSWHywkUeoIbmY_eTrvKtjLVFMzu44OWuTHripjPdJOWlKrPN--XLQJXQbnbbWq2ccY95XMIELgb50KjsNyEj-JwboSzbHRjxqQPGsYkukXQKKR8qqWfAehxUimvLqsUYxnLJaZ-IqNxZIeqOrsBeQSxbu1nwYnhcxVty2oFfPwi8Rj-AwOyyjcmqoUB9spHDu3Yxe8OB1_Ol-gzXjJnnzo4DBvTdK272BzkfpzuIuhNFYBCOhTxQ0Uuhc2MvLTLzHinr1kZKp7NOyrKU24KGq1ChPseEehgvrFgfjbUaCFFda52Ls2dOQLRAo3/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

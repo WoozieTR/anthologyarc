@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Yeni Kocaeli TV [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/vs2r_A5QziTQLNIJ-zCcKvB5u6PUy6lc6HtaZM_Wfs9wHUQ8zUg-6hcJZkZmlvesa96dhlG35J5xulPeXvS-WijnFmzJKrU0lDzNlfUO2qS8idAe_G9O13ZU5Pk0rySE2-POmWMxVyB8ovBU3zQO2alccrmhI5NSZyJ0W9eTMBc8_nwbBgrftilzqnYnt8UZYOX0TJ0Hg4-8p9h7UHqv-6X9nkoTzKg56pcaF_tSyXdvglkX6ddOBRqy__n9OAUpC64fUBXSlEgFFBILnwfPa8vMEz3Xs73zgPuKuk8hmfM6Ec5vrKZsbU2vBPX8TmCe/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

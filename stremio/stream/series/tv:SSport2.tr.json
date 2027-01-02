@@ -1,6 +1,17 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "S Sport 2 HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/VKm6YR1kRe-Sl0nUjQZxkkyA6LFlYmxd9DVW0yoHkH4ROT3KZWfMNQzrWPxpPzpT4H5bTDa5AQYeew3I554lCgqGcz0XbW2H_Gu6vKLBcQa4AgxhZibwgVHEWWX8gDFuhTxf4ceSlCswRFHCUCpt_f1yZxT0qfbaP4TtF_8v4-_A5OBUHvRNofrFT5NznF-0kR9wBw9RhPa9kei-HNZhj9F4Jg754deafHZJlg-RA5drcMS_PyWXqGp4xe_ulEWWoBggz_1RSDRnT5lk1mhKBr7AfW9pm3uMYS_h5Vs6sv0vqUbbvgbuv5s1pLXapvW0/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ MahsunSports ⌟",
       "title": "S Sport 2 HD [1080p HD]",
       "url": "https://andro.lordy299.click/checklist/androstreamlivess2.m3u8",
@@ -14,11 +25,33 @@
     {
       "name": "⌜ Taraftarium24 ⌟",
       "title": "S Sport 2 HD [1080p FHD]",
-      "url": "https://g1b.kdjfdsdfks.help//ss2/tracks-v1a1/mono.m3u8",
+      "url": "https://ai.zirvedeolcam.cfd//ss2/tracks-v1a1/mono.m3u8",
       "headers": {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/120.0.0.0 Safari/537.36",
         "Referer": "https://taraftarium24-246.top/",
         "Origin": "https://taraftarium24-246.top/"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "S Sport 2 HD [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://31.43.191.140:8008/sunshine/iT7FxAmsfUbgxVjG1VAQhgdf8ItTnzwmoFtgOdDg_ZgdY-yJ35eHDySC4_zqwzsZnmwlgoqDe2r097_ee2k1nZibiUHtcdKKD_DNe4S-Eeg5IK62CaqdKhNeykSoTtvj2qwuut6fbnao_6HfMR2jrhalPvhdgHi6F04Rq_zl0_JEUSnLqGoO3D8u2_NNw2zf4ghKqfhRxV87tL_1OzKjRQZF279jRsHkxcpmbLzQOa8XpRot0CnO1pPTOnqjeICUUlntB2mLb6m6HYXfzmg7ZrXPVlLCjIx7iEWAUrYmdVQZ3WtrbJn2tdSvneRYxCCB/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "S Sport 2 HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/4H-8Y-P0z3W8d_SVsA-QV_hfvQVyqXeKwcahY2obGr7vlXOpFlO9hUdVzjQF5Nq_uUyISiIJu6hIwX-VEFTPMHZwOeJDvNueWroCq22yOM7NAFZSWLjxZTbmBsWL8w9IoSkkxgPT8zErcjmnNordgZQycyCPBYAzQt4KCRBo6wGazCS3ZCSKieqmlEmtjfiPcp4AciuuKNT_IBiV03j-MCseScyCDY-dffl96LuR-mJcT29lYwwbCMFpRcaxLpP3XB-6-N310DfudhUT-GpOaK4vU5c-fcIzYyYz4KLDQk5VVZ-abj5Av09EJ0bAeoSL/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
       },
       "behaviorHints": {
         "isLive": true

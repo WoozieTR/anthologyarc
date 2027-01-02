@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "beIN Movies Family [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/i6nIxV2K82UZsCTAqchnTgDMMZWj5FnVCzUZB67wv4QLEYbPoyUAXF0JAO0AxtK2vNIZpFHIcAPBlg9mm_j3Nk8SQ5i0qpNekXmiv7Z48WwJajG-J11dI9TU0PfLgnOO5P8rrVNt0bcqbLhcLNfm_sP3QSn-HWfzb9bRxXL3S3rbbxajp64Ny6EAV5c_iU_-KdYVQYOLhG2Cr_6agc6jzkUEXhuR5K81F3UGqzFtnYTZxCe-yAEU6kuK8PXxgRo1XJMCdqfE3PNx_Jv4Zu-1jPnohASkVv78NDjz_Z-gLQUluDolKIYNxNRYfUcqRPon/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

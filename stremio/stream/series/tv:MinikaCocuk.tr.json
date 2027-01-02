@@ -11,6 +11,17 @@
       "behaviorHints": {
         "isLive": true
       }
+    },
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Minika Çocuk HD [Kool.ws · Sunucu 7 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/B2STvaTPW-y5tVeiNFul3xTprETIxqCS3ZsqVjLqxCiR6jQsWFpudIzNyW7pcBHtJXmDhPTK4Q7YtPrI9m-0G21Ga-prF1YPsSK4wktPMEQ8E804rSbiOptngjpaGfuOT6ixpX8Rp_QWW-iy_m98Dyz-WpvKY1KVoFiJN_L-PPLGgsB5Tfiepe-Yrqc9uwuTcJzG1A3_BxWMajsNjV8odJHtFxf0E6J9Diqoq2_uQgr5P2ZHlaGY3q0tzT7dHNGh9pjvRMksJ4H2A7Akb3DR7ltDoQQqnBI9G5Hy9XlkcNhwt85gq9xM0wIuSDaiLaLY/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
     }
   ]
 }

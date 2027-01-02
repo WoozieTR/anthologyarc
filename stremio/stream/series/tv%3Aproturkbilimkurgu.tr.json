@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Proturk Bilim Kurgu [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/G5SlLrY2B4RGIiY1g9rOVhLnGBqve3spIy3vAZvu1syFicR2Wxs-fs1-QBOR6SPcAKpKpNiXPFR7Za-tofKuzbnPI8vm7UriI5Es6YNdAs6aVBVPA6shV5ghT4JoqvsKTTLtDo1Ly3k7JAD14juqZiKhuXeFbG0DWiahq1cS9i8fOnMJpOGXD9PGop9KedoRkgFoLBdJuYfugYGDL_s3nfAzdHZHITbZ7jGPrq2rdI0fQeLWuug9CavQdeSB1FJP5piAut0ZBNqWJzLVcRgOwTiwodmcojRIXTrzH2OZciPx1YiKmty0zif5idgPwScr/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

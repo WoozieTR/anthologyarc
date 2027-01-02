@@ -1,0 +1,26 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Kanal Urfa [Kool.ws · Sunucu 1 · HD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/X4_hjMsKu5mO1Hu5AMxle5sQimpIjiJa0ZTubgE5_NXOimIFskft_I8B2Pi-iazcuvKmbkAczX0OfRB6WzQPA9YNqFJACRsyXWo2bWC5Up6nPTwSVXi4ieno9cJxD_UuZ-DDtjxHwaJTAu-qa_QdJf2zpvEPZkAbQoe1RJxPv7FKvyMw_VWDxvS-rtwORV6AsQdHS1Fyw6dN0oE4tAJFlNeiACr831sakYLuGSz-l-PjN4Rhs_2b9UxVQDgmT58MVqBTxgy4Nt8ExQYFcvn8phhc1ckE3Heg6K5xalr7K5uSVQsqIqqwmujoC0gn8n4X/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
+      "name": "⌜ Kool S6 ⌟",
+      "title": "Kanal Urfa [Kool.ws · Sunucu 6 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/_ZZpFTzGHERvTSyygqtNYBMwAZR1NeSaIBc5SeVB9_rylNmbWRQvgf-d7rHOFYcWUiHiX2zH3COPiFpgAasRQ1jVGcd2RseSKOrqxN5hhG-M2KpziCNsgfSyvxip62psr4_d81l5MDrZqddhYPlitBQURhvbKiRbsfeLI5SERKMfXr4FrU0wQTWtQViQ_c3NhkC1UJCiDH5D8KxPp7vIHiIquHjsIvxu8E5Xjk7ceXjda6tI_mNwhutPlrQQBYaUM4GZ21t25LcdHAzv69jW9-LPZXrklzECmh3ItPZQHebA6bRb13N5GDh1iN1UVUNz/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

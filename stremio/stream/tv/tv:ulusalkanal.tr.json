@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S7 ⌟",
+      "title": "Ulusal Kanal [Kool.ws · Sunucu 7 · HD]",
+      "url": "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/1tEAPcuqHUkIK0acYukY7iEA5_9EVz0ieMm4acXRmn5TLG4mocUp3bPLN7V0R4QFA5XrZnAJOK95vK-bGviR5wWE4R9kaxQfX5FY3CJsc9nm-f-u0EeGSdU3VhhdxXE4mRDRaD0ca38nieakQ8tqCZUg0-V5_6J_P5o0ZMGMoDeSUGBGRy1hSyAi7qIeu2YJW71iTtpD0dt9SlNAlzjxnFXFB5dWdW7xIqSvGVBi7fkUz6P7Jm3Dccl9VfALbCFhQKHQnFBkr2_FVJcCv8i7URcd6CynDKCst3dJlWK3OiyqaOrBHY3RRVFPQSFs6Fuo/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

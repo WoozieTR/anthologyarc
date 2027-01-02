@@ -1,0 +1,15 @@
+{
+  "streams": [
+    {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Global Box Action [Kool.ws · Sunucu 1 · HD]",
+      "url": "http://185.244.37.56:8008/sunshine/rI9nnP9Np6wdNIfd8HM1WphFK2Zyqv1GbUc5N65zqaTUoa3FMhK7mAovK0fwHIlGR5T8JnmOb-ZM8PrnECFEF6WEnGqSHEGEn7Kl8RgRfXd01uHtm1gqHS4FRxS1HGISEDyGEe-GQPi6OblFlmYlz6FXmhbzTf0d4wysqvDij4e8PW3OXngt1qrvWkHJ2RuNaSfgpppOF3F0CjOVGqPJ8wPJzHX_kXi4q4N2zQyvNMIGeAeTcNXMKGe0PJrzIEWAx_65qahZi5AXtR-T3b8JssmDXhG2ZFu9nF3JCikqvGbBArpKLp8VNpPvRJbVwYXc/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    }
+  ]
+}

@@ -1,6 +1,17 @@
 {
   "streams": [
     {
+      "name": "⌜ Kool S1 ⌟",
+      "title": "Tabii Spor 1 HD [Kool.ws · Sunucu 1 · 4K UHD]",
+      "url": "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dbpyxXzgWChoX1XpxSXw8HahlYhMa-7J0O-YHMInHYO_1qwDgk2nzqI4oA9SPFL80cNVo2EHAYPPXEt8dCAJ8e5enyrLcGHUvUIZM-9yr99FRKDVUNKkGZ0qJcI4NSn-PSk84o9SNQxodGG224hrYyHO6J9r0r3WxEnmrl-5yuHmWLUQZ5M1ssYZe5VgarfCN3n98AGb-52MMjhSOhE316awVVcBrWUfoORPmz7GUFOLMLBMhoZc1nZfht04d0RW7yIW0up8W8htxp4iR95qZfXhGMZ80XkBx439MGNKd9RaC0sycsnqsa6rUoOi8XFt/hls/index.m3u8",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+      },
+      "behaviorHints": {
+        "isLive": true
+      }
+    },
+    {
       "name": "⌜ MahsunSports ⌟",
       "title": "Tabii Spor 1 HD [1080p HD]",
       "url": "https://andro.lordy299.click/checklist/androstreamlivetb1.m3u8",
